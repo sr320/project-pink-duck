@@ -97,7 +97,7 @@ hypotheses:
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
   - title: The Delftia reads are DNA, and little bacterial mRNA is left in the individual libraries
-    text: "The libraries are stranded, so transcripts should match proteins on one strand. Reads matching mollusc proteins do (0.1 % on the other strand). Reads matching Delftia are split 57 to 43 and spread over about 5,000 of its genes at 98 % identity: that is contaminating DNA, not a gut resident's transcripts. Setting aside Delftia's order and leftover rRNA, 8,230 to 113,005 reads per oyster match other bacteria, and the strand split puts their real RNA at about 2,000 to 40,000 reads, 76,443 at the very most. The gate asks for 200,000. First 8 oysters; four are running. Bacteria with no close relative in eggNOG 5 would be missed."
+    text: "The libraries are stranded, so transcripts should match proteins on one strand. Reads matching mollusc proteins do (0.1 % on the other strand). Reads matching Delftia are split 57 to 43 and spread over about 5,000 of its genes at 98 % identity: that is contaminating DNA, not a gut resident's transcripts. Setting aside Delftia's order and leftover rRNA, 8,230 to 113,005 reads per oyster match other bacteria, and the strand split puts their real RNA at about 2,000 to 40,000 reads, 76,443 at the very most. The gate asks for 200,000. All 12 oysters. Bacteria with no close relative in eggNOG 5 would be missed."
     phase: "1"
     date: "2026-12-16"
     source: analyses/13-bacterial-function/strand.tsv

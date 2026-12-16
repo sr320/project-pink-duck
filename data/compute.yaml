@@ -39,7 +39,7 @@ steps:
   - step: "Functional annotation of bacterial reads (HUMAnN or DIAMOND)"
     phase: "1"
     host: raven
-    status: in_progress
+    status: done
     why: "DIAMOND against the eggNOG 5 proteins already on raven, all non-oyster reads"
   - step: "Classification against a large database with protists and algae"
     phase: "1"
