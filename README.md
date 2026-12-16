@@ -15,3 +15,7 @@ nutrient-enriched, Point Judith Pond, RI), with the 16S tables and notes in
   reads them.
 - `data/data_host.yaml`: where the large files live on gannet. Nothing large is committed.
 - `metadata/samples.tsv`, `metadata/sra_runs.tsv`: the 12 oysters and 24 SRA runs.
+
+## Running Phase 0
+
+The raven scripts for the mirror, reference and both feasibility gates are in [code/raven](code/raven/README.md). They have not been run yet.

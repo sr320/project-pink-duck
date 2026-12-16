@@ -1,0 +1,58 @@
+# Phase 0 on raven
+
+Five scripts, run in order from a checkout of this repo on raven. They have been
+syntax-checked but **not yet run**: expect to fix paths and tool options on the first pass.
+
+| Step | Script | Time (guess) | What it leaves |
+|---|---|---|---|
+| 1 | `00-setup.sh` | 1 min | Tool, disk and gannet checks; the gannet tree |
+| 2 | `01-mirror-sra.sh` | 2–4 h | 48 FASTQ files on gannet with `mirror_manifest.tsv` |
+| 3 | `02-reference.sh` | 2–3 h | Genome, gene BED, HISAT2 and Bismark indexes |
+| 4 | `03-gate-a.sh` | 1–2 h for two oysters | `analyses/00-gates/gate_a.tsv` |
+| 5 | `04-gate-b.sh` | under 1 h for two oysters | `analyses/00-gates/gate_b.tsv`, `gate_b_genes.tsv` |
+
+## Once
+
+```bash
+mamba env create -f code/raven/environment.yml
+```
+
+The scripts add the `pinkduck` env to `PATH` themselves if it exists; otherwise they use
+whatever is on `PATH`. `00-setup.sh` lists anything missing.
+
+Two things the scripts cannot guess:
+
+- `KRAKEN_DB`: a Kraken2 database directory. `00-setup.sh` lists the ones under `/home/shared`.
+- `SORTMERNA_DB` (optional): an rRNA reference FASTA. Without it gate A skips rRNA removal,
+  says so in the table, and the bacterial count then includes rRNA reads.
+
+## Run
+
+```bash
+export KRAKEN_DB=/path/to/kraken2/standard
+bash code/raven/00-setup.sh
+setsid nohup bash code/raven/01-mirror-sra.sh > mirror.log 2>&1 &
+setsid nohup bash code/raven/02-reference.sh > reference.log 2>&1 &
+bash code/raven/03-gate-a.sh          # BC.7.1 and BC.7.2 first
+bash code/raven/04-gate-b.sh
+```
+
+Steps 2 and 3 are independent and can run together. Then run both gates with `all`.
+
+## After each gate
+
+1. Look at the table the script prints.
+2. Edit the gate in `data/phases.yaml`: fill `measured`, set `status` to `pass`, `marginal` or `fail`.
+3. Commit `analyses/00-gates/` and `data/phases.yaml`, and push. The dashboard shows the table
+   under the gate and counts mirrored runs from gannet by itself.
+
+## Notes
+
+- Scratch is `/home/shared/16TB_HDD_01/$USER/pink-duck` (override with `PINKDUCK_WORK`). Nothing
+  there is safe until it is on gannet.
+- Every script is resumable: finished runs and oysters are skipped. To redo an oyster, delete
+  its `done` file in `gate-a/<oyster>/` or `gate-b/<oyster>/`.
+- `02-reference.sh` uses the NCBI primary assembly unless `MASKED_FA` points at the
+  haplotig-masked FASTA that PLAN.md calls for.
+- Gate B settings worth varying if mapping is poor: `CLIP=10` (bp off each read end),
+  `SCORE=L,0,-0.6` (Bismark `--score_min`). The klone sweep in PLAN.md section 10 is for this.

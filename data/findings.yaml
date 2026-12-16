@@ -31,6 +31,17 @@ hypotheses:
           - {key: pct_oyster, label: "% oyster", num: true, digits: 1}
           - {key: non_oyster_pairs, label: Non-oyster pairs, num: true}
           - {key: has_individual_data, label: Individual RNA-seq}
+      - title: Gate A. Read pairs per oyster after host and rRNA removal (code/raven/03-gate-a.sh).
+        file: analyses/00-gates/gate_a.tsv
+        columns:
+          - {key: sample, label: Oyster}
+          - {key: treatment, label: Treatment}
+          - {key: rna_batch, label: Batch}
+          - {key: clean_pairs, label: Clean pairs, num: true}
+          - {key: pct_oyster, label: "% oyster", num: true, digits: 1}
+          - {key: non_rrna_pairs, label: Non-host non-rRNA pairs, num: true}
+          - {key: bacteria_pairs, label: Bacterial pairs, num: true}
+          - {key: rrna_removed, label: rRNA removed}
     test: Module scores for nitrogen, one-carbon, SCFA, queuosine, cofactor, polyamine and MAMP genes from non-host RNA reads; treatment and bucket effects with batch in the model.
     evidence: hputnam/Cvir_Nut_Int scripts/16S_QIIME2_Gut_Analysis.md
   - id: H2
@@ -55,6 +66,16 @@ hypotheses:
           - {key: mbd_library, label: Library}
           - {key: mbd_prior_map_pct_it2, label: "% mapped", num: true, digits: 1}
           - {key: mbd_prior_cpg_meth_pct_it2, label: "% CpG methylated", num: true, digits: 1}
+      - title: Gate B. Re-mapping here (code/raven/04-gate-b.sh).
+        file: analyses/00-gates/gate_b.tsv
+        columns:
+          - {key: sample, label: Oyster}
+          - {key: treatment, label: Treatment}
+          - {key: mbd_library, label: Library}
+          - {key: pct_pairs_aligned, label: "% pairs aligned", num: true, digits: 1}
+          - {key: cpg_calls, label: CpG calls, num: true}
+          - {key: pct_cpg_meth, label: "% CpG methylated", num: true, digits: 1}
+          - {key: genes_ge_min, label: Genes with 20+ calls, num: true}
     test: Beta-binomial gene-level methylation and MBD read density against module scores; methylation against expression level, variability and exon usage.
     evidence: metadata/samples.tsv (mbd_prior_* columns)
   - id: H4
