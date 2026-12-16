@@ -19,7 +19,7 @@ hypotheses:
     claim: Bacterial functional activity in the gut varies among oysters and shifts with nutrient enrichment
     verdict: open
     updated: "2026-12-15"
-    text: Not tested. Needs gate A. The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. In Stevick's pooled metatranscriptomes, enrichment changed several broad bacterial pathways in the Northern gut but no nitrogen pathway, and its clearest effect across tissues was on the outer shell. The pooled gut metatranscriptomes below are a second, deeper source for this test.
+    text: Not tested. Gate A fails, so the individual RNA-seq cannot score bacterial pathways; the pooled gut metatranscriptomes below are now the main route. Composition from rRNA reads does shift with enrichment (see findings). The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. In Stevick's pooled metatranscriptomes, enrichment changed several broad bacterial pathways in the Northern gut but no nitrogen pathway, and its clearest effect across tissues was on the outer shell. 
     tables:
       - title: Stevick's pooled gut metatranscriptomes, one per bucket. Read statistics only; not yet analysed here.
         file: metadata/metatranscriptome_pools.tsv
@@ -48,7 +48,7 @@ hypotheses:
     claim: Bacterial metabolite pathways covary with host one-carbon and epigenetic-machinery gene expression
     verdict: open
     updated: "2026-12-15"
-    text: Not tested. This is the best-powered link, since both sides come from the full-depth RNA-seq.
+    text: Not tested. This was expected to be the best-powered link, but gate A fails, so the bacterial side can come from the individual RNA-seq only as community composition, not as pathways.
     test: Each candidate module score as a continuous covariate in a gene-set test (camera or roast) on its matched host set, with batch and tissue composition as covariates; matched random KO sets as the null.
     evidence: PLAN.md sections 2 and 5
   - id: H3
@@ -96,6 +96,11 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: The Delftia reads are DNA, and little bacterial mRNA is left in the individual libraries
+    text: "The libraries are stranded, so transcripts should match proteins on one strand. Reads matching mollusc proteins do (0.1 % on the other strand). Reads matching Delftia are split 57 to 43 and spread over about 5,000 of its genes at 98 % identity: that is contaminating DNA, not a gut resident's transcripts. Setting aside Delftia's order and leftover rRNA, 8,230 to 113,005 reads per oyster match other bacteria, and the strand split puts their real RNA at about 2,000 to 40,000 reads, 76,443 at the very most. The gate asks for 200,000. First 8 oysters; four are running. Bacteria with no close relative in eggNOG 5 would be missed."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/13-bacterial-function/strand.tsv
   - title: Enrichment has no host expression effect that stands out from bucket-to-bucket differences
     text: "Of 17,643 genes tested, 49 differ between enriched and control oysters at adjusted p < 0.05 (batch in the model). With bucket as a random effect, none do. The two control buckets differ from each other at 449 genes, more than any control bucket differs from any enriched one (79 to 378). None of the eight candidate gene sets passes a 5 % false discovery rate; histone methylation, sex markers and nitric oxide synthases are the closest (0.059 to 0.071, all higher in enriched). With two buckets per arm, only a large effect could have been seen."
     phase: "1"
@@ -107,20 +112,25 @@ findings:
     date: "2026-12-16"
     source: analyses/11-relatedness/expression_mantel.tsv
   - title: "Correction: most of the bacterial reads in the RNA-seq are probably reagent contamination"
-    text: "Delftia is 61 to 83 % of the pairs Kraken2 calls bacterial in all 12 oysters, with Cupriavidus at 2 to 4 %. Both are well-known contaminants of extraction and library reagents, the mixture is nearly the same in every animal, bucket and treatment, and Stevick's dissertation on the same oysters never mentions either. Two findings posted earlier today are withdrawn: that gate A passes, and that enriched oysters carry three times the bacterial share of controls. That difference is mostly Delftia, and contaminant share rises when a sample yields less RNA, so it may reflect RNA input. Not yet excluded: that Delftia is a real resident. No blank is available to check."
+    text: "Delftia is 61 to 83 % of the pairs Kraken2 calls bacterial in all 12 oysters, with Cupriavidus at 2 to 4 %. Both are well-known contaminants of extraction and library reagents, the mixture is nearly the same in every animal, bucket and treatment, and Stevick's dissertation on the same oysters never mentions either. Two findings posted earlier today are withdrawn: that gate A passes, and that enriched oysters carry three times the bacterial share of controls. That difference is mostly Delftia, and contaminant share rises when a sample yields less RNA, so it may reflect RNA input. The strand test above has since shown the Delftia reads are DNA. No blank is available to check the source."
     phase: "0"
     date: "2026-12-16"
     source: analyses/00-gates/gate_a_genera.tsv
-  - title: The bacterial rRNA reads look like an oyster gut, not like the contaminant
-    text: "First oyster only (BC.7.1). Of 1.3 million rRNA pairs, Kraken2 places 1.1 million in Bacteria, led at genus level by Vibrio (109,339), then Francisella and others, with Fusobacteriota also present and Delftia not among the leading genera. So a resident community is in these libraries, and rRNA may describe it better than the mRNA reads do. Genus calls from rRNA against this database are approximate. The other 11 oysters are running."
+  - title: Enriched oysters carry more bacterial rRNA and more Fusobacteriota
+    text: "Bacterial rRNA, which unlike the mRNA reads is almost free of Delftia (0.1 % or less), runs at 7,800 to 34,700 pairs per million in controls and 31,500 to 103,000 in enriched oysters (exact rank-sum p = 0.004). Fusobacteriota make up 1.2 to 7.8 % of it in controls and 7.7 to 26.1 % in enriched oysters, highest in bucket 11 (adjusted p = 0.017); Pseudomonadota and Actinomycetota are lower (adjusted p = 0.040 and 0.017). Both enriched buckets exceed both control buckets, but there are only two per arm and the p values treat oysters as independent. The load is relative to host RNA and depends on how well rRNA was depleted. The 16S data on the same oysters can check the Fusobacteriota result."
     phase: "1"
     date: "2026-12-16"
-    source: analyses/00-gates/rrna_BC.7.1_genera.tsv
+    source: analyses/14-rrna-community/community.tsv
   - title: Half of the methylation gap between arms is a change in which genes were captured
-    text: "Within genes, captured reads are 70.1 % methylated in controls and 63.1 % in enriched oysters, a gap of 7.1 points. 3.7 points come from enriched libraries capturing a different mix of genes and 3.4 from the same genes reading lower. Enriched libraries also hold more intergenic and upstream reads, which are less methylated, as a less specific capture would give. Over the 6,212 genes callable in all 12 oysters the averages are 73.0 % and 70.0 %, and 1 of 8,358 genes differs at adjusted p < 0.05. All control libraries precede all enriched ones in library order, so even the remaining 3 points cannot be assigned to treatment. C/T SNPs are not yet masked."
+    text: "With C/T SNPs masked, captured reads within genes are 70.6 % methylated in controls and 63.2 % in enriched oysters, a gap of 7.3 points. 3.8 points come from enriched libraries capturing a different mix of genes and 3.5 from the same genes reading lower. Enriched libraries also hold more intergenic and upstream reads, which are less methylated, as a less specific capture would give. Over the 6,115 genes callable in all 12 oysters the averages are 73.7 % and 70.6 %, and none of 8,237 genes differs at adjusted p < 0.05. All control libraries precede all enriched ones in library order, so even the remaining 3 points cannot be assigned to treatment. Masking SNPs changed little."
     phase: "1"
     date: "2026-12-16"
     source: analyses/12-methylation/methylation_summary.tsv
+  - title: More methylated genes are more highly and more steadily expressed
+    text: "Across 7,393 genes with both measurements, gene methylation rises with expression level (Spearman rho = 0.31) and falls with expression variability among oysters once level is removed (rho = -0.18), the pattern usually reported in bivalves. So the shallow methylation data carry real gene-level signal. This compares genes, not oysters, and says nothing yet about bacteria."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/12-methylation/methylation_by_expression.tsv
   - title: Gate B passes with 8,368 genes callable in at least 10 of 12 oysters
     text: "All 12 MBD-BS libraries re-mapped on raven. Bismark aligned 43 to 49 % of trimmed pairs, against 11 to 26 % in the Putnam lab runs, and gave 1.39 to 1.98 million CpG calls per oyster against 250,000 to 400,000. 8,368 genes have 20 or more calls in at least 10 oysters and 6,215 in all 12; the gate asks for 2,000."
     phase: "0"

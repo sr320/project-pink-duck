@@ -8,7 +8,7 @@ phases:
   - id: "1"
     title: Per-layer processing
     status: in_progress
-    note: Started 2026-12-16 on raven. Gene-level methylation done without the SNP mask; host expression and genotypes done; SNP-masked methylation, bacterial rRNA and the protein search of the bacterial reads are running or queued. Host expression, bacterial function from the non-host reads, and gene-level methylation, each to a per-sample table.
+    note: Started 2026-12-16 on raven. Host expression, genotypes, gene-level methylation (SNPs masked) and the rRNA community are done; the protein search of the non-oyster reads is done in 8 of 12 oysters. Host expression, bacterial function from the non-host reads, and gene-level methylation, each to a per-sample table.
   - id: "2"
     title: Integration
     status: not_started
@@ -29,7 +29,7 @@ gates:
     title: Bacterial reads in the RNA-seq
     question: Are there enough non-rRNA bacterial read pairs per sample to score metabolic modules?
     threshold: At least 200,000 non-rRNA bacterial pairs in most of the 12 samples
-    measured: "Corrected 2026-12-16. The first reading (9 of 12 oysters over 200,000 pairs) counted reagent contamination: Delftia is 61 to 83 % of the Kraken2 bacterial pairs in every library. Without common contaminant genera, 1,544 to 28,902 pairs per oyster are assigned to a genus. A protein search of all non-oyster reads, which Kraken2 left 76 to 94 % unclassified, is running and will settle it."
+    measured: "Corrected 2026-12-16. The first reading (9 of 12 oysters over 200,000 pairs) counted reagent contamination: Delftia is 61 to 83 % of the Kraken2 bacterial pairs in every library. Without common contaminant genera, 1,544 to 28,902 pairs per oyster are assigned to a genus. A protein search of all non-oyster reads (8 of 12 oysters so far) agrees: the Delftia reads are DNA, and at most 5,130 to 76,443 reads per oyster can be mRNA of other bacteria."
     status: fail
     if_fail: Coarse modules only; use the 12 pooled gut metatranscriptomes (11-76 M non-oyster pairs each) as a bucket-level layer.
   - id: B

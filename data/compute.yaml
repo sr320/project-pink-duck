@@ -24,12 +24,12 @@ steps:
   - step: "rRNA removal and Kraken2 standard database"
     phase: "1"
     host: raven
-    status: in_progress
+    status: done
     why: "Fits in 247 GB"
   - step: "Bismark re-mapping and gene-level methylation"
     phase: "1"
     host: raven
-    status: in_progress
+    status: done
     why: "About 1 M pairs per sample"
   - step: "Bismark parameter sweep"
     phase: "1"

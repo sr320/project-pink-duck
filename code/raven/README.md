@@ -70,5 +70,7 @@ Steps 2 and 3 are independent and can run together. Then run both gates with `al
 | `14-relatedness-expression.R` | Expression distance against genetic distance | 10 and 11 |
 | `12-methylation.sh` (`.R`) | Methylation per gene and feature class; run again after 11 to apply the mask | gate B |
 | `13-bacterial-function.sh` | DIAMOND of all non-oyster, non-rRNA reads against eggNOG 5, then annotation | gate A |
+| `15-bacterial-strand.py` | Strand test: are the bacterial protein hits RNA or contaminating DNA? | 13 |
+| `16-rrna-community.py` | Phylum shares and load from the bacterial rRNA reads | rRNA Kraken2 reports |
 
 `featureCounts`, `bcftools`, `plink` and `diamond` come from `/home/shared`, and R from `/usr/bin`.
