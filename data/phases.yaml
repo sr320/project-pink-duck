@@ -29,8 +29,8 @@ gates:
     title: Bacterial reads in the RNA-seq
     question: Are there enough non-rRNA bacterial read pairs per sample to score metabolic modules?
     threshold: At least 200,000 non-rRNA bacterial pairs in most of the 12 samples
-    measured: "2 of 12 oysters run: 294,700 non-rRNA bacterial pairs in BC.7.1 (deep batch, 44.7 M clean pairs) and 154,276 in BC.7.2 (shallow batch, 12.6 M). About 76 % of pairs are oyster; 93 to 94 % of the non-oyster, non-rRNA pairs are unclassified by Kraken2 standard. All 12 are running."
-    status: not_run
+    measured: "12 of 12 oysters run: 9 have 200,000 or more non-rRNA bacterial pairs (range 116,309 to 2,232,780). The three below are shallow-batch controls: BC.7.3 (116,309), BC.7.2 (154,276) and BC.9.3 (195,374). Kraken2 standard database, confidence 0.1."
+    status: pass
     if_fail: Coarse modules only; use the 12 pooled gut metatranscriptomes (11-76 M non-oyster pairs each) as a bucket-level layer.
   - id: B
     title: Usable methylation

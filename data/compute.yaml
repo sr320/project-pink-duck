@@ -14,8 +14,8 @@ steps:
   - step: "Gates A and B on two samples then all 12"
     phase: "0"
     host: raven
-    status: in_progress
-    why: "Fast turnaround while settings change. Gate B done on all 12; gate A running on two"
+    status: done
+    why: "Fast turnaround while settings change. Both gates run on all 12"
   - step: "Host alignment, counts, exon usage, SNPs for relatedness"
     phase: "1"
     host: raven

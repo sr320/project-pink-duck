@@ -96,8 +96,13 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
-  - title: First two oysters straddle the gate A threshold, and most non-oyster reads are unclassified
-    text: "Gate A on BC.7.1 and BC.7.2 (both control, bucket 7). After fastp, HISAT2 host removal and SortMeRNA, Kraken2 (standard database, confidence 0.1) assigns 294,700 pairs to bacteria in BC.7.1 and 154,276 in BC.7.2; the gate asks for 200,000. The difference is depth: BC.7.1 is from the deep batch (44.7 M clean pairs) and BC.7.2 from the shallow one (12.6 M), and bacteria are a larger share of BC.7.2 (1.2 % of clean pairs against 0.7 %). About 76 % of pairs are oyster and rRNA is only 7 to 12 % of the rest, so the RiboFree depletion worked. 93 to 94 % of the remaining pairs are unclassified, which the standard database cannot resolve: they may be oyster reads HISAT2 missed, diet algae, protists or unreferenced bacteria."
+  - title: Gate A passes in 9 of 12 oysters; the three misses are shallow-batch controls
+    text: "After fastp, HISAT2 host removal and SortMeRNA, Kraken2 (standard database, confidence 0.1) assigns 116,309 to 2,232,780 pairs per oyster to bacteria; the gate asks for 200,000 in most samples. All six deep-batch oysters and all three shallow-batch enriched oysters pass. The three shallow-batch controls fall short, BC.9.3 by under 5,000 pairs. rRNA is 4 to 30 % of non-oyster pairs. Kraken2 leaves 76 to 94 % of the non-oyster, non-rRNA pairs unclassified; they may be oyster reads HISAT2 missed, diet algae, protists or unreferenced bacteria."
+    phase: "0"
+    date: "2026-12-16"
+    source: analyses/00-gates/gate_a.tsv
+  - title: Enriched oysters carry about three times the bacterial read share of controls
+    text: "Bacterial pairs are 2.4 to 5.9 % of clean pairs in the six enriched oysters (mean 4.0 %) and 0.7 to 2.7 % in the six controls (mean 1.5 %); only one control, BC.9.2, reaches the enriched range. The oyster share is lower in enriched animals (61 to 72 % against 72 to 77 %). Sequencing batch is balanced, three deep and three shallow per arm, so depth does not explain it. Bucket could: there are two buckets per arm and bucket 11 is higher than bucket 12. Unequal bacterial depth between arms will also need handling when modules are compared."
     phase: "0"
     date: "2026-12-16"
     source: analyses/00-gates/gate_a.tsv
