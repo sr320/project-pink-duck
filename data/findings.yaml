@@ -19,7 +19,7 @@ hypotheses:
     claim: Bacterial functional activity in the gut varies among oysters and shifts with nutrient enrichment
     verdict: open
     updated: "2026-12-15"
-    text: Not tested. Gate A fails, so the individual RNA-seq cannot score bacterial pathways; the pooled gut metatranscriptomes below are now the main route. In composition, only lower Actinomycetota holds up in both rRNA and 16S across all three buckets per arm (see findings). The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. In Stevick's pooled metatranscriptomes, enrichment changed several broad bacterial pathways in the Northern gut but no nitrogen pathway, and its clearest effect across tissues was on the outer shell. 
+    text: Not tested. Gate A fails, so the individual RNA-seq cannot score bacterial pathways; the pooled gut metatranscriptomes below are now the main route. In composition, only lower Actinomycetota holds up in both the rRNA reads (two buckets per arm) and 16S (three per arm); see findings. The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. In Stevick's pooled metatranscriptomes, enrichment changed several broad bacterial pathways in the Northern gut but no nitrogen pathway, and its clearest effect across tissues was on the outer shell. 
     tables:
       - title: Stevick's pooled gut metatranscriptomes, one per bucket. Read statistics only; not yet analysed here.
         file: metadata/metatranscriptome_pools.tsv
