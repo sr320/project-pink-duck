@@ -41,8 +41,9 @@ for s in $S; do
     log "$s: Bismark paired"
     bismark --genome "$BG" --non_directional --score_min "$SCORE" -p $P --unmapped -o "$d/pe" --temp_dir "$d/bt" -1 "$t1" -2 "$t2" > "$d/pe.log" 2>&1
     log "$s: Bismark single-end on the pairs that failed"
-    bismark --genome "$BG" --non_directional --score_min "$SCORE" -p $P -o "$d/se" --temp_dir "$d/bt" \
-            "$d/pe/$(basename "$t1")_unmapped_reads_1.fq.gz,$d/pe/$(basename "$t2")_unmapped_reads_2.fq.gz" > "$d/se.log" 2>&1
+    for u in "$d/pe/$(basename "$t1")_unmapped_reads_1.fq.gz" "$d/pe/$(basename "$t2")_unmapped_reads_2.fq.gz"; do
+      bismark --genome "$BG" --non_directional --score_min "$SCORE" -p $P -o "$d/se" --temp_dir "$d/bt" "$u" >> "$d/se.log" 2>&1
+    done
     deduplicate_bismark --paired --output_dir "$d/pe" "$d"/pe/*_pe.bam > "$d/dedup.log" 2>&1
     for b in "$d"/se/*_bismark_bt2.bam; do deduplicate_bismark --single --output_dir "$d/se" "$b" >> "$d/dedup.log" 2>&1; done
     bismark_methylation_extractor --paired-end --no_overlap --bedGraph --gzip --parallel $P -o "$d/meth" "$d"/pe/*.deduplicated.bam > "$d/extract.log" 2>&1

@@ -1,0 +1,3 @@
+sample	treatment	bucket	mbd_library	raw_pairs	trimmed_pairs	pe_aligned_pairs	se_aligned_reads	pct_pairs_aligned	cpg_calls	cpg_sites	pct_cpg_meth	pct_chh_meth	genes_with_calls	genes_ge_min	min_calls	commit
+BC.7.1	control	7	HPB1	965843	951685	459837	73901	48.3	1756883	1229913	64.9	1.5	25084	11978	20	fb62eca
+BC.7.2	control	7	HPB2	990538	970968	462760	88210	47.7	1765000	1294498	61.8	1.3	25713	12542	20	fb62eca

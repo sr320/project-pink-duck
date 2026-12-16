@@ -96,6 +96,11 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: Re-mapping recovers about five times more CpG calls than the earlier runs
+    text: "First two oysters through gate B on raven (BC.7.1 and BC.7.2, both control). Bismark aligned 48 % of trimmed pairs, against 11 to 26 % in the Putnam lab runs, and gave 1.76 million CpG calls per oyster against 250,000 to 400,000. About 12,000 genes have 20 or more calls in each, and 9,768 in both; the gate asks for 2,000 in 10 of 12. CpG methylation of captured reads is 65 % and 62 %. The other ten oysters, including every enriched one, are still running."
+    phase: "0"
+    date: "2026-12-15"
+    source: analyses/00-gates/gate_b.tsv
   - title: Stevick's pools already show a gut response to enrichment at the Northern site
     text: "From the full dissertation (Chapter 3). In Northern gut pools, enrichment raised regulation and cell signaling and lowered RNA metabolism, antibiotic resistance, protein processing, sugars and fatty acids (SEED level 2, adjusted p < 0.01). No nitrogen pathway changed in the gut. Whole-profile tests gave p = 0.10, the smallest possible with three pools per arm. Two of the three enriched pools are the high-host ones, so host fraction may contribute."
     phase: "0"

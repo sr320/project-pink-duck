@@ -36,7 +36,7 @@ gates:
     title: Usable methylation
     question: How many genes have enough CpG calls for gene-level methylation?
     threshold: At least 2,000 genes with 20 or more CpG calls in 10 of 12 samples
-    measured: "Not run here. Putnam lab Bismark runs mapped 21-26 % (iteration 1) and 11-18 % (iteration 2) of pairs."
+    measured: "2 of 12 oysters run (BC.7.1, BC.7.2): 48 % of pairs aligned, 1.76 M CpG calls each, 11,978 and 12,542 genes with 20 or more calls; 9,768 genes pass in both. All 12 are running."
     status: not_run
     if_fail: Global and feature-class summaries only; H3 and H4 reported as underpowered; resequence.
   - id: C
