@@ -1,0 +1,27 @@
+# The experiment, shown as the Design section of the dashboard (PLAN.md section 1).
+# Sources: Hamilton (2018), Stevick (2019), hputnam/Cvir_Nut_Int, the experiment schematic deck.
+facts:
+  - {label: Animals, text: "Farmed juvenile Crassostrea virginica, about 3.5 cm, from a farm in Point Judith Pond, Rhode Island"}
+  - {label: Site, text: "Billington Cove, head of Point Judith Pond (41°25'17\"N 71°30'09\"W): the warmer, fresher, higher-nitrogen end"}
+  - {label: Treatment, text: "Milorganite slow-release fertilizer pellets, aiming for 20 µM added inorganic nitrogen, against ambient"}
+  - {label: Duration, text: "Deployed 8 June 2017; gut sampled August 2017"}
+  - {label: Layout, text: "Same-treatment buckets about 1 m apart; treatment groups about 10 m apart"}
+  - {label: Tissue, text: "One gut piece per oyster (over 30 mg, into RNAlater); DNA and RNA co-extracted from it"}
+# Every bucket at the site. assays: which data exist for its three sampled oysters.
+buckets:
+  - {bucket: "7", treatment: control, assays: [16S, RNA-seq, MBD-BS]}
+  - {bucket: "8", treatment: control, assays: [16S]}
+  - {bucket: "9", treatment: control, assays: [16S, RNA-seq, MBD-BS]}
+  - {bucket: "10", treatment: enriched, assays: [16S]}
+  - {bucket: "11", treatment: enriched, assays: [16S, RNA-seq, MBD-BS]}
+  - {bucket: "12", treatment: enriched, assays: [16S, RNA-seq, MBD-BS]}
+oysters_per_bucket: 30
+sampled_per_bucket: 3
+# The two routes from bacteria to host in the deck's conceptual model.
+routes:
+  - name: Metabolite route
+    hypotheses: H2, H3, H4
+    steps: [Nutrients, Bacterial metabolic pathways, "Cofactors (folate, B12, SCFA, NO)", Host methylation, Host expression]
+  - name: Pathogen route
+    hypotheses: H5
+    steps: [Nutrients, Pathogenic members, Host defence and hemocytes, Tissue mixture changes, Apparent methylation and expression shift]

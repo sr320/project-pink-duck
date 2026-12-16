@@ -1,0 +1,56 @@
+# Where each phase of PLAN.md stands, shown on the dashboard.
+# status: done | in_progress | not_started. Edit `note` and `status` as work moves.
+phases:
+  - id: "0"
+    title: Setup and feasibility gates
+    status: in_progress
+    note: Plan written 2026-12-15. Sample sheet built from SRA run info (12 oysters, 24 runs). Still to do - create the gannet tree, mirror the runs from raven, build references, run gates A and B on two samples.
+  - id: "1"
+    title: Per-layer processing
+    status: not_started
+    note: Host expression, bacterial function from the non-host reads, and gene-level methylation, each to a per-sample table.
+  - id: "2"
+    title: Integration
+    status: not_started
+    note: Global concordance between layers, then the pre-specified module-to-pathway tests, then exploratory factor models and mediation.
+  - id: "3"
+    title: Controls and sensitivity
+    status: not_started
+    note: Tissue composition, relatedness, bacterial load, matched random gene sets, leave-one-bucket-out.
+  - id: "4"
+    title: Synthesis
+    status: not_started
+    note: Verdict per hypothesis, power statement, recommendation on resequencing, manuscript figures.
+
+# The three gates of PLAN.md section 3. status: not_run | pass | marginal | fail.
+# `measured` stays empty until the gate has been run on this project's own mapping.
+gates:
+  - id: A
+    title: Bacterial reads in the RNA-seq
+    question: Are there enough non-rRNA bacterial read pairs per sample to score metabolic modules?
+    threshold: At least 200,000 non-rRNA bacterial pairs in most of the 12 samples
+    measured: ""
+    status: not_run
+    if_fail: Coarse modules only; lean on 16S-predicted function and the bucket-level metatranscriptomes.
+  - id: B
+    title: Usable methylation
+    question: How many genes have enough CpG calls for gene-level methylation?
+    threshold: At least 2,000 genes with 20 or more CpG calls in 10 of 12 samples
+    measured: ""
+    status: not_run
+    if_fail: Global and feature-class summaries only; H3 and H4 reported as underpowered; resequence.
+  - id: C
+    title: Metadata reconciled
+    question: Does one sheet link every run to oyster, bucket, treatment, RNA batch and 16S sample?
+    threshold: All 24 runs and 12 16S samples linked; MBD-BS instrument and completeness confirmed
+    measured: 24 of 24 runs and 12 of 12 16S IDs linked in metadata/samples.tsv; instrument and completeness not yet confirmed with the Putnam lab
+    status: marginal
+    if_fail: ""
+
+open_decisions:
+  - Is the MBD-BS deposit the complete run, and which instrument produced it? SRA lists NovaSeq 6000 with 2x300 bp reads, which that instrument does not produce.
+  - Do the 12 MBD-BS libraries or the DNA still exist, and can they be resequenced to 20-30 M pairs each?
+  - Which 16S V4V5 gut samples exist, and do they cover these 12 oysters?
+  - Accession for Stevick's Point Judith bucket-level metatranscriptomes (gut, Northern site).
+  - Were histology, sex or pathogen qPCR recorded for these individuals?
+  - Can klone write to gannet for this project, or do results go through raven?

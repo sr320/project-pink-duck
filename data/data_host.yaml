@@ -1,0 +1,17 @@
+# Where every large file of this project is kept (PLAN.md section 10). Nothing
+# large is committed; manifests list each file's URL, checksum and size.
+#
+# NOT YET CHECKED for this project: the directory below has to be created on
+# gannet. Sibling projects recorded that raven reaches gannet over SSH with key auth.
+host: gannet
+hostname: gannet.fish.washington.edu
+path: /volume1/v1_web/project-pink-duck
+url_base: https://gannet.fish.washington.edu/v1_web/project-pink-duck
+bioproject: PRJNA899931
+layout:
+  raw: "raw/PRJNA899931/"                # FASTQ; ledger raw/PRJNA899931/mirror_manifest.tsv
+  reference: "reference/"
+  host_expression: "host-expression/"
+  metatranscriptome: "metatranscriptome/"
+  methylation: "methylation/"
+  integration: "integration/"

@@ -1,0 +1,86 @@
+# Results shown on the dashboard. Edit as analyses finish.
+# verdict: supported | partly | not_supported | open
+# Every statement should be traceable to a file or URL named in `evidence` / `source`.
+# answer: the sentence or two at the top of the dashboard. Rewrite it and set as_of whenever a
+# hypothesis verdict changes; the page marks it as due for revision when any hypothesis's
+# `updated` is later than as_of.
+answer:
+  as_of: "2026-12-15"
+  text: >-
+    Not known yet. No reads have been analysed in this project. The data can test whether
+    bacterial pathway activity in the gut covaries with oyster gene expression and gene-level
+    methylation across 12 oysters; they cannot show which causes which, and the methylation
+    data are shallow.
+
+# One card per hypothesis of PLAN.md section 2. Optional per card:
+#   tables: [{title, file, columns: [{key, label, num, digits}]}]   (file is a TSV in the repo)
+hypotheses:
+  - id: H1
+    claim: Bacterial functional activity in the gut varies among oysters and shifts with nutrient enrichment
+    verdict: open
+    updated: "2026-12-15"
+    text: Not tested. Needs gate A. The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function.
+    test: Module scores for nitrogen, one-carbon, SCFA, queuosine, cofactor, polyamine and MAMP genes from non-host RNA reads; treatment and bucket effects with batch in the model.
+    evidence: hputnam/Cvir_Nut_Int scripts/16S_QIIME2_Gut_Analysis.md
+  - id: H2
+    claim: Bacterial metabolite pathways covary with host one-carbon and epigenetic-machinery gene expression
+    verdict: open
+    updated: "2026-12-15"
+    text: Not tested. This is the best-powered link, since both sides come from the full-depth RNA-seq.
+    test: Each candidate module score as a continuous covariate in a gene-set test (camera or roast) on its matched host set, with batch and tissue composition as covariates; matched random KO sets as the null.
+    evidence: PLAN.md sections 2 and 5
+  - id: H3
+    claim: Host gene-body methylation covaries with the same bacterial modules, and with expression
+    verdict: open
+    updated: "2026-12-15"
+    text: Not tested. Needs gate B. Prior mapping in the Putnam lab repository gave 250,000 to 400,000 CpG calls per sample, so only gene-level aggregates are possible.
+    test: Beta-binomial gene-level methylation and MBD read density against module scores; methylation against expression level, variability and exon usage.
+    evidence: metadata/samples.tsv (mbd_prior_* columns)
+  - id: H4
+    claim: Methylation accounts for part of the link between bacterial function and host expression
+    verdict: open
+    updated: "2026-12-15"
+    text: Not tested. Exploratory at n = 12; reported with a permutation null for the top module pair only.
+    test: Mediation of the microbe-expression association by gene-level methylation.
+    evidence: PLAN.md section 5
+
+  - id: H5
+    claim: Host expression follows pathogen load through immune genes rather than bacterial metabolites (the rival route)
+    verdict: open
+    updated: "2026-12-15"
+    text: Not tested. From the experiment schematic - nutrients may shift the community toward pathogens that draw a host defence response. If this holds and H2 does not, apparent methylation shifts may be hemocyte infiltration, a change in tissue mixture.
+    test: Pathogen read share and virulence-gene expression against host immune and hemocyte gene sets; then H2 and H3 re-tested with hemocyte share as a covariate.
+    evidence: ExperimentSchematic_ConceptualModel.pptx, slide 2; PLAN.md section 2
+
+# Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
+findings:
+  - title: Treatment and position are confounded
+    text: "Buckets of the same treatment sat about 1 m apart and the ambient and enriched groups about 10 m apart, to keep fertilizer out of the ambient buckets. A treatment effect cannot be separated from a location effect within the cove."
+    phase: "0"
+    date: "2026-12-15"
+    source: https://digitalcommons.uri.edu/theses/1334
+  - title: Two more buckets have 16S only
+    text: "16S V6 covers all 18 Northern gut samples from six buckets. RNA-seq and MBD-BS cover 12 of them (buckets 7, 9, 11, 12); buckets 8 (ambient) and 10 (enriched) have 16S only."
+    phase: "0"
+    date: "2026-12-15"
+    source: https://github.com/hputnam/Cvir_Nut_Int/blob/master/metadata/PJ_V6Samples_Metadata.tsv
+  - title: The methylation libraries are very shallow
+    text: "The 12 MBD-BS runs hold 0.86 to 1.54 million read pairs each. In the Putnam lab's Bismark run, 97,000 to 152,000 pairs aligned per sample (11 to 17 % of trimmed pairs), giving 248,000 to 401,000 CpG calls. Single-CpG differential methylation is not possible."
+    phase: "0"
+    date: "2026-12-15"
+    source: https://github.com/hputnam/Cvir_Nut_Int/blob/master/output/MBDBS/JA/bismark2_summary_report.txt
+  - title: The RNA-seq is total RNA in two depth batches
+    text: "Libraries are Zymo RiboFree total RNA, not poly-A selected, so non-host reads may include bacterial transcripts. Six samples have 34 to 48 million pairs (NS) and six have 11 to 13 million (DB); each batch has three control and three enriched oysters."
+    phase: "0"
+    date: "2026-12-15"
+    source: metadata/samples.tsv
+  - title: Two buckets per treatment
+    text: "The 12 oysters are three from each of four buckets at the Northern site: 7 and 9 ambient, 11 and 12 enriched. August high-tide ammonium was 38 to 40 µM in the enriched buckets and 39 to 55 µM in the ambient ones, so the analysis treats oysters as individuals blocked by bucket rather than resting on the treatment contrast."
+    phase: "0"
+    date: "2026-12-15"
+    source: https://github.com/hputnam/Cvir_Nut_Int/blob/master/metadata/PJ_V6Samples_Metadata.tsv
+  - title: The whole BioProject is 28 GB
+    text: "23.4 GB of RNA-seq (64.9 Gb) and 4.5 GB of MBD-BS (7.3 Gb) as SRA files. Raven can hold and run nearly all of it; klone is for database-heavy annotation, co-assembly and permutation arrays."
+    phase: "0"
+    date: "2026-12-15"
+    source: metadata/sra_runs.tsv

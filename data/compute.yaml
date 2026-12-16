@@ -1,0 +1,68 @@
+# Each compute step and where it runs (PLAN.md section 10), shown on the dashboard.
+# host: raven | klone | mac.  status: done | in_progress | not_started | conditional
+steps:
+  - step: "Mirror 24 SRA runs to gannet with checksums"
+    phase: "0"
+    host: raven
+    status: not_started
+    why: "Key access to gannet; no Hyak time"
+  - step: "References and indexes (C_virginica-3.0, haplotig-masked)"
+    phase: "0"
+    host: raven
+    status: not_started
+    why: "One-off"
+  - step: "Gates A and B on two samples then all 12"
+    phase: "0"
+    host: raven
+    status: not_started
+    why: "Fast turnaround while settings change"
+  - step: "Host alignment, counts, exon usage, SNPs for relatedness"
+    phase: "1"
+    host: raven
+    status: not_started
+    why: "12 samples fit one node"
+  - step: "rRNA removal and Kraken2 standard database"
+    phase: "1"
+    host: raven
+    status: not_started
+    why: "Fits in 247 GB"
+  - step: "Bismark re-mapping and gene-level methylation"
+    phase: "1"
+    host: raven
+    status: not_started
+    why: "About 1 M pairs per sample"
+  - step: "Bismark parameter sweep"
+    phase: "1"
+    host: klone
+    status: conditional
+    why: "Array on ckpt-all; only if gate B is marginal"
+  - step: "Functional annotation of bacterial reads (HUMAnN or DIAMOND)"
+    phase: "1"
+    host: klone
+    status: conditional
+    why: "Array on ckpt-all, one task per sample; only if gate A passes"
+  - step: "Classification against a large database with protists and algae"
+    phase: "1"
+    host: klone
+    status: not_started
+    why: "srlab cpu-g2-mem2x (503 GB)"
+  - step: "Metatranscriptome co-assembly and annotation"
+    phase: "1"
+    host: klone
+    status: conditional
+    why: "Memory; non-preemptible; only if depth allows"
+  - step: "Permutation nulls for integration tests"
+    phase: "2"
+    host: klone
+    status: not_started
+    why: "Array on ckpt-all; minutes per task"
+  - step: "DESeq2, WGCNA, DIABLO, MOFA2, figures"
+    phase: "2"
+    host: raven
+    status: not_started
+    why: "Small tables from gannet"
+  - step: "Resequenced MBD-BS or WGBS"
+    phase: "1"
+    host: klone
+    status: conditional
+    why: "Array on ckpt-all; only if new data arrive"
