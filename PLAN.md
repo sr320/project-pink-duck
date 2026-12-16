@@ -1,7 +1,7 @@
 # Analysis plan: do bacterial function and metabolites shape oyster epigenetics and gene expression?
 
 Dataset: NCBI BioProject PRJNA899931, "Point Judith Oyster Nutrition" (*Crassostrea virginica* gut, nutrient-enriched vs. ambient).
-Companion material: `hputnam/Cvir_Nut_Int`, Stevick (2019) dissertation Ch. 3, Hamilton (2018) thesis and Hamilton et al. (2026) MEPS supplement, and the draft manuscript outline.
+Companion material: `hputnam/Cvir_Nut_Int` (private; used with the Putnam lab's agreement), Stevick (2019) dissertation Ch. 3, Hamilton (2018) thesis and Hamilton et al. (2026) MEPS supplement, and the draft manuscript outline.
 
 ## 1. What the data can and cannot support
 

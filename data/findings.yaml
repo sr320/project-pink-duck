@@ -19,7 +19,7 @@ hypotheses:
     claim: Bacterial functional activity in the gut varies among oysters and shifts with nutrient enrichment
     verdict: open
     updated: "2026-12-15"
-    text: Not tested. Gate A fails, so the individual RNA-seq cannot score bacterial pathways; the pooled gut metatranscriptomes below are now the main route. Composition from rRNA reads does shift with enrichment (see findings). The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. In Stevick's pooled metatranscriptomes, enrichment changed several broad bacterial pathways in the Northern gut but no nitrogen pathway, and its clearest effect across tissues was on the outer shell. 
+    text: Not tested. Gate A fails, so the individual RNA-seq cannot score bacterial pathways; the pooled gut metatranscriptomes below are now the main route. In composition, only lower Actinomycetota holds up in both rRNA and 16S across all three buckets per arm (see findings). The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. In Stevick's pooled metatranscriptomes, enrichment changed several broad bacterial pathways in the Northern gut but no nitrogen pathway, and its clearest effect across tissues was on the outer shell. 
     tables:
       - title: Stevick's pooled gut metatranscriptomes, one per bucket. Read statistics only; not yet analysed here.
         file: metadata/metatranscriptome_pools.tsv
@@ -96,6 +96,11 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: 16S confirms the rRNA community but not an enrichment effect on Fusobacteriota
+    text: "16S V6 reads from the Putnam lab cover the same 12 oysters plus buckets 8 and 10. The two methods rank oysters by Fusobacteriota share almost alike (rho = 0.90), so the signal is real, but it is mostly bucket 11 (5.7 % of 16S reads). Enriched bucket 10 (0.4 %) is as low as controls, and control bucket 8 (1.3 %) is above bucket 12 (1.2 %); over 18 oysters p = 0.30. Actinomycetota are lower in all three enriched buckets (1.8 to 2.2 %) than in all three controls (4.9 to 6.6 %), p = 0.0008, and p = 0.006 with unassigned reads left out. At bucket level that is p = 0.10, the smallest three per arm can give. The Pseudomonadota difference disappears once unassigned reads are left out (p = 0.80). No 16S read is assigned to Delftia, which fits contamination of the RNA libraries."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/15-16s-check/phylum_tests_16s.tsv
   - title: The Delftia reads are DNA, and little bacterial mRNA is left in the individual libraries
     text: "The libraries are stranded, so transcripts should match proteins on one strand. Reads matching mollusc proteins do (0.1 % on the other strand). Reads matching Delftia are split 57 to 43 and spread over about 5,000 of its genes at 98 % identity: that is contaminating DNA, not a gut resident's transcripts. Setting aside Delftia's order and leftover rRNA, 8,230 to 113,005 reads per oyster match other bacteria, and the strand split puts their real RNA at about 2,000 to 40,000 reads, 76,443 at the very most. The gate asks for 200,000. All 12 oysters. Bacteria with no close relative in eggNOG 5 would be missed."
     phase: "1"
@@ -116,8 +121,8 @@ findings:
     phase: "0"
     date: "2026-12-16"
     source: analyses/00-gates/gate_a_genera.tsv
-  - title: Enriched oysters carry more bacterial rRNA and more Fusobacteriota
-    text: "Bacterial rRNA, which unlike the mRNA reads is almost free of Delftia (0.1 % or less), runs at 7,800 to 34,700 pairs per million in controls and 31,500 to 103,000 in enriched oysters (exact rank-sum p = 0.004). Fusobacteriota make up 1.2 to 7.8 % of it in controls and 7.7 to 26.1 % in enriched oysters, highest in bucket 11 (adjusted p = 0.017); Pseudomonadota and Actinomycetota are lower (adjusted p = 0.040 and 0.017). Both enriched buckets exceed both control buckets, but there are only two per arm and the p values treat oysters as independent. The load is relative to host RNA and depends on how well rRNA was depleted. Stevick's pools of the same buckets point the other way on load: buckets 11 and 12 had the most oyster reads (35 and 56 %, against 2 to 4 % in buckets 7 and 9), so the load difference is not settled. The 16S data on the same oysters can check the Fusobacteriota result."
+  - title: Enriched oysters carry more bacterial rRNA; the Fusobacteriota difference is mostly one bucket
+    text: "Bacterial rRNA, which unlike the mRNA reads is almost free of Delftia (0.1 % or less), runs at 7,800 to 34,700 pairs per million in controls and 31,500 to 103,000 in enriched oysters (exact rank-sum p = 0.004). Fusobacteriota make up 1.2 to 7.8 % of it in controls and 7.7 to 26.1 % in enriched oysters, highest in bucket 11 (adjusted p = 0.017); Pseudomonadota and Actinomycetota are lower (adjusted p = 0.040 and 0.017). Both enriched buckets exceed both control buckets, but there are only two per arm and the p values treat oysters as independent. The load is relative to host RNA and depends on how well rRNA was depleted. Stevick's pools of the same buckets point the other way on load: buckets 11 and 12 had the most oyster reads (35 and 56 %, against 2 to 4 % in buckets 7 and 9), so the load difference is not settled. Correction: 16S data, which add buckets 8 and 10, show the Fusobacteriota difference is mostly bucket 11, not enrichment (finding above)."
     phase: "1"
     date: "2026-12-16"
     source: analyses/14-rrna-community/community.tsv
