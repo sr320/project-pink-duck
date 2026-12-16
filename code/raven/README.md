@@ -59,3 +59,15 @@ Steps 2 and 3 are independent and can run together. Then run both gates with `al
   haplotig-masked FASTA that PLAN.md calls for.
 - Gate B settings worth varying if mapping is poor: `CLIP=10` (bp off each read end),
   `SCORE=L,0,-0.6` (Bismark `--score_min`). The klone sweep in PLAN.md section 10 is for this.
+
+## Phase 1
+
+| Script | Does | Needs |
+|---|---|---|
+| `05-contaminant-genera.py` | Splits the gate A bacterial pairs into common reagent-contaminant genera and the rest | gate A |
+| `10-host-expression.sh` (`.R`) | Gene counts, DESeq2, candidate gene sets | gate A BAMs |
+| `11-relatedness.sh` | SNPs from the RNA-seq, genetic distance, C/T SNP mask | gate A BAMs |
+| `12-methylation.sh` (`.R`) | Methylation per gene and feature class; run again after 11 to apply the mask | gate B |
+| `13-bacterial-function.sh` | DIAMOND of all non-oyster, non-rRNA reads against eggNOG 5, then annotation | gate A |
+
+`featureCounts`, `bcftools`, `plink` and `diamond` come from `/home/shared`, and R from `/usr/bin`.

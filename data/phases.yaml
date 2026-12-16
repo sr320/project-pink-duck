@@ -3,12 +3,12 @@
 phases:
   - id: "0"
     title: Setup and feasibility gates
-    status: in_progress
-    note: Plan written 2026-12-15. Sample sheet built from SRA run info (12 oysters, 24 runs), with oyster size and earlier mapping statistics added from the Putnam lab files. Still to do - create the gannet tree, mirror the runs from raven, build references, run gates A and B on two samples.
+    status: done
+    note: Finished 2026-12-16. 24 runs mirrored to gannet, references built, gates A and B run on all 12 oysters. Gate B passes. Gate A was first recorded as a pass and then withdrawn, because most of the bacterial reads are a reagent contaminant.
   - id: "1"
     title: Per-layer processing
-    status: not_started
-    note: Host expression, bacterial function from the non-host reads, and gene-level methylation, each to a per-sample table.
+    status: in_progress
+    note: Started 2026-12-16 on raven. Gene-level methylation done without the SNP mask; gene counts, genotypes, and the protein search of the bacterial reads are running. Host expression, bacterial function from the non-host reads, and gene-level methylation, each to a per-sample table.
   - id: "2"
     title: Integration
     status: not_started
@@ -29,8 +29,8 @@ gates:
     title: Bacterial reads in the RNA-seq
     question: Are there enough non-rRNA bacterial read pairs per sample to score metabolic modules?
     threshold: At least 200,000 non-rRNA bacterial pairs in most of the 12 samples
-    measured: "12 of 12 oysters run: 9 have 200,000 or more non-rRNA bacterial pairs (range 116,309 to 2,232,780). The three below are shallow-batch controls: BC.7.3 (116,309), BC.7.2 (154,276) and BC.9.3 (195,374). Kraken2 standard database, confidence 0.1."
-    status: pass
+    measured: "Corrected 2026-12-16. The first reading (9 of 12 oysters over 200,000 pairs) counted reagent contamination: Delftia is 61 to 83 % of the Kraken2 bacterial pairs in every library. Without common contaminant genera, 1,544 to 28,902 pairs per oyster are assigned to a genus. A protein search of all non-oyster reads, which Kraken2 left 76 to 94 % unclassified, is running and will settle it."
+    status: fail
     if_fail: Coarse modules only; use the 12 pooled gut metatranscriptomes (11-76 M non-oyster pairs each) as a bucket-level layer.
   - id: B
     title: Usable methylation
@@ -48,6 +48,7 @@ gates:
     if_fail: ""
 
 open_decisions:
+  - Were extraction or library blanks sequenced with the RNA-seq? They would show directly whether Delftia and Cupriavidus came from reagents.
   - Which MBD-BS libraries were in each capture batch (nine on the first day, three on the next)?
   - Who in the Putnam lab is still analysing these data, and how should the work be divided?
   - Why do 2-6 % of reads map to oyster in some gut pools and 35-56 % in others?

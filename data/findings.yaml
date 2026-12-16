@@ -31,7 +31,7 @@ hypotheses:
           - {key: pct_oyster, label: "% oyster", num: true, digits: 1}
           - {key: non_oyster_pairs, label: Non-oyster pairs, num: true}
           - {key: has_individual_data, label: Individual RNA-seq}
-      - title: Gate A. Read pairs per oyster after host and rRNA removal (code/raven/03-gate-a.sh).
+      - title: Gate A. Read pairs per oyster after host and rRNA removal (code/raven/03-gate-a.sh). The bacterial column is 61 to 83 % Delftia, a likely reagent contaminant.
         file: analyses/00-gates/gate_a.tsv
         columns:
           - {key: sample, label: Oyster}
@@ -96,16 +96,21 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
-  - title: Gate A passes in 9 of 12 oysters; the three misses are shallow-batch controls
-    text: "After fastp, HISAT2 host removal and SortMeRNA, Kraken2 (standard database, confidence 0.1) assigns 116,309 to 2,232,780 pairs per oyster to bacteria; the gate asks for 200,000 in most samples. All six deep-batch oysters and all three shallow-batch enriched oysters pass. The three shallow-batch controls fall short, BC.9.3 by under 5,000 pairs. rRNA is 4 to 30 % of non-oyster pairs. Kraken2 leaves 76 to 94 % of the non-oyster, non-rRNA pairs unclassified; they may be oyster reads HISAT2 missed, diet algae, protists or unreferenced bacteria."
+  - title: "Correction: most of the bacterial reads in the RNA-seq are probably reagent contamination"
+    text: "Delftia is 61 to 83 % of the pairs Kraken2 calls bacterial in all 12 oysters, with Cupriavidus at 2 to 4 %. Both are well-known contaminants of extraction and library reagents, the mixture is nearly the same in every animal, bucket and treatment, and Stevick's dissertation on the same oysters never mentions either. Two findings posted earlier today are withdrawn: that gate A passes, and that enriched oysters carry three times the bacterial share of controls. That difference is mostly Delftia, and contaminant share rises when a sample yields less RNA, so it may reflect RNA input. Not yet excluded: that Delftia is a real resident. No blank is available to check."
     phase: "0"
     date: "2026-12-16"
-    source: analyses/00-gates/gate_a.tsv
-  - title: Enriched oysters carry about three times the bacterial read share of controls
-    text: "Bacterial pairs are 2.4 to 5.9 % of clean pairs in the six enriched oysters (mean 4.0 %) and 0.7 to 2.7 % in the six controls (mean 1.5 %); only one control, BC.9.2, reaches the enriched range. The oyster share is lower in enriched animals (61 to 72 % against 72 to 77 %). Sequencing batch is balanced, three deep and three shallow per arm, so depth does not explain it. Bucket could: there are two buckets per arm and bucket 11 is higher than bucket 12. Unequal bacterial depth between arms will also need handling when modules are compared."
-    phase: "0"
+    source: analyses/00-gates/gate_a_genera.tsv
+  - title: The bacterial rRNA reads look like an oyster gut, not like the contaminant
+    text: "First oyster only (BC.7.1). Of 1.3 million rRNA pairs, Kraken2 places 1.1 million in Bacteria, led at genus level by Vibrio (109,339), then Francisella and others, with Fusobacteriota also present and Delftia not among the leading genera. So a resident community is in these libraries, and rRNA may describe it better than the mRNA reads do. Genus calls from rRNA against this database are approximate. The other 11 oysters are running."
+    phase: "1"
     date: "2026-12-16"
-    source: analyses/00-gates/gate_a.tsv
+    source: analyses/00-gates/rrna_BC.7.1_genera.tsv
+  - title: Half of the methylation gap between arms is a change in which genes were captured
+    text: "Within genes, captured reads are 70.1 % methylated in controls and 63.1 % in enriched oysters, a gap of 7.1 points. 3.7 points come from enriched libraries capturing a different mix of genes and 3.4 from the same genes reading lower. Enriched libraries also hold more intergenic and upstream reads, which are less methylated, as a less specific capture would give. Over the 6,212 genes callable in all 12 oysters the averages are 73.0 % and 70.0 %, and 1 of 8,358 genes differs at adjusted p < 0.05. All control libraries precede all enriched ones in library order, so even the remaining 3 points cannot be assigned to treatment. C/T SNPs are not yet masked."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/12-methylation/methylation_summary.tsv
   - title: Gate B passes with 8,368 genes callable in at least 10 of 12 oysters
     text: "All 12 MBD-BS libraries re-mapped on raven. Bismark aligned 43 to 49 % of trimmed pairs, against 11 to 26 % in the Putnam lab runs, and gave 1.39 to 1.98 million CpG calls per oyster against 250,000 to 400,000. 8,368 genes have 20 or more calls in at least 10 oysters and 6,215 in all 12; the gate asks for 2,000."
     phase: "0"

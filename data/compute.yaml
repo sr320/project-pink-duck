@@ -19,17 +19,17 @@ steps:
   - step: "Host alignment, counts, exon usage, SNPs for relatedness"
     phase: "1"
     host: raven
-    status: not_started
+    status: in_progress
     why: "12 samples fit one node"
   - step: "rRNA removal and Kraken2 standard database"
     phase: "1"
     host: raven
-    status: not_started
+    status: in_progress
     why: "Fits in 247 GB"
   - step: "Bismark re-mapping and gene-level methylation"
     phase: "1"
     host: raven
-    status: not_started
+    status: in_progress
     why: "About 1 M pairs per sample"
   - step: "Bismark parameter sweep"
     phase: "1"
@@ -38,9 +38,9 @@ steps:
     why: "Array on ckpt-all; only if gate B is marginal"
   - step: "Functional annotation of bacterial reads (HUMAnN or DIAMOND)"
     phase: "1"
-    host: klone
-    status: conditional
-    why: "Array on ckpt-all, one task per sample; only if gate A passes"
+    host: raven
+    status: in_progress
+    why: "DIAMOND against the eggNOG 5 proteins already on raven, all non-oyster reads"
   - step: "Classification against a large database with protists and algae"
     phase: "1"
     host: klone

@@ -1,0 +1,73 @@
+sample	treatment	bucket	class	sites	calls	pct_calls	pct_meth
+BC.7.1	control	7	mitochondrion	590	1342	NA	2.09
+BC.7.1	control	7	CDS	425962	714237	40.68	76.23
+BC.7.1	control	7	UTR or non-coding exon	53289	76933	4.38	61.96
+BC.7.1	control	7	intron	488876	645525	36.77	63.46
+BC.7.1	control	7	1 kb upstream	22059	26265	1.5	37.35
+BC.7.1	control	7	intergenic	239137	292581	16.67	44.06
+BC.7.2	control	7	mitochondrion	712	1807	NA	1.66
+BC.7.2	control	7	CDS	429721	674395	38.25	74.58
+BC.7.2	control	7	UTR or non-coding exon	58565	80556	4.57	58.98
+BC.7.2	control	7	intron	518644	665220	37.73	60.93
+BC.7.2	control	7	1 kb upstream	25115	30148	1.71	33.71
+BC.7.2	control	7	intergenic	261741	312874	17.74	40.1
+BC.7.3	control	7	mitochondrion	650	1436	NA	0.49
+BC.7.3	control	7	CDS	410992	703583	41.38	77.41
+BC.7.3	control	7	UTR or non-coding exon	50221	75600	4.45	63.03
+BC.7.3	control	7	intron	452176	602984	35.46	64.76
+BC.7.3	control	7	1 kb upstream	21945	27569	1.62	39.05
+BC.7.3	control	7	intergenic	232184	290546	17.09	46.02
+BC.9.1	control	9	mitochondrion	270	403	NA	31.51
+BC.9.1	control	9	CDS	371072	543312	36.15	79.14
+BC.9.1	control	9	UTR or non-coding exon	54572	73620	4.9	66.29
+BC.9.1	control	9	intron	476511	600056	39.93	68.18
+BC.9.1	control	9	1 kb upstream	21192	24787	1.65	37.74
+BC.9.1	control	9	intergenic	219311	261167	17.38	45.47
+BC.9.2	control	9	mitochondrion	597	1745	NA	1.43
+BC.9.2	control	9	CDS	372382	586449	42.32	72.99
+BC.9.2	control	9	UTR or non-coding exon	45459	64210	4.63	57.46
+BC.9.2	control	9	intron	369137	465898	33.62	59.37
+BC.9.2	control	9	1 kb upstream	19537	23509	1.7	32.39
+BC.9.2	control	9	intergenic	206810	245821	17.74	37.43
+BC.9.3	control	9	mitochondrion	513	957	NA	0.94
+BC.9.3	control	9	CDS	387285	620186	39.99	76.03
+BC.9.3	control	9	UTR or non-coding exon	49035	68283	4.4	61.31
+BC.9.3	control	9	intron	443396	571132	36.83	63.69
+BC.9.3	control	9	1 kb upstream	20663	24258	1.56	35.79
+BC.9.3	control	9	intergenic	220962	266992	17.22	43.4
+BC.11.1	enriched	11	mitochondrion	801	4495	NA	1.05
+BC.11.1	enriched	11	CDS	399817	600005	38.53	73.8
+BC.11.1	enriched	11	UTR or non-coding exon	53285	70914	4.55	57
+BC.11.1	enriched	11	intron	456960	562463	36.12	58.8
+BC.11.1	enriched	11	1 kb upstream	24139	28485	1.83	30.76
+BC.11.1	enriched	11	intergenic	253616	295540	18.98	35.39
+BC.11.2	enriched	11	mitochondrion	469	790	NA	1.39
+BC.11.2	enriched	11	CDS	392611	614664	40.23	74.19
+BC.11.2	enriched	11	UTR or non-coding exon	49628	67547	4.42	58.39
+BC.11.2	enriched	11	intron	437233	550256	36.01	60.32
+BC.11.2	enriched	11	1 kb upstream	22271	25719	1.68	32.02
+BC.11.2	enriched	11	intergenic	229715	269803	17.66	38.78
+BC.11.3	enriched	11	mitochondrion	697	2188	NA	0.96
+BC.11.3	enriched	11	CDS	411655	573671	34.01	67.93
+BC.11.3	enriched	11	UTR or non-coding exon	62176	77569	4.6	49.68
+BC.11.3	enriched	11	intron	530662	641243	38.02	52.2
+BC.11.3	enriched	11	1 kb upstream	30400	33605	1.99	21.86
+BC.11.3	enriched	11	intergenic	315545	360515	21.38	28.32
+BC.12.1	enriched	12	mitochondrion	725	2549	NA	1.18
+BC.12.1	enriched	12	CDS	402701	616836	37.34	72.35
+BC.12.1	enriched	12	UTR or non-coding exon	54710	71704	4.34	53.91
+BC.12.1	enriched	12	intron	480034	599166	36.27	56.85
+BC.12.1	enriched	12	1 kb upstream	27314	31319	1.9	26.38
+BC.12.1	enriched	12	intergenic	286576	332724	20.14	32.68
+BC.12.2	enriched	12	mitochondrion	715	1771	NA	1.13
+BC.12.2	enriched	12	CDS	373426	526228	35.6	71.86
+BC.12.2	enriched	12	UTR or non-coding exon	53215	67429	4.56	52.86
+BC.12.2	enriched	12	intron	455251	548574	37.11	56.12
+BC.12.2	enriched	12	1 kb upstream	26802	30871	2.09	26.1
+BC.12.2	enriched	12	intergenic	268531	305239	20.65	31.56
+BC.12.3	enriched	12	mitochondrion	804	4004	NA	0.85
+BC.12.3	enriched	12	CDS	456604	630788	31.94	63.03
+BC.12.3	enriched	12	UTR or non-coding exon	75494	92686	4.69	41.55
+BC.12.3	enriched	12	intron	596966	718046	36.36	45.6
+BC.12.3	enriched	12	1 kb upstream	44818	49920	2.53	15.71
+BC.12.3	enriched	12	intergenic	422376	483183	24.47	20.25

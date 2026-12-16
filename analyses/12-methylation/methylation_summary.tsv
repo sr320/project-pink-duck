@@ -1,0 +1,14 @@
+measure	value
+SNP mask applied	no
+genes passing (20+ calls in 10+ oysters)	8358
+genic calls, control: % methylated	70.13
+genic calls, enriched: % methylated	63.05
+difference, points	-7.08
+  from the same genes changing level	-3.41
+  from a different mix of genes captured	-3.67
+equal-weight mean over genes callable in all 12, control	72.96
+equal-weight mean over genes callable in all 12, enriched	70.02
+genes callable in all 12	6212
+genes with padj < 0.05, enriched v control	1
+  of which lower in enriched	1
+median per-gene difference, points	-2.55
