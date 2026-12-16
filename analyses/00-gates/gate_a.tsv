@@ -1,0 +1,3 @@
+sample	treatment	bucket	rna_batch	raw_pairs	clean_pairs	pct_oyster	non_oyster_pairs	rrna_pairs	non_rrna_pairs	bacteria_pairs	archaea_pairs	eukaryote_pairs	unclassified_pairs	rrna_removed	commit
+BC.7.1	control	7	NS	48149029	44696867	76.5	10511795	1310241	9201554	294700	96	63275	8680029	yes	fb62eca
+BC.7.2	control	7	DB	13434073	12612837	75.7	3068625	204531	2864094	154276	77	28115	2665935	yes	fb62eca

@@ -96,6 +96,11 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: First two oysters straddle the gate A threshold, and most non-oyster reads are unclassified
+    text: "Gate A on BC.7.1 and BC.7.2 (both control, bucket 7). After fastp, HISAT2 host removal and SortMeRNA, Kraken2 (standard database, confidence 0.1) assigns 294,700 pairs to bacteria in BC.7.1 and 154,276 in BC.7.2; the gate asks for 200,000. The difference is depth: BC.7.1 is from the deep batch (44.7 M clean pairs) and BC.7.2 from the shallow one (12.6 M), and bacteria are a larger share of BC.7.2 (1.2 % of clean pairs against 0.7 %). About 76 % of pairs are oyster and rRNA is only 7 to 12 % of the rest, so the RiboFree depletion worked. 93 to 94 % of the remaining pairs are unclassified, which the standard database cannot resolve: they may be oyster reads HISAT2 missed, diet algae, protists or unreferenced bacteria."
+    phase: "0"
+    date: "2026-12-16"
+    source: analyses/00-gates/gate_a.tsv
   - title: Gate B passes with 8,368 genes callable in at least 10 of 12 oysters
     text: "All 12 MBD-BS libraries re-mapped on raven. Bismark aligned 43 to 49 % of trimmed pairs, against 11 to 26 % in the Putnam lab runs, and gave 1.39 to 1.98 million CpG calls per oyster against 250,000 to 400,000. 8,368 genes have 20 or more calls in at least 10 oysters and 6,215 in all 12; the gate asks for 2,000."
     phase: "0"
