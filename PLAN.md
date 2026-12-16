@@ -13,7 +13,7 @@ Companion material: `hputnam/Cvir_Nut_Int`, Stevick (2019) dissertation Ch. 3, H
 | Host DNA methylation | PRJNA899931, 12 Bisulfite-Seq runs | same 12 | MBD enrichment + Pico Methyl-Seq, 2x300 bp, **0.86–1.5 M pairs per sample**. |
 | 16S V6 amplicons | Stevick's deposit; processed tables in the repo (`output/16S_allv6`) | same 12 individuals (BC.7.1g … BC.12.3g) plus 6 more Northern gut samples | ASV table, taxonomy and tree already built. |
 | 16S V4V5 (gut) | repo `output/16S_gutv4v5` | to be confirmed | Only denoising outputs are in the repo. |
-| Bucket-level gut metatranscriptomes | Stevick (2019) Ch. 3; read statistics in `metadata/metatranscriptome_pools.tsv` | one pool per bucket: all 6 Northern and 6 Southern buckets | Ribo-Zero, 2x150 bp, 33–77 M QC pairs per pool. Each pool is the RNA of the same three oysters per bucket. Only 2–56% of reads map to oyster. Accession to be located. |
+| Bucket-level gut metatranscriptomes | Stevick (2019) Ch. 3; read statistics in `metadata/metatranscriptome_pools.tsv` | one pool per bucket: all 6 Northern and 6 Southern buckets | Equimolar RNA pools, Ribo-Zero Gold (Epidemiology), TruSeq, NovaSeq S4 2x150 bp at Yale; 36 pools in all (gut, inner shell, outer shell); 24–77 M QC pairs per gut pool. Each pool is the RNA of the same three oysters per bucket. Only 2–56% of reads map to oyster. Accession to be located. |
 | Per-oyster size | `metadata/samples.tsv` | same 12 | Mass, width and length at sampling. |
 | Environment / phenotype | repo `metadata/PJ_V6Samples_Metadata.tsv` | per bucket | Growth, biomass, mortality, N2 and N2O flux at 18 and 24 °C, August NH4/NO3/NO2. |
 
@@ -103,7 +103,7 @@ Each is compared against matched negative controls (section 6).
 
 Run on 2 samples first (one NS, one DB), then all 12.
 
-**What is already known for the gates.** The Putnam lab reports host mapping of "80% and above generally" for the 12 RNA-seq libraries, which would leave up to about 20% non-host reads (roughly 2–9 M pairs per sample before rRNA removal). Stevick's Ribo-Zero pools from the same buckets carry 22–76 M non-oyster pairs each. Gate A therefore looks likely to pass, and a bucket-level function layer exists even if it does not. For gate B, earlier global CpG methylation of captured reads was 65–73% in the six control oysters and 46–65% in the six enriched ones; this is the first thing to re-measure, because capture batch may explain part of it.
+**What is already known for the gates.** The Putnam lab reports host mapping of "80% and above generally" for the 12 RNA-seq libraries, which would leave up to about 20% non-host reads (roughly 2–9 M pairs per sample before rRNA removal). Stevick's Ribo-Zero pools from the same buckets carry 11–76 M non-oyster pairs each. Gate A therefore looks likely to pass, and a bucket-level function layer exists even if it does not. For gate B, earlier global CpG methylation of captured reads was 65–73% in the six control oysters and 46–65% in the six enriched ones; this is the first thing to re-measure, because capture batch may explain part of it.
 
 **Gate A, microbial read yield.** Map RNA reads to the host, take unmapped pairs, remove rRNA, classify. Proceed with sample-level metatranscriptomics if at least ~200 k non-rRNA bacterial pairs per sample in most samples. If not: aggregate functions to coarse modules only, and lean on 16S-predicted function plus the Stevick bucket-level metatranscriptomes.
 
@@ -130,7 +130,13 @@ Reference: *C. virginica* C_virginica-3.0 (GCF_002022765.2) with the haplotig-ma
 - Collapse KOs into the candidate metabolite modules of section 2 and score each per sample.
 - Score a pathogen panel for H5: read share of known bivalve pathogens and opportunists, plus virulence, secretion-system, LPS and flagellin genes.
 - **Bucket-level layer from Stevick's pooled gut metatranscriptomes.** Process the 12 gut pools (6 Northern, 6 Southern) through the same pipeline. They are deeper and mostly non-host, so they give the best-resolved picture of bacterial function per bucket, validate the module scores from the individual libraries (bucket mean of individuals against the pool), and add the Southern site as a second, independent look at H1. Stevick annotated them with Kraken2 and SAMSA2 against SEED subsystems, where "nitrosative stress" and "nitric oxide synthase" are categories that bear on the NO route.
-- Expectation to carry in: Stevick found that the microbes responding to enrichment were mainly on the shell, with a weaker response in the gut.
+- What Stevick (2019, Ch. 3) already found in these pools, from the full dissertation:
+  - Sample type (gut, inner shell, outer shell) explained more of community structure and function than site or enrichment. Across tissues, enrichment had its clearest effect on the outer shell.
+  - Northern gut, the comparison that matters here: enrichment shifted 16S composition (adonis2 R² = 0.11, p = 0.002, individual oysters). In the pools it raised "regulation and cell signaling" and lowered RNA metabolism, antibiotic resistance, protein processing, mono-, di- and oligosaccharides, and fatty acids (SEED level 2, adjusted p < 0.01). Whole-profile tests were not significant (function R² = 0.43, p = 0.10; active taxa R² = 0.51, p = 0.10), and with three pools per arm 0.10 is the smallest p a permutation test can give.
+  - No nitrogen-metabolism pathway responded to enrichment in the gut. Compared with shell biofilms, gut pools had higher nitrosative stress, nitrogen fixation and ammonia assimilation, and lower nitrous oxide reductase (*nosF*).
+  - Only 5 ± 2% of non-host reads received a function with DIAMOND against RefSeq/SEED (35 ± 7% a taxon). Expect similar annotation rates here; plan module scores around that.
+  - Caveat (my reading, not Stevick's): two of the three Northern enriched gut pools are the high-host pools (35% and 56% oyster), so the Northern gut contrast is partly a contrast in host fraction. The dissertation notes more host reads in gut and inner shell than outer shell but does not explain the spread among gut pools.
+- Pool methods to match: Trimmomatic, HISAT2 to the oyster genome keeping unaligned pairs, PEAR merge, Kraken2 and Bracken, DIAMOND to RefSeq with SEED subsystems (SAMSA2), DESeq2.
 - Supporting evidence: 16S V6 ASV table (present community) and PICRUSt2 predictions flagged as low confidence because V6 is ~60 bp.
 
 ### 4.3 Host methylation
@@ -182,7 +188,7 @@ Expression of the methylation and chromatin machinery and of one-carbon enzymes 
 - Which MBD-BS libraries were in each of the two capture batches?
 - Who in the Putnam lab is still analysing these data, and how should this work be divided?
 - Which 16S V4V5 samples exist, and do they cover these 12 oysters?
-- Accession for Stevick's Point Judith bucket-level metatranscriptomes.
+- Accession for Stevick's Point Judith bucket-level metatranscriptomes. The dissertation gives none for Chapter 3 (only PRJNA518081, for the hatchery chapter), so ask Stevick or Gómez-Chiarri.
 - Were histology, sex, or pathogen qPCR recorded for these individuals?
 
 ## 10. Compute and storage: gannet, Raven, Klone

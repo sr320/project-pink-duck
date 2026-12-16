@@ -19,7 +19,7 @@ hypotheses:
     claim: Bacterial functional activity in the gut varies among oysters and shifts with nutrient enrichment
     verdict: open
     updated: "2026-12-15"
-    text: Not tested. Needs gate A. The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. Stevick found the functional response to enrichment mainly on the shell and weaker in the gut. The pooled gut metatranscriptomes below are a second, deeper source for this test.
+    text: Not tested. Needs gate A. The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. In Stevick's pooled metatranscriptomes, enrichment changed several broad bacterial pathways in the Northern gut but no nitrogen pathway, and its clearest effect across tissues was on the outer shell. The pooled gut metatranscriptomes below are a second, deeper source for this test.
     tables:
       - title: Stevick's pooled gut metatranscriptomes, one per bucket. Read statistics only; not yet analysed here.
         file: metadata/metatranscriptome_pools.tsv
@@ -96,13 +96,23 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: Stevick's pools already show a gut response to enrichment at the Northern site
+    text: "From the full dissertation (Chapter 3). In Northern gut pools, enrichment raised regulation and cell signaling and lowered RNA metabolism, antibiotic resistance, protein processing, sugars and fatty acids (SEED level 2, adjusted p < 0.01). No nitrogen pathway changed in the gut. Whole-profile tests gave p = 0.10, the smallest possible with three pools per arm. Two of the three enriched pools are the high-host ones, so host fraction may contribute."
+    phase: "0"
+    date: "2026-12-15"
+    source: PLAN.md
+  - title: Few metatranscriptome reads get a function
+    text: "Stevick assigned a function to 5 ± 2 % of non-host reads and a taxon to 35 ± 7 % (DIAMOND to RefSeq and SEED; Kraken2). Gate A counts bacterial pairs, so usable functional reads will be a fraction of that count."
+    phase: "0"
+    date: "2026-12-15"
+    source: PLAN.md
   - title: Captured-read methylation is lower in enriched oysters, in earlier mapping
     text: "In the Putnam lab's second Bismark run, CpG methylation of aligned reads is 64.5 to 73.4 % in the six control oysters (bucket means 68.6 and 69.1) and 45.6 to 65.2 % in the six enriched ones (bucket means 60.8 and 55.0). This is not yet a result: it has not been re-measured here, there are two buckets per arm, and MBD capture was done in two batches, with bucket 12 probably alone in the second."
     phase: "0"
     date: "2026-12-15"
     source: metadata/samples.tsv
   - title: Pooled gut metatranscriptomes exist for every bucket
-    text: "Stevick sequenced one Ribo-Zero gut metatranscriptome per bucket (six Northern, six Southern), 33 to 77 million QC pairs each, from the pooled RNA of the same three oysters. They hold 11 to 76 million non-oyster pairs per pool and give a bucket-level view of bacterial function, including buckets 8 and 10."
+    text: "Stevick sequenced one Ribo-Zero gut metatranscriptome per bucket (six Northern, six Southern), 24 to 77 million QC pairs each, from the pooled RNA of the same three oysters. They hold 11 to 76 million non-oyster pairs per pool and give a bucket-level view of bacterial function, including buckets 8 and 10."
     phase: "0"
     date: "2026-12-15"
     source: metadata/metatranscriptome_pools.tsv
