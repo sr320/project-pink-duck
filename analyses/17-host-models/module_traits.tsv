@@ -1,0 +1,435 @@
+module	trait	rho	p	fdr
+M01	digestive	0.96	9.5e-07	0.00024
+M01	cilia and flagella	-0.14	0.66	0.84
+M01	testis	-0.26	0.42	0.73
+M01	muscle	-0.13	0.7	0.85
+M01	connective	-0.18	0.57	0.79
+M01	mucous	0.56	0.059	0.28
+M01	hemocyte / immune	-0.22	0.48	0.73
+M01	composition_PC1	-0.41	0.18	0.51
+M01	bacterial_rrna_log	-0.02	0.95	0.97
+M01	Fusobacteriota	-0.2	0.53	0.83
+M01	Actinomycetota	-0.34	0.28	0.76
+M01	mass_g	0.3	0.35	0.79
+M01	mean_methylation	-0.33	0.3	0.76
+M01	RNA_batch	-0.14	0.65	NA
+M02	digestive	-0.23	0.47	0.73
+M02	cilia and flagella	0.39	0.21	0.54
+M02	testis	0.63	0.028	0.24
+M02	muscle	0.83	0.00079	0.02
+M02	connective	0.78	0.003	0.041
+M02	mucous	-0.61	0.036	0.27
+M02	hemocyte / immune	-0.08	0.8	0.89
+M02	composition_PC1	0.88	0.00015	0.0074
+M02	bacterial_rrna_log	0.69	0.014	0.33
+M02	Fusobacteriota	0.57	0.055	0.57
+M02	Actinomycetota	-0.26	0.42	0.79
+M02	mass_g	-0.03	0.92	0.96
+M02	mean_methylation	-0.27	0.4	0.79
+M02	RNA_batch	0.05	0.88	NA
+M03	digestive	-0.01	0.97	0.97
+M03	cilia and flagella	-0.24	0.46	0.73
+M03	testis	-0.46	0.13	0.44
+M03	muscle	-0.25	0.43	0.73
+M03	connective	-0.33	0.3	0.62
+M03	mucous	0.16	0.62	0.82
+M03	hemocyte / immune	0.58	0.048	0.28
+M03	composition_PC1	-0.24	0.46	0.73
+M03	bacterial_rrna_log	-0.11	0.73	0.9
+M03	Fusobacteriota	-0.22	0.48	0.8
+M03	Actinomycetota	0.14	0.66	0.89
+M03	mass_g	-0.04	0.91	0.95
+M03	mean_methylation	0.29	0.37	0.79
+M03	RNA_batch	0.14	0.65	NA
+M04	digestive	-0.36	0.26	0.58
+M04	cilia and flagella	0.77	0.0034	0.042
+M04	testis	0.57	0.051	0.28
+M04	muscle	0.16	0.62	0.82
+M04	connective	0	1	1
+M04	mucous	-0.55	0.067	0.3
+M04	hemocyte / immune	0.33	0.3	0.62
+M04	composition_PC1	0.28	0.38	0.71
+M04	bacterial_rrna_log	-0.15	0.63	0.86
+M04	Fusobacteriota	0.17	0.59	0.85
+M04	Actinomycetota	0.08	0.81	0.91
+M04	mass_g	-0.68	0.014	0.33
+M04	mean_methylation	0.15	0.63	0.86
+M04	RNA_batch	0.05	0.88	NA
+M05	digestive	0.26	0.42	0.73
+M05	cilia and flagella	-0.05	0.88	0.94
+M05	testis	0.03	0.93	0.96
+M05	muscle	-0.31	0.33	0.64
+M05	connective	-0.37	0.24	0.55
+M05	mucous	0.29	0.35	0.68
+M05	hemocyte / immune	-0.56	0.059	0.28
+M05	composition_PC1	-0.45	0.14	0.45
+M05	bacterial_rrna_log	-0.29	0.35	0.79
+M05	Fusobacteriota	-0.06	0.85	0.93
+M05	Actinomycetota	-0.03	0.93	0.96
+M05	mass_g	0.25	0.44	0.79
+M05	mean_methylation	0.06	0.86	0.93
+M05	RNA_batch	0.05	0.88	NA
+M06	digestive	-0.24	0.46	0.73
+M06	cilia and flagella	0.07	0.83	0.9
+M06	testis	0.07	0.83	0.9
+M06	muscle	0.52	0.08	0.32
+M06	connective	0.57	0.055	0.28
+M06	mucous	-0.34	0.28	0.59
+M06	hemocyte / immune	0.4	0.2	0.52
+M06	composition_PC1	0.59	0.042	0.27
+M06	bacterial_rrna_log	0.43	0.17	0.76
+M06	Fusobacteriota	0.1	0.75	0.9
+M06	Actinomycetota	-0.1	0.76	0.9
+M06	mass_g	-0.21	0.51	0.81
+M06	mean_methylation	-0.09	0.78	0.9
+M06	RNA_batch	0	1	NA
+M07	digestive	-0.29	0.37	0.7
+M07	cilia and flagella	0.87	2e-04	0.0083
+M07	testis	0.94	7e-06	0.00058
+M07	muscle	0.66	0.02	0.19
+M07	connective	0.56	0.059	0.28
+M07	mucous	-0.86	0.00033	0.01
+M07	hemocyte / immune	0.24	0.44	0.73
+M07	composition_PC1	0.87	0.00026	0.0092
+M07	bacterial_rrna_log	0.74	0.0058	0.3
+M07	Fusobacteriota	0.83	0.00079	0.12
+M07	Actinomycetota	-0.41	0.19	0.76
+M07	mass_g	-0.4	0.2	0.76
+M07	mean_methylation	-0.31	0.33	0.79
+M07	RNA_batch	-0.05	0.88	NA
+M08	digestive	-0.32	0.31	0.63
+M08	cilia and flagella	-0.54	0.071	0.3
+M08	testis	-0.34	0.28	0.59
+M08	muscle	0.16	0.62	0.82
+M08	connective	0.41	0.18	0.51
+M08	mucous	0.2	0.54	0.77
+M08	hemocyte / immune	-0.38	0.23	0.54
+M08	composition_PC1	0.13	0.68	0.85
+M08	bacterial_rrna_log	-0.1	0.76	0.9
+M08	Fusobacteriota	-0.34	0.29	0.76
+M08	Actinomycetota	0.27	0.39	0.79
+M08	mass_g	0.19	0.56	0.84
+M08	mean_methylation	-0.08	0.8	0.91
+M08	RNA_batch	-0.19	0.55	NA
+M09	digestive	0.14	0.66	0.84
+M09	cilia and flagella	-0.38	0.22	0.54
+M09	testis	-0.43	0.17	0.51
+M09	muscle	-0.64	0.024	0.22
+M09	connective	-0.69	0.014	0.14
+M09	mucous	0.52	0.08	0.32
+M09	hemocyte / immune	-0.4	0.2	0.52
+M09	composition_PC1	-0.78	0.0026	0.038
+M09	bacterial_rrna_log	-0.71	0.01	0.33
+M09	Fusobacteriota	-0.48	0.11	0.68
+M09	Actinomycetota	0.34	0.29	0.76
+M09	mass_g	0.24	0.45	0.79
+M09	mean_methylation	0.41	0.19	0.76
+M09	RNA_batch	0.1	0.77	NA
+M10	digestive	0.12	0.71	0.85
+M10	cilia and flagella	-0.38	0.23	0.54
+M10	testis	-0.62	0.033	0.26
+M10	muscle	-0.94	3.9e-06	0.00048
+M10	connective	-0.82	0.0011	0.021
+M10	mucous	0.48	0.12	0.42
+M10	hemocyte / immune	0.35	0.27	0.59
+M10	composition_PC1	-0.81	0.0014	0.025
+M10	bacterial_rrna_log	-0.52	0.085	0.63
+M10	Fusobacteriota	-0.38	0.22	0.76
+M10	Actinomycetota	0.17	0.59	0.85
+M10	mass_g	0.08	0.79	0.91
+M10	mean_methylation	0.25	0.43	0.79
+M10	RNA_batch	0	1	NA
+M11	digestive	-0.22	0.48	0.73
+M11	cilia and flagella	-0.41	0.19	0.51
+M11	testis	-0.57	0.051	0.28
+M11	muscle	-0.58	0.048	0.28
+M11	connective	-0.44	0.15	0.46
+M11	mucous	0.45	0.14	0.45
+M11	hemocyte / immune	0.02	0.95	0.97
+M11	composition_PC1	-0.61	0.036	0.27
+M11	bacterial_rrna_log	-0.76	0.004	0.3
+M11	Fusobacteriota	-0.68	0.015	0.33
+M11	Actinomycetota	0.43	0.16	0.76
+M11	mass_g	-0.15	0.63	0.86
+M11	mean_methylation	0.39	0.21	0.76
+M11	RNA_batch	0.1	0.77	NA
+M12	digestive	0.5	0.095	0.36
+M12	cilia and flagella	0.14	0.66	0.84
+M12	testis	0.38	0.23	0.54
+M12	muscle	0.41	0.19	0.51
+M12	connective	0.34	0.28	0.59
+M12	mucous	0.08	0.81	0.9
+M12	hemocyte / immune	-0.54	0.071	0.3
+M12	composition_PC1	0.2	0.53	0.76
+M12	bacterial_rrna_log	0.42	0.17	0.76
+M12	Fusobacteriota	0.36	0.26	0.76
+M12	Actinomycetota	-0.55	0.067	0.61
+M12	mass_g	0.32	0.31	0.76
+M12	mean_methylation	-0.62	0.031	0.53
+M12	RNA_batch	-0.14	0.65	NA
+M13	digestive	0.31	0.33	0.64
+M13	cilia and flagella	-0.13	0.68	0.85
+M13	testis	-0.22	0.48	0.73
+M13	muscle	-0.76	0.0045	0.053
+M13	connective	-0.82	0.0011	0.021
+M13	mucous	0.41	0.19	0.51
+M13	hemocyte / immune	-0.07	0.83	0.9
+M13	composition_PC1	-0.75	0.0051	0.055
+M13	bacterial_rrna_log	-0.36	0.26	0.76
+M13	Fusobacteriota	-0.02	0.95	0.97
+M13	Actinomycetota	0.1	0.75	0.9
+M13	mass_g	0.24	0.46	0.79
+M13	mean_methylation	0.06	0.86	0.93
+M13	RNA_batch	-0.1	0.77	NA
+M14	digestive	-0.24	0.44	0.73
+M14	cilia and flagella	0.12	0.71	0.85
+M14	testis	0.21	0.51	0.74
+M14	muscle	0.19	0.56	0.79
+M14	connective	0.1	0.76	0.87
+M14	mucous	-0.41	0.18	0.51
+M14	hemocyte / immune	-0.1	0.75	0.87
+M14	composition_PC1	0.2	0.54	0.77
+M14	bacterial_rrna_log	-0.1	0.75	0.9
+M14	Fusobacteriota	-0.12	0.71	0.9
+M14	Actinomycetota	0.36	0.25	0.76
+M14	mass_g	-0.28	0.38	0.79
+M14	mean_methylation	0.52	0.085	0.63
+M14	RNA_batch	0	1	NA
+M15	digestive	-0.03	0.91	0.94
+M15	cilia and flagella	-0.21	0.51	0.74
+M15	testis	-0.12	0.71	0.85
+M15	muscle	0.53	0.075	0.31
+M15	connective	0.6	0.039	0.27
+M15	mucous	-0.07	0.83	0.9
+M15	hemocyte / immune	0.04	0.9	0.94
+M15	composition_PC1	0.45	0.14	0.45
+M15	bacterial_rrna_log	0.27	0.39	0.79
+M15	Fusobacteriota	-0.13	0.7	0.9
+M15	Actinomycetota	0.07	0.83	0.92
+M15	mass_g	-0.06	0.86	0.93
+M15	mean_methylation	-0.23	0.47	0.79
+M15	RNA_batch	-0.29	0.36	NA
+M16	digestive	0.21	0.51	0.74
+M16	cilia and flagella	-0.59	0.042	0.27
+M16	testis	-0.8	0.0019	0.029
+M16	muscle	-0.77	0.0034	0.042
+M16	connective	-0.8	0.0019	0.029
+M16	mucous	0.55	0.063	0.29
+M16	hemocyte / immune	0.21	0.51	0.74
+M16	composition_PC1	-0.84	0.00064	0.018
+M16	bacterial_rrna_log	-0.57	0.055	0.57
+M16	Fusobacteriota	-0.59	0.045	0.57
+M16	Actinomycetota	0.5	0.1	0.68
+M16	mass_g	0.1	0.76	0.9
+M16	mean_methylation	0.46	0.13	0.75
+M16	RNA_batch	-0.14	0.65	NA
+M17	digestive	0.11	0.73	0.86
+M17	cilia and flagella	-0.17	0.59	0.81
+M17	testis	-0.29	0.37	0.7
+M17	muscle	-0.75	0.0051	0.055
+M17	connective	-0.62	0.033	0.26
+M17	mucous	0.14	0.66	0.84
+M17	hemocyte / immune	0.15	0.63	0.83
+M17	composition_PC1	-0.48	0.11	0.41
+M17	bacterial_rrna_log	-0.24	0.46	0.79
+M17	Fusobacteriota	-0.01	0.97	0.98
+M17	Actinomycetota	0.27	0.39	0.79
+M17	mass_g	0.33	0.3	0.76
+M17	mean_methylation	0.34	0.28	0.76
+M17	RNA_batch	0.14	0.65	NA
+M18	digestive	0.17	0.6	0.81
+M18	cilia and flagella	-0.34	0.28	0.59
+M18	testis	-0.57	0.055	0.28
+M18	muscle	-0.26	0.42	0.73
+M18	connective	-0.37	0.24	0.55
+M18	mucous	0.24	0.46	0.73
+M18	hemocyte / immune	0.48	0.12	0.42
+M18	composition_PC1	-0.37	0.24	0.55
+M18	bacterial_rrna_log	-0.17	0.6	0.85
+M18	Fusobacteriota	-0.43	0.16	0.76
+M18	Actinomycetota	0.22	0.5	0.81
+M18	mass_g	-0.17	0.59	0.85
+M18	mean_methylation	0.38	0.23	0.76
+M18	RNA_batch	-0.1	0.77	NA
+M19	digestive	-0.33	0.3	0.62
+M19	cilia and flagella	-0.54	0.071	0.3
+M19	testis	-0.54	0.071	0.3
+M19	muscle	0.03	0.91	0.94
+M19	connective	0.08	0.81	0.9
+M19	mucous	0.22	0.48	0.73
+M19	hemocyte / immune	0.13	0.7	0.85
+M19	composition_PC1	-0.1	0.75	0.87
+M19	bacterial_rrna_log	-0.41	0.18	0.76
+M19	Fusobacteriota	-0.66	0.018	0.35
+M19	Actinomycetota	0.38	0.23	0.76
+M19	mass_g	-0.16	0.61	0.86
+M19	mean_methylation	0.32	0.31	0.76
+M19	RNA_batch	0.05	0.88	NA
+M20	digestive	0.31	0.32	0.63
+M20	cilia and flagella	0.23	0.47	0.73
+M20	testis	0.24	0.44	0.73
+M20	muscle	-0.21	0.51	0.74
+M20	connective	-0.36	0.25	0.56
+M20	mucous	0.03	0.91	0.94
+M20	hemocyte / immune	-0.46	0.13	0.44
+M20	composition_PC1	-0.26	0.42	0.73
+M20	bacterial_rrna_log	-0.13	0.7	0.9
+M20	Fusobacteriota	0.19	0.56	0.84
+M20	Actinomycetota	0.04	0.9	0.95
+M20	mass_g	0.25	0.43	0.79
+M20	mean_methylation	0.1	0.75	0.9
+M20	RNA_batch	0	1	NA
+M21	digestive	0.03	0.91	0.94
+M21	cilia and flagella	0.48	0.12	0.42
+M21	testis	0.6	0.039	0.27
+M21	muscle	0.51	0.09	0.35
+M21	connective	0.55	0.063	0.29
+M21	mucous	-0.45	0.14	0.45
+M21	hemocyte / immune	-0.43	0.17	0.51
+M21	composition_PC1	0.59	0.042	0.27
+M21	bacterial_rrna_log	0.24	0.46	0.79
+M21	Fusobacteriota	0.32	0.31	0.76
+M21	Actinomycetota	-0.05	0.88	0.94
+M21	mass_g	0.09	0.77	0.9
+M21	mean_methylation	-0.1	0.76	0.9
+M21	RNA_batch	0.1	0.77	NA
+M22	digestive	0.01	0.97	0.97
+M22	cilia and flagella	0.57	0.051	0.28
+M22	testis	0.4	0.2	0.52
+M22	muscle	-0.21	0.51	0.74
+M22	connective	-0.38	0.23	0.54
+M22	mucous	-0.41	0.18	0.51
+M22	hemocyte / immune	0.56	0.059	0.28
+M22	composition_PC1	0.01	0.97	0.97
+M22	bacterial_rrna_log	0.38	0.23	0.76
+M22	Fusobacteriota	0.61	0.036	0.56
+M22	Actinomycetota	-0.24	0.46	0.79
+M22	mass_g	-0.23	0.47	0.79
+M22	mean_methylation	0.13	0.68	0.9
+M22	RNA_batch	0.14	0.65	NA
+M23	digestive	-0.64	0.026	0.23
+M23	cilia and flagella	0.26	0.42	0.73
+M23	testis	0.21	0.51	0.74
+M23	muscle	0.31	0.32	0.63
+M23	connective	0.39	0.21	0.54
+M23	mucous	-0.57	0.055	0.28
+M23	hemocyte / immune	0.22	0.5	0.74
+M23	composition_PC1	0.49	0.11	0.41
+M23	bacterial_rrna_log	-0.17	0.59	0.85
+M23	Fusobacteriota	-0.22	0.5	0.81
+M23	Actinomycetota	0.32	0.31	0.76
+M23	mass_g	-0.52	0.086	0.63
+M23	mean_methylation	0.49	0.11	0.68
+M23	RNA_batch	0.19	0.55	NA
+M24	digestive	0.09	0.78	0.88
+M24	cilia and flagella	-0.41	0.19	0.51
+M24	testis	-0.24	0.44	0.73
+M24	muscle	0.02	0.95	0.97
+M24	connective	0.22	0.48	0.73
+M24	mucous	0.45	0.14	0.45
+M24	hemocyte / immune	-0.83	0.00095	0.021
+M24	composition_PC1	-0.13	0.68	0.85
+M24	bacterial_rrna_log	-0.32	0.31	0.76
+M24	Fusobacteriota	-0.34	0.28	0.76
+M24	Actinomycetota	0.1	0.76	0.9
+M24	mass_g	0.56	0.058	0.57
+M24	mean_methylation	0.04	0.9	0.95
+M24	RNA_batch	0.39	0.21	NA
+M25	digestive	0.34	0.28	0.59
+M25	cilia and flagella	0.56	0.059	0.28
+M25	testis	0.57	0.055	0.28
+M25	muscle	0.21	0.51	0.74
+M25	connective	0.13	0.7	0.85
+M25	mucous	-0.32	0.31	0.63
+M25	hemocyte / immune	-0.25	0.43	0.73
+M25	composition_PC1	0.32	0.31	0.63
+M25	bacterial_rrna_log	0.38	0.22	0.76
+M25	Fusobacteriota	0.59	0.045	0.57
+M25	Actinomycetota	-0.26	0.42	0.79
+M25	mass_g	0.29	0.36	0.79
+M25	mean_methylation	-0.2	0.53	0.83
+M25	RNA_batch	0.05	0.88	NA
+M26	digestive	-0.1	0.75	0.87
+M26	cilia and flagella	-0.43	0.17	0.51
+M26	testis	-0.18	0.57	0.79
+M26	muscle	-0.1	0.76	0.87
+M26	connective	-0.13	0.7	0.85
+M26	mucous	0.22	0.48	0.73
+M26	hemocyte / immune	-0.69	0.014	0.14
+M26	composition_PC1	-0.24	0.46	0.73
+M26	bacterial_rrna_log	-0.41	0.19	0.76
+M26	Fusobacteriota	-0.31	0.32	0.78
+M26	Actinomycetota	0.34	0.29	0.76
+M26	mass_g	0.4	0.2	0.76
+M26	mean_methylation	0.29	0.35	0.79
+M26	RNA_batch	0.05	0.88	NA
+M27	digestive	-0.08	0.8	0.89
+M27	cilia and flagella	0.26	0.42	0.73
+M27	testis	0.44	0.15	0.46
+M27	muscle	0.02	0.95	0.97
+M27	connective	-0.11	0.73	0.86
+M27	mucous	-0.11	0.73	0.86
+M27	hemocyte / immune	-0.38	0.23	0.54
+M27	composition_PC1	0.03	0.91	0.94
+M27	bacterial_rrna_log	0.07	0.83	0.92
+M27	Fusobacteriota	0.48	0.12	0.72
+M27	Actinomycetota	-0.01	0.98	0.99
+M27	mass_g	0.19	0.56	0.84
+M27	mean_methylation	-0.25	0.43	0.79
+M27	RNA_batch	-0.1	0.77	NA
+M28	digestive	0.14	0.66	0.84
+M28	cilia and flagella	-0.27	0.39	0.72
+M28	testis	-0.24	0.46	0.73
+M28	muscle	-0.02	0.95	0.97
+M28	connective	0.38	0.22	0.54
+M28	mucous	0.28	0.38	0.71
+M28	hemocyte / immune	0.07	0.83	0.9
+M28	composition_PC1	0.1	0.76	0.87
+M28	bacterial_rrna_log	0.14	0.66	0.89
+M28	Fusobacteriota	-0.08	0.8	0.91
+M28	Actinomycetota	-0.38	0.22	0.76
+M28	mass_g	0.28	0.38	0.79
+M28	mean_methylation	-0.48	0.11	0.68
+M28	RNA_batch	0.19	0.55	NA
+M29	digestive	-0.22	0.48	0.73
+M29	cilia and flagella	0.38	0.23	0.54
+M29	testis	0.18	0.57	0.79
+M29	muscle	-0.13	0.7	0.85
+M29	connective	-0.14	0.66	0.84
+M29	mucous	-0.47	0.12	0.42
+M29	hemocyte / immune	0.9	6e-05	0.0037
+M29	composition_PC1	0.17	0.6	0.81
+M29	bacterial_rrna_log	0.17	0.6	0.85
+M29	Fusobacteriota	0.2	0.54	0.84
+M29	Actinomycetota	-0.13	0.7	0.9
+M29	mass_g	-0.53	0.079	0.63
+M29	mean_methylation	0.09	0.78	0.9
+M29	RNA_batch	-0.05	0.88	NA
+M30	digestive	0.5	0.095	0.36
+M30	cilia and flagella	-0.17	0.59	0.81
+M30	testis	0.05	0.88	0.94
+M30	muscle	0.41	0.19	0.51
+M30	connective	0.26	0.42	0.73
+M30	mucous	0.15	0.65	0.84
+M30	hemocyte / immune	-0.36	0.25	0.56
+M30	composition_PC1	0.09	0.78	0.88
+M30	bacterial_rrna_log	0.27	0.39	0.79
+M30	Fusobacteriota	0	1	1
+M30	Actinomycetota	-0.34	0.29	0.76
+M30	mass_g	0.28	0.37	0.79
+M30	mean_methylation	-0.22	0.5	0.81
+M30	RNA_batch	0	1	NA
+M31	digestive	0.05	0.88	0.94
+M31	cilia and flagella	-0.16	0.62	0.82
+M31	testis	-0.12	0.71	0.85
+M31	muscle	0.08	0.8	0.89
+M31	connective	0.16	0.62	0.82
+M31	mucous	0.22	0.5	0.74
+M31	hemocyte / immune	0.29	0.37	0.7
+M31	composition_PC1	0.06	0.85	0.92
+M31	bacterial_rrna_log	0.42	0.17	0.76
+M31	Fusobacteriota	0.26	0.42	0.79
+M31	Actinomycetota	-0.45	0.14	0.76
+M31	mass_g	0.11	0.74	0.9
+M31	mean_methylation	-0.56	0.059	0.57
+M31	RNA_batch	0	1	NA

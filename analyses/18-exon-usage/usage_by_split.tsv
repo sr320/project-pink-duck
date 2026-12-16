@@ -1,0 +1,5 @@
+split	genes_tested	bins_tested	genes_F_test	genes_simes	genes_simes_composition
+7+9 v 11+12 (treatment)	12587	112671	325	41	20
+7+11 v 9+12	12587	112671	4	0	0
+7+12 v 9+11	12587	112671	176	15	10
+sequencing batch (NS v DB)	12587	112671	18	16	23

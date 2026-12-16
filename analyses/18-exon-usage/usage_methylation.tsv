@@ -1,0 +1,5 @@
+measure	value
+genes with methylation and usage variability	4545
+Spearman rho, methylation v usage variability	0.004
+  with expression level and bin number removed	-0.082
+  p	3.2e-08

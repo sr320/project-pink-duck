@@ -96,6 +96,36 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: No host gene responds to enrichment once relatedness and bucket are modelled
+    text: "With kinship and bucket as random effects, 0 of 17,643 genes differ by treatment (FDR 5 %), with or without a tissue covariate. Plain DESeq2 gives 49, but pairing the four buckets the other two ways gives 8 and 163, so 49 is no more than bucket differences can produce. Kinship takes the larger share of the residual variance (about 0.6, against 0.1 for bucket; p = 0.005 when oysters are shuffled within batch). Kinship comes from SNPs in the same RNA libraries, and with 12 oysters the shares are rough."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/17-host-models/de_by_split.tsv
+  - title: The histone methylation signal in enriched oysters is not specific to treatment
+    text: "The pre-specified histone methylation genes (21) are higher in enriched oysters (FDR 0.044), but the signal is stronger for a bucket pairing that ignores treatment (7+12 v 9+11, FDR 0.001) and fades when tissue composition is in the model (p = 0.15). It should not be read as an epigenetic response to enrichment."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/17-host-models/candidate_sets_by_split.tsv
+  - title: The gut samples differ in tissue mixture
+    text: "Five of seven marker sets hold together across oysters (digestive, cilia and flagella, muscle, connective, mucous); testis and hemocyte sets do not, so hemocyte infiltration cannot be scored this way. The main axis, ciliated, muscle and connective against mucous and digestive, carries 17 % of expression variance (9 % for shuffled oysters, p = 0.005) and leans toward enriched oysters (p = 0.09). It does not explain the lower methylation: the gap of -3.0 points is -2.8 after adjustment. Markers were chosen by product name, and cilia genes may also come from sperm."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/17-host-models/tissue_sets.tsv
+  - title: Co-expression modules do not separate the treatments, and most are unstable
+    text: "WGCNA groups 7,785 of 8,000 variable genes into 31 modules; none differs by treatment (lowest FDR 0.62) and none tracks a bacterial measure, oyster mass or mean methylation at FDR 10 %. The closest is the cilia and sperm gene module M07 with Fusobacteriota share (rho 0.83, p = 0.0008, FDR 0.12), which may be tissue mixture. When one oyster is left out at a time, only 4 of 31 modules keep an average overlap (Jaccard) of 0.5 or more, so single modules should not carry conclusions at n = 12."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/17-host-models/modules.tsv
+  - title: Exon usage differs most between treatments, but buckets alone can do much of this
+    text: "41 of 12,587 genes change exon usage with enrichment (FDR 5 %, Simes test; 20 with tissue composition in the model), against 0 and 15 for the two pairings that ignore treatment (0 and 10 with composition). These tests do not model bucket or relatedness, and with three possible pairings the real one ranking first has a 1 in 3 chance. A lead, not a result. limma diffSplice was used because DEXSeq is not installed."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/18-exon-usage/usage_by_split.tsv
+  - title: More methylated genes have slightly steadier exon usage
+    text: "Across 4,545 genes, gene methylation is weakly and negatively related to how much exon usage varies between oysters (rho -0.08, p = 3e-8, expression level and bin number removed). The direction matches the link with expression variability (rho -0.18), but the effect is very small. This compares genes, not oysters."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/18-exon-usage/usage_methylation.tsv
   - title: Two Narragansett Bay gut metatranscriptomes also hold too little bacterial mRNA
     text: "Two of the 25 individual gut libraries in PRJNA598635 were screened with the same steps as ours (1.PVD.3 and 5.NIN.9, 14 to 17 million clean pairs). Delftia is nearly absent (about 50 and 110 non-rRNA pairs). Bacterial mRNA is estimated at 2,500 and 8,200 read pairs, at most 4,400 and 12,600, against the 200,000 set for gate A and within the range of our own 12 oysters. Most of it is Pseudomonas, which can be a reagent contaminant; Synechococcus also appears in 5.NIN.9. About half or more of the non-oyster, non-rRNA pairs (86 and 53 %) are labelled human. In 1.PVD.3 these are mostly a few repeated GC-rich sequences, possibly an rRNA spacer (not confirmed). The other 23 libraries were not screened."
     phase: "1"

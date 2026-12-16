@@ -121,7 +121,7 @@ Reference: *C. virginica* C_virginica-3.0 (GCF_002022765.2) with the haplotig-ma
 - Measured covariates: oyster mass, width and length (`metadata/samples.tsv`).
 - Covariates derived from the data: tissue-composition scores from marker genes (gonad and sex, digestive gland, hemocyte), and SNP-based relatedness from the RNA-seq (bcftools or ANGSD) to give the genetic distance matrix the manuscript notes call for.
 - WGCNA or similar to reduce ~25 k expressed genes to module eigengenes.
-- Exon usage (DEXSeq) and per-gene expression variability, because gene-body methylation in bivalves relates to these more than to mean expression.
+- Exon usage (DEXSeq; run with limma diffSplice, which raven has) and per-gene expression variability, because gene-body methylation in bivalves relates to these more than to mean expression.
 
 ### 4.2 Bacterial function (the predictor)
 - Unmapped pairs → SortMeRNA (keep the rRNA fraction as a taxonomic profile of the *active* community) → Kraken2 or Kaiju against a database with bacteria, archaea, protists, algae and oyster pathogens (*Perkinsus*, *Haplosporidium*), so diet and parasites are separated from bacteria.

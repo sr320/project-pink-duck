@@ -1,0 +1,25 @@
+split	set	genes	direction	p	fdr	p_composition	fdr_composition
+7+9 v 11+12 (treatment)	histone methylation	21	Up	0.00544	0.0435	0.15	0.3
+7+9 v 11+12 (treatment)	nitric oxide	4	Up	0.0289	0.109	0.0425	0.17
+7+9 v 11+12 (treatment)	one-carbon	16	Down	0.052	0.109	0.122	0.3
+7+9 v 11+12 (treatment)	sex / gonad marker	15	Up	0.0544	0.109	0.94	0.94
+7+9 v 11+12 (treatment)	digestive gland marker	23	Up	0.273	0.437	0.00611	0.0489
+7+9 v 11+12 (treatment)	histone deacetylation	16	Down	0.472	0.63	0.509	0.791
+7+9 v 11+12 (treatment)	innate immunity	22	Down	0.624	0.713	0.692	0.791
+7+9 v 11+12 (treatment)	DNA methylation	4	Up	0.823	0.823	0.681	0.791
+7+11 v 9+12	sex / gonad marker	15	Down	0.00946	0.0757	0.00088	0.00704
+7+11 v 9+12	histone methylation	21	Up	0.156	0.341	0.323	0.517
+7+11 v 9+12	digestive gland marker	23	Up	0.162	0.341	0.0808	0.323
+7+11 v 9+12	nitric oxide	4	Up	0.171	0.341	0.211	0.45
+7+11 v 9+12	one-carbon	16	Up	0.411	0.657	0.225	0.45
+7+11 v 9+12	histone deacetylation	16	Up	0.567	0.756	0.569	0.759
+7+11 v 9+12	innate immunity	22	Up	0.822	0.937	0.702	0.802
+7+11 v 9+12	DNA methylation	4	Down	0.937	0.937	0.808	0.808
+7+12 v 9+11	histone methylation	21	Up	0.000141	0.00113	0.00115	0.00459
+7+12 v 9+11	digestive gland marker	23	Down	0.00211	0.00845	0.0131	0.035
+7+12 v 9+11	one-carbon	16	Down	0.0314	0.0639	0.0431	0.0862
+7+12 v 9+11	sex / gonad marker	15	Down	0.0319	0.0639	4.34e-07	3.47e-06
+7+12 v 9+11	DNA methylation	4	Up	0.0523	0.0837	0.0812	0.13
+7+12 v 9+11	histone deacetylation	16	Up	0.261	0.348	0.142	0.189
+7+12 v 9+11	innate immunity	22	Down	0.853	0.873	0.571	0.653
+7+12 v 9+11	nitric oxide	4	Up	0.873	0.873	0.857	0.857

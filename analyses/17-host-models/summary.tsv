@@ -1,0 +1,18 @@
+measure	value
+expression variance on composition PC1 (one covariate)	0.166
+  same for shuffled oysters, mean	0.092
+  p	0.005
+expression PC1 share	0.193
+Spearman rho, composition PC1 v expression PC1	0.61
+p, composition PC1 v treatment	0.093
+variance share, kinship (REML, all genes)	0.6
+variance share, bucket	0.1
+  p for kinship, oysters permuted within batch	0.005
+variance share, kinship, composition in model	0.6
+variance share, bucket, composition in model	0.05
+Spearman rho, composition PC1 v mean gene methylation	-0.22
+p	0.5
+methylation difference, enriched - control, points	-3.02
+  adjusted for composition PC1	-2.84
+co-expression modules	31
+genes in modules, of 8,000	7785

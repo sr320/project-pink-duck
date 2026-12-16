@@ -1,0 +1,26 @@
+gene	product	bins	pvalue	fdr
+LOC111130070	zinc finger FYVE domain-containing protein 26-like	21	1.18e-12	1.48e-08
+LOC111113447	dynein heavy chain domain-containing protein 1-like	92	1.79e-08	7.8e-05
+LOC111103218	E3 ubiquitin-protein ligase rnf213-alpha-like	56	2.23e-08	7.8e-05
+LOC111128581	casein kinase I-like	12	2.48e-08	7.8e-05
+LOC111110780	PAB-dependent poly(A)-specific ribonuclease subunit PAN2-like	28	1.98e-07	0.000422
+LOC111128998	nesprin-1-like	119	2.01e-07	0.000422
+LOC111135197	serine/arginine repetitive matrix protein 1-like	18	1.25e-06	0.00225
+LOC111129009	echinoderm microtubule-associated protein-like 2	26	2.26e-06	0.00355
+LOC111103555	uncharacterized LOC111103555	15	3.29e-06	0.00458
+LOC111114114	integrin alpha-8-like	26	3.64e-06	0.00458
+LOC111105716	protein polybromo-1-like	43	4.65e-06	0.00532
+LOC111136032	uncharacterized LOC111136032	3	8.17e-06	0.00857
+LOC111122987	E3 ubiquitin-protein ligase UBR4-like	86	1.08e-05	0.0102
+LOC111137552	DDB1- and CUL4-associated factor 11-like	17	1.19e-05	0.0102
+LOC111124017	methyl-CpG-binding domain protein 5-like	17	1.22e-05	0.0102
+LOC111127966	calmodulin-regulated spectrin-associated protein 1-like	19	1.47e-05	0.0116
+LOC111129952	protein dispatched homolog 1-like	6	1.81e-05	0.0121
+LOC111099882	hexokinase-1-like	10	1.82e-05	0.0121
+LOC111120511	transcription initiation factor TFIID subunit 2-like	23	1.83e-05	0.0121
+LOC111110637	histone-lysine N-methyltransferase 2E-like	25	2.9e-05	0.0183
+LOC111110083	SLIT-ROBO Rho GTPase-activating protein 1-like	21	3.28e-05	0.0189
+LOC111125037	uncharacterized LOC111125037	11	3.41e-05	0.0189
+LOC111134354	uncharacterized LOC111134354	72	3.45e-05	0.0189
+LOC111114626	uncharacterized LOC111114626	11	3.65e-05	0.0191
+LOC111107130	universal stress protein A-like protein	5	4.1e-05	0.0204

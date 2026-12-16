@@ -1,0 +1,4 @@
+split	deseq2	deseq2_composition	limma_plain	limma_related_bucket	limma_related_bucket_composition
+7+9 v 11+12 (treatment)	49	51	1	0	0
+7+11 v 9+12	8	12	0	0	0
+7+12 v 9+11	163	78	0	0	0
