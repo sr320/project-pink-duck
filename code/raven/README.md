@@ -20,6 +20,9 @@ mamba env create -f code/raven/environment.yml
 The scripts add the `pinkduck` env to `PATH` themselves if it exists; otherwise they use
 whatever is on `PATH`. `00-setup.sh` lists anything missing.
 
+`00b-databases.sh` downloads the Kraken2 standard database (91 GB) and the SortMeRNA rRNA
+references into `$W/db` and prints the two exports to use.
+
 Two things the scripts cannot guess:
 
 - `KRAKEN_DB`: a Kraken2 database directory. `00-setup.sh` lists the ones under `/home/shared`.
