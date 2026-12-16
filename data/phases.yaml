@@ -8,7 +8,7 @@ phases:
   - id: "1"
     title: Per-layer processing
     status: in_progress
-    note: Started 2026-12-16 on raven. Gene-level methylation done without the SNP mask; gene counts, genotypes, and the protein search of the bacterial reads are running. Host expression, bacterial function from the non-host reads, and gene-level methylation, each to a per-sample table.
+    note: Started 2026-12-16 on raven. Gene-level methylation done without the SNP mask; host expression and genotypes done; SNP-masked methylation, bacterial rRNA and the protein search of the bacterial reads are running or queued. Host expression, bacterial function from the non-host reads, and gene-level methylation, each to a per-sample table.
   - id: "2"
     title: Integration
     status: not_started

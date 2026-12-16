@@ -1,0 +1,51 @@
+gene	product	baseMean	log2FC	log2FC_shrunk	pvalue	padj	padj_bucket_random
+LOC111113999	uncharacterized LOC111113999	72.6	-5.344	-5.048	2.94e-10	4.95e-06	0.443
+LOC111099929	uncharacterized LOC111099929	5246.1	3.108	2.932	7.22e-09	6.07e-05	0.443
+LOC111099991	uncharacterized LOC111099991	73.5	3.734	3.476	1.32e-08	7.42e-05	0.443
+LOC111100166	zinc finger BED domain-containing protein 5-like	19.9	-2.981	-2.757	1.09e-07	0.000455	0.443
+LOC111137171	XK-related protein 6-like	69	-1.82	-1.678	1.55e-07	0.000455	0.443
+LOC111103555	uncharacterized LOC111103555	509.8	1.588	1.465	1.62e-07	0.000455	0.443
+LOC111106074	ubiquitin carboxyl-terminal hydrolase 4-like	37.4	-2.923	-2.669	5.05e-07	0.00121	0.443
+LOC111100867	sushi, von Willebrand factor type A, EGF and pentraxin domain-containing protein 1-like	136.2	4.088	3.695	1.19e-06	0.0025	0.443
+LOC111116366	uncharacterized LOC111116366	99.6	2.822	2.553	1.65e-06	0.00309	0.443
+LOC111114647	uncharacterized LOC111114647	181.6	-4.296	-0.104	2.19e-06	0.00369	0.443
+LOC111103176	uncharacterized LOC111103176	75.1	2.596	2.317	2.94e-06	0.00449	0.443
+LOC111136032	uncharacterized LOC111136032	181.5	-2.82	-2.48	3.49e-06	0.0049	0.443
+LOC111112778	multiple epidermal growth factor-like domains protein 10	220.1	-4.318	-0.097	6.28e-06	0.00803	0.559
+LOC111132164	uncharacterized LOC111132164	115.9	4.082	2.944	7.31e-06	0.00803	0.443
+LOC111123026	uncharacterized LOC111123026	38.8	-2.069	-1.833	7.59e-06	0.00803	0.443
+LOC111136030	uncharacterized LOC111136030	19.8	-5.025	-0.082	7.64e-06	0.00803	0.443
+LOC111110057	germinal-center associated nuclear protein-like	186.5	1.848	1.643	8.25e-06	0.00816	0.443
+LOC111133277	uncharacterized LOC111133277	1402.1	4.813	4.187	9.94e-06	0.00872	0.469
+LOC111115639	E3 ubiquitin-protein ligase TRIM71-like	37.9	-3.607	-0.169	1.06e-05	0.00872	0.443
+LOC111115742	solute carrier family 28 member 3-like	52.8	2.367	2.076	1.12e-05	0.00872	0.443
+LOC111112560	E3 ubiquitin-protein ligase TRIM23-like	380.5	0.838	0.751	1.13e-05	0.00872	0.443
+LOC111109264	proton myo-inositol cotransporter-like	54.4	1.103	0.982	1.14e-05	0.00872	0.443
+LOC111108190	protein bicaudal D-like	128.9	-1.572	-1.387	1.38e-05	0.0101	0.443
+LOC111103338	trichohyalin-like	3159.1	1.49	1.314	1.75e-05	0.0122	0.443
+LOC111109130	germinal-center associated nuclear protein-like	156.2	1.267	1.116	1.94e-05	0.013	0.443
+LOC111125349	protocadherin-11 X-linked-like	169	0.73	0.65	2.19e-05	0.0142	0.443
+LOC111109433	myosin-1-like	17.8	-4.211	-0.112	2.29e-05	0.0142	0.443
+LOC111133600	transmembrane protein 134-like	30.9	-2.355	-2.054	2.46e-05	0.0148	0.443
+LOC111128317	ubiquitin-like protein FUBI	311	3.364	2.523	2.94e-05	0.0171	0.443
+LOC111129284	deleted in malignant brain tumors 1 protein-like	2185.5	2.403	1.994	3.78e-05	0.0212	0.443
+LOC111129329	uncharacterized LOC111129329	62.2	-3.353	-0.141	3.93e-05	0.0213	0.48
+LOC111130482	structural maintenance of chromosomes protein 5-like	154.3	-0.895	-0.778	5.58e-05	0.0293	0.443
+LOC111099035	dehydrogenase/reductase SDR family member 1-like	33.5	-2.494	-2.117	7.45e-05	0.0362	0.443
+LOC111122671	uncharacterized LOC111122671	311.9	-1.898	-1.614	7.83e-05	0.0362	0.443
+LOC111129315	ubiquitin-associated protein 1-like	46.9	-2.524	-2.146	7.86e-05	0.0362	0.461
+LOC111117316	fibropellin-1-like	1189.7	1.204	1.034	7.94e-05	0.0362	0.443
+LOC111136785	uncharacterized LOC111136785	56.9	1.278	1.096	7.96e-05	0.0362	0.443
+LOC111113169	receptor-type tyrosine-protein phosphatase T-like	103.2	-2.29	-1.941	8.18e-05	0.0362	0.443
+LOC111114818	uncharacterized LOC111114818	36.4	-1.085	-0.929	9.19e-05	0.0396	0.443
+LOC111131000	D-beta-hydroxybutyrate dehydrogenase, mitochondrial-like	255	1.08	0.928	9.49e-05	0.0399	0.443
+LOC111113136	receptor-type tyrosine-protein phosphatase N2-like	737.4	0.682	0.593	0.000101	0.0413	0.443
+LOC111104364	leucine-rich repeat protein lrrA-like	25.7	-2.677	-2.251	0.000115	0.0447	0.443
+LOC111099446	putative serine protease K12H4.7	86	-1.104	-0.939	0.000117	0.0447	0.443
+LOC111126094	hepatitis A virus cellular receptor 1-like	26.1	-1.805	-1.521	0.000119	0.0447	0.443
+LOC111116998	uncharacterized LOC111116998	63.7	4.562	3.225	0.00012	0.0447	0.443
+LOC111120986	nephrin-like	16.9	-2.703	-2.26	0.000124	0.0453	0.443
+LOC111131663	proto-oncogene c-Fos-like	87.9	-1.875	-1.571	0.000139	0.0496	0.443
+LOC111109767	EEF1A lysine methyltransferase 2-like	44.7	2.412	2.019	0.000143	0.0496	0.443
+LOC111136697	uncharacterized LOC111136697	130.4	-2.849	-0.159	0.000145	0.0496	0.452
+LOC111106953	centrosomal protein of 41 kDa-like	192.4	0.674	0.581	0.000158	0.0523	0.443

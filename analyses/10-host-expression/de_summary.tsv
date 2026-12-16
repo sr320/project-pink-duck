@@ -1,0 +1,9 @@
+measure	value
+genes tested	17643
+DESeq2 batch + treatment, padj < 0.05	49
+  of which higher in enriched	23
+limma with bucket as random effect, padj < 0.05	0
+consensus correlation within bucket	0.038
+bucket 7 v 9 (both control), padj < 0.05	449
+bucket 11 v 12 (both enriched), padj < 0.05	9
+control bucket v enriched bucket, padj < 0.05 (four pairs)	79, 171, 189, 378

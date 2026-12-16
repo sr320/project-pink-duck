@@ -96,6 +96,16 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: Enrichment has no host expression effect that stands out from bucket-to-bucket differences
+    text: "Of 17,643 genes tested, 49 differ between enriched and control oysters at adjusted p < 0.05 (batch in the model). With bucket as a random effect, none do. The two control buckets differ from each other at 449 genes, more than any control bucket differs from any enriched one (79 to 378). None of the eight candidate gene sets passes a 5 % false discovery rate; histone methylation, sex markers and nitric oxide synthases are the closest (0.059 to 0.071, all higher in enriched). With two buckets per arm, only a large effect could have been seen."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/10-host-expression/de_summary.tsv
+  - title: Host expression follows genetic similarity among the oysters
+    text: "From 84,619 SNPs typed in all 12 oysters, genetic distance predicts expression distance (Mantel r = 0.62, p = 0.0001; unchanged after controlling for treatment). Genetic distance is not clearly tied to treatment (r = 0.17, p = 0.10), bucket or batch. Relatedness therefore has to be in every host model. Caution: genotypes and expression come from the same RNA reads, so reads from divergent haplotypes that map poorly could raise this correlation. Genotypes from DNA would check it."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/11-relatedness/expression_mantel.tsv
   - title: "Correction: most of the bacterial reads in the RNA-seq are probably reagent contamination"
     text: "Delftia is 61 to 83 % of the pairs Kraken2 calls bacterial in all 12 oysters, with Cupriavidus at 2 to 4 %. Both are well-known contaminants of extraction and library reagents, the mixture is nearly the same in every animal, bucket and treatment, and Stevick's dissertation on the same oysters never mentions either. Two findings posted earlier today are withdrawn: that gate A passes, and that enriched oysters carry three times the bacterial share of controls. That difference is mostly Delftia, and contaminant share rises when a sample yields less RNA, so it may reflect RNA input. Not yet excluded: that Delftia is a real resident. No blank is available to check."
     phase: "0"

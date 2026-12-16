@@ -20,7 +20,7 @@ steps:
     phase: "1"
     host: raven
     status: in_progress
-    why: "12 samples fit one node"
+    why: "12 samples fit one node. Counts, DESeq2 and genotypes done; exon usage not started"
   - step: "rRNA removal and Kraken2 standard database"
     phase: "1"
     host: raven
