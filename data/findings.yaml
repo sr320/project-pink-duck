@@ -96,8 +96,13 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
-  - title: Re-mapping recovers about five times more CpG calls than the earlier runs
-    text: "First two oysters through gate B on raven (BC.7.1 and BC.7.2, both control). Bismark aligned 48 % of trimmed pairs, against 11 to 26 % in the Putnam lab runs, and gave 1.76 million CpG calls per oyster against 250,000 to 400,000. About 12,000 genes have 20 or more calls in each, and 9,768 in both; the gate asks for 2,000 in 10 of 12. CpG methylation of captured reads is 65 % and 62 %. The other ten oysters, including every enriched one, are still running."
+  - title: Gate B passes with 8,368 genes callable in at least 10 of 12 oysters
+    text: "All 12 MBD-BS libraries re-mapped on raven. Bismark aligned 43 to 49 % of trimmed pairs, against 11 to 26 % in the Putnam lab runs, and gave 1.39 to 1.98 million CpG calls per oyster against 250,000 to 400,000. 8,368 genes have 20 or more calls in at least 10 oysters and 6,215 in all 12; the gate asks for 2,000."
+    phase: "0"
+    date: "2026-12-15"
+    source: analyses/00-gates/gate_b_genes.tsv
+  - title: Enriched oysters show lower CpG methylation in captured reads, confounded with library order
+    text: "CpG methylation of MBD-captured reads averages 64.3 % in the six controls (60.6 to 67.6) and 54.9 % in the six enriched oysters (43.9 to 61.5); the ranges barely overlap. This is not yet evidence of a treatment effect. Libraries HPB1 to 6 are all control and HPB7 to 12 all enriched, so capture batch or preparation order could give the same pattern, and enriched libraries also have more genes with calls, as expected if capture was less specific. BC.12.3 is an outlier: 1.5 million pairs against about 1 million, and 43.9 % methylation. Knowing which libraries were captured on which day is needed to separate the two."
     phase: "0"
     date: "2026-12-15"
     source: analyses/00-gates/gate_b.tsv

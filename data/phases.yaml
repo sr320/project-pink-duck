@@ -36,8 +36,8 @@ gates:
     title: Usable methylation
     question: How many genes have enough CpG calls for gene-level methylation?
     threshold: At least 2,000 genes with 20 or more CpG calls in 10 of 12 samples
-    measured: "2 of 12 oysters run (BC.7.1, BC.7.2): 48 % of pairs aligned, 1.76 M CpG calls each, 11,978 and 12,542 genes with 20 or more calls; 9,768 genes pass in both. All 12 are running."
-    status: not_run
+    measured: "12 of 12 oysters run: 8,368 genes have 20 or more CpG calls in at least 10 oysters (6,215 in all 12). Per oyster: 43 to 49 % of pairs aligned, 1.39 to 1.98 M CpG calls, 10,800 to 15,834 genes with 20 or more calls."
+    status: pass
     if_fail: Global and feature-class summaries only; H3 and H4 reported as underpowered; resequence.
   - id: C
     title: Metadata reconciled

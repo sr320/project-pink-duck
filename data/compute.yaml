@@ -4,18 +4,18 @@ steps:
   - step: "Mirror 24 SRA runs to gannet with checksums"
     phase: "0"
     host: raven
-    status: not_started
+    status: done
     why: "Key access to gannet; no Hyak time"
   - step: "References and indexes (C_virginica-3.0, haplotig-masked)"
     phase: "0"
     host: raven
-    status: not_started
-    why: "One-off"
+    status: done
+    why: "One-off. Built on the NCBI primary assembly; the haplotig-masked genome is not used yet"
   - step: "Gates A and B on two samples then all 12"
     phase: "0"
     host: raven
-    status: not_started
-    why: "Fast turnaround while settings change"
+    status: in_progress
+    why: "Fast turnaround while settings change. Gate B done on all 12; gate A running on two"
   - step: "Host alignment, counts, exon usage, SNPs for relatedness"
     phase: "1"
     host: raven
