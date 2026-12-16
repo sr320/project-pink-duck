@@ -1,0 +1,13 @@
+pool	site	treatment	bucket	raw_pairs	qc_pairs	pct_oyster	non_oyster_pairs	has_individual_data
+BHC.1	Southern	control	1	27183077	23777066	53.9	10968361	no
+BHC.2	Southern	control	2	56039834	50429734	5.0	47923376	no
+BHC.3	Southern	control	3	42638223	37701531	51.8	18164598	no
+BHC.4	Southern	enriched	4	52942236	46605388	8.3	42732480	no
+BHC.5	Southern	enriched	5	47409510	39768588	46.4	21308009	no
+BHC.6	Southern	enriched	6	37549116	33299561	4.3	31851030	no
+BC.7	Northern	control	7	74062478	66935461	3.9	64351752	yes
+BC.8	Northern	control	8	62414516	55932308	3.5	53997050	no
+BC.9	Northern	control	9	87248207	77264215	1.9	75765289	yes
+BC.10	Northern	enriched	10	84690299	75681534	6.2	70981711	no
+BC.11	Northern	enriched	11	72641864	61260272	35.1	39782421	yes
+BC.12	Northern	enriched	12	57693385	48842383	55.6	21700671	yes

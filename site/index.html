@@ -255,7 +255,7 @@
 
   <section aria-labelledby="h-design">
     <h2 id="h-design">Design</h2>
-    <p class="lede">One site, six buckets of 30 oysters, three oysters sampled from each. Solid buckets have all three assays; dashed buckets have 16S only.</p>
+    <p class="lede">One site, six buckets of 30 oysters, three oysters sampled from each. Solid buckets have RNA-seq and MBD-BS on each oyster; dashed buckets do not. Pooled metaT is one Stevick metatranscriptome per bucket.</p>
     <div class="card design">
       <dl id="facts"></dl>
       <div class="groups" id="groups"></div>
@@ -367,7 +367,7 @@
   $("facts").innerHTML = (D.facts || []).map((f) => `<dt>${esc(f.label)}</dt><dd>${esc(f.text)}</dd>`).join("");
   const tname = { control: "Ambient (control)", enriched: "Enriched" };
   const grp = (tr) => `<div class="group"><div class="gh"><span class="sp"><span class="sw ${tr}"></span>${tname[tr]}</span></div><div class="buckets">` +
-    (D.buckets || []).filter((b) => b.treatment === tr).map((b) => `<div class="bucket${b.assays.length < 3 ? " partial" : ""}"><div class="bn">Bucket ${esc(b.bucket)}</div>` +
+    (D.buckets || []).filter((b) => b.treatment === tr).map((b) => `<div class="bucket${!b.assays.includes("RNA-seq") ? " partial" : ""}"><div class="bn">Bucket ${esc(b.bucket)}</div>` +
       `<div class="dots" role="img" aria-label="${esc(D.sampled_per_bucket)} oysters sampled">${`<span class="sw ${tr}"></span>`.repeat(D.sampled_per_bucket || 0)}</div>` +
       `<div class="as">${b.assays.map(esc).join("<br>")}</div></div>`).join("") + `</div></div>`;
   $("groups").innerHTML = grp("control") + `<div class="gap">about 10 m apart</div>` + grp("enriched");

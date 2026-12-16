@@ -19,7 +19,18 @@ hypotheses:
     claim: Bacterial functional activity in the gut varies among oysters and shifts with nutrient enrichment
     verdict: open
     updated: "2026-12-15"
-    text: Not tested. Needs gate A. The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function.
+    text: Not tested. Needs gate A. The 16S community already differs by treatment in the Putnam lab analysis (PERMANOVA R2 = 0.18, p = 0.002, 18 Northern gut samples), which is composition, not function. Stevick found the functional response to enrichment mainly on the shell and weaker in the gut. The pooled gut metatranscriptomes below are a second, deeper source for this test.
+    tables:
+      - title: Stevick's pooled gut metatranscriptomes, one per bucket. Read statistics only; not yet analysed here.
+        file: metadata/metatranscriptome_pools.tsv
+        columns:
+          - {key: pool, label: Pool}
+          - {key: site, label: Site}
+          - {key: treatment, label: Treatment}
+          - {key: qc_pairs, label: QC pairs, num: true}
+          - {key: pct_oyster, label: "% oyster", num: true, digits: 1}
+          - {key: non_oyster_pairs, label: Non-oyster pairs, num: true}
+          - {key: has_individual_data, label: Individual RNA-seq}
     test: Module scores for nitrogen, one-carbon, SCFA, queuosine, cofactor, polyamine and MAMP genes from non-host RNA reads; treatment and bucket effects with batch in the model.
     evidence: hputnam/Cvir_Nut_Int scripts/16S_QIIME2_Gut_Analysis.md
   - id: H2
@@ -33,7 +44,17 @@ hypotheses:
     claim: Host gene-body methylation covaries with the same bacterial modules, and with expression
     verdict: open
     updated: "2026-12-15"
-    text: Not tested. Needs gate B. Prior mapping in the Putnam lab repository gave 250,000 to 400,000 CpG calls per sample, so only gene-level aggregates are possible.
+    text: Not tested. Needs gate B. Prior mapping in the Putnam lab repository gave 250,000 to 400,000 CpG calls per sample, so only gene-level aggregates are possible. In that mapping, CpG methylation of captured reads is lower in the enriched oysters (table); capture batch may explain part of it.
+    tables:
+      - title: Earlier Putnam lab Bismark results per oyster (iteration 2). Not re-measured here.
+        file: metadata/samples.tsv
+        columns:
+          - {key: sample, label: Oyster}
+          - {key: treatment, label: Treatment}
+          - {key: bucket, label: Bucket, num: true}
+          - {key: mbd_library, label: Library}
+          - {key: mbd_prior_map_pct_it2, label: "% mapped", num: true, digits: 1}
+          - {key: mbd_prior_cpg_meth_pct_it2, label: "% CpG methylated", num: true, digits: 1}
     test: Beta-binomial gene-level methylation and MBD read density against module scores; methylation against expression level, variability and exon usage.
     evidence: metadata/samples.tsv (mbd_prior_* columns)
   - id: H4
@@ -54,6 +75,26 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: Captured-read methylation is lower in enriched oysters, in earlier mapping
+    text: "In the Putnam lab's second Bismark run, CpG methylation of aligned reads is 64.5 to 73.4 % in the six control oysters (bucket means 68.6 and 69.1) and 45.6 to 65.2 % in the six enriched ones (bucket means 60.8 and 55.0). This is not yet a result: it has not been re-measured here, there are two buckets per arm, and MBD capture was done in two batches, with bucket 12 probably alone in the second."
+    phase: "0"
+    date: "2026-12-15"
+    source: metadata/samples.tsv
+  - title: Pooled gut metatranscriptomes exist for every bucket
+    text: "Stevick sequenced one Ribo-Zero gut metatranscriptome per bucket (six Northern, six Southern), 33 to 77 million QC pairs each, from the pooled RNA of the same three oysters. They hold 11 to 76 million non-oyster pairs per pool and give a bucket-level view of bacterial function, including buckets 8 and 10."
+    phase: "0"
+    date: "2026-12-15"
+    source: metadata/metatranscriptome_pools.tsv
+  - title: Host share of gut RNA varies more than tenfold between pools
+    text: "Among the Northern pools, 1.9 to 6.2 % of reads map to oyster in buckets 7, 8, 9 and 10, but 35.1 % and 55.6 % in buckets 11 and 12, the two enriched buckets with individual data. Southern pools split the same way (4 to 8 % or 46 to 54 %) without following treatment. Microbial read yield must be modelled as a covariate."
+    phase: "0"
+    date: "2026-12-15"
+    source: metadata/metatranscriptome_pools.tsv
+  - title: The methylation run is confirmed as 2x300 bp on one flow cell
+    text: "Putnam lab meeting notes (April 2023) confirm the MBD-BS libraries were sequenced at URI at 2x300 bp on a single flow cell, so the SRA instrument label is wrong and the deposit is probably the whole run. Their mapping rate moved from 21-26 % to 11-18 % between trimming settings."
+    phase: "0"
+    date: "2026-12-15"
+    source: metadata/samples.tsv
   - title: Treatment and position are confounded
     text: "Buckets of the same treatment sat about 1 m apart and the ambient and enriched groups about 10 m apart, to keep fertilizer out of the ambient buckets. A treatment effect cannot be separated from a location effect within the cove."
     phase: "0"
@@ -70,7 +111,7 @@ findings:
     date: "2026-12-15"
     source: https://github.com/hputnam/Cvir_Nut_Int/blob/master/output/MBDBS/JA/bismark2_summary_report.txt
   - title: The RNA-seq is total RNA in two depth batches
-    text: "Libraries are Zymo RiboFree total RNA, not poly-A selected, so non-host reads may include bacterial transcripts. Six samples have 34 to 48 million pairs (NS) and six have 11 to 13 million (DB); each batch has three control and three enriched oysters."
+    text: "Libraries are Zymo RiboFree total RNA, not poly-A selected, so non-host reads may include bacterial transcripts; the Putnam lab reports 80 % or more of reads mapping to oyster. Six samples have 34 to 48 million pairs (NS) and six have 11 to 13 million (DB); each batch has three control and three enriched oysters."
     phase: "0"
     date: "2026-12-15"
     source: metadata/samples.tsv

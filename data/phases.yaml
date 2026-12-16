@@ -4,7 +4,7 @@ phases:
   - id: "0"
     title: Setup and feasibility gates
     status: in_progress
-    note: Plan written 2026-12-15. Sample sheet built from SRA run info (12 oysters, 24 runs). Still to do - create the gannet tree, mirror the runs from raven, build references, run gates A and B on two samples.
+    note: Plan written 2026-12-15. Sample sheet built from SRA run info (12 oysters, 24 runs), with oyster size and earlier mapping statistics added from the Putnam lab files. Still to do - create the gannet tree, mirror the runs from raven, build references, run gates A and B on two samples.
   - id: "1"
     title: Per-layer processing
     status: not_started
@@ -29,28 +29,30 @@ gates:
     title: Bacterial reads in the RNA-seq
     question: Are there enough non-rRNA bacterial read pairs per sample to score metabolic modules?
     threshold: At least 200,000 non-rRNA bacterial pairs in most of the 12 samples
-    measured: ""
+    measured: "Not run here. Putnam lab reports host mapping of 80 % and above, leaving up to about 20 % non-host reads; composition unknown."
     status: not_run
-    if_fail: Coarse modules only; lean on 16S-predicted function and the bucket-level metatranscriptomes.
+    if_fail: Coarse modules only; use the 12 pooled gut metatranscriptomes (11-76 M non-oyster pairs each) as a bucket-level layer.
   - id: B
     title: Usable methylation
     question: How many genes have enough CpG calls for gene-level methylation?
     threshold: At least 2,000 genes with 20 or more CpG calls in 10 of 12 samples
-    measured: ""
+    measured: "Not run here. Putnam lab Bismark runs mapped 21-26 % (iteration 1) and 11-18 % (iteration 2) of pairs."
     status: not_run
     if_fail: Global and feature-class summaries only; H3 and H4 reported as underpowered; resequence.
   - id: C
     title: Metadata reconciled
     question: Does one sheet link every run to oyster, bucket, treatment, RNA batch and 16S sample?
     threshold: All 24 runs and 12 16S samples linked; MBD-BS instrument and completeness confirmed
-    measured: 24 of 24 runs and 12 of 12 16S IDs linked in metadata/samples.tsv; instrument and completeness not yet confirmed with the Putnam lab
+    measured: 24 of 24 runs and 12 of 12 16S IDs linked in metadata/samples.tsv, with oyster size. Meeting notes confirm 2x300 bp at URI on one flow cell; MBD capture batch per library still unknown
     status: marginal
     if_fail: ""
 
 open_decisions:
-  - Is the MBD-BS deposit the complete run, and which instrument produced it? SRA lists NovaSeq 6000 with 2x300 bp reads, which that instrument does not produce.
+  - Which MBD-BS libraries were in each capture batch (nine on the first day, three on the next)?
+  - Who in the Putnam lab is still analysing these data, and how should the work be divided?
+  - Why do 2-6 % of reads map to oyster in some gut pools and 35-56 % in others?
   - Do the 12 MBD-BS libraries or the DNA still exist, and can they be resequenced to 20-30 M pairs each?
   - Which 16S V4V5 gut samples exist, and do they cover these 12 oysters?
-  - Accession for Stevick's Point Judith bucket-level metatranscriptomes (gut, Northern site).
+  - Accession for Stevick's Point Judith pooled gut metatranscriptomes (12 pools, both sites).
   - Were histology, sex or pathogen qPCR recorded for these individuals?
   - Can klone write to gannet for this project, or do results go through raven?

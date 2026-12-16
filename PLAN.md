@@ -13,7 +13,8 @@ Companion material: `hputnam/Cvir_Nut_Int`, Stevick (2019) dissertation Ch. 3, H
 | Host DNA methylation | PRJNA899931, 12 Bisulfite-Seq runs | same 12 | MBD enrichment + Pico Methyl-Seq, 2x300 bp, **0.86–1.5 M pairs per sample**. |
 | 16S V6 amplicons | Stevick's deposit; processed tables in the repo (`output/16S_allv6`) | same 12 individuals (BC.7.1g … BC.12.3g) plus 6 more Northern gut samples | ASV table, taxonomy and tree already built. |
 | 16S V4V5 (gut) | repo `output/16S_gutv4v5` | to be confirmed | Only denoising outputs are in the repo. |
-| Bucket-level metatranscriptomes | Stevick (2019) Ch. 3 | pooled per bucket and tissue | Ribo-Zero, deeper microbial signal; accession to be located. |
+| Bucket-level gut metatranscriptomes | Stevick (2019) Ch. 3; read statistics in `metadata/metatranscriptome_pools.tsv` | one pool per bucket: all 6 Northern and 6 Southern buckets | Ribo-Zero, 2x150 bp, 33–77 M QC pairs per pool. Each pool is the RNA of the same three oysters per bucket. Only 2–56% of reads map to oyster. Accession to be located. |
+| Per-oyster size | `metadata/samples.tsv` | same 12 | Mass, width and length at sampling. |
 | Environment / phenotype | repo `metadata/PJ_V6Samples_Metadata.tsv` | per bucket | Growth, biomass, mortality, N2 and N2O flux at 18 and 24 °C, August NH4/NO3/NO2. |
 
 The 12 animals are 3 oysters from each of 4 buckets at the Northern site (Billington Cove): buckets 7 and 9 ambient, 11 and 12 enriched with Milorganite, deployed June–August 2017.
@@ -47,13 +48,17 @@ The deck expects the RNA-seq to carry immune signal (especially from hemocytes),
 1. **True replication is 2 buckets per treatment.** Oysters within a bucket are pseudo-replicates for the treatment effect. The treatment contrast alone cannot carry the hypothesis.
 2. **The enrichment contrast was weak in the water.** August NH4 at high tide was 38–40 µM in enriched buckets and 39–55 µM in ambient ones (repo metadata). The 16S community still differs by treatment (PERMANOVA R² = 0.18, p = 0.002, n = 18).
 3. **The MBD-BS data are extremely shallow.** The repo's Bismark summary shows about 13% of pairs aligning, roughly 95–150 k unique pairs and 250–400 k CpG calls per sample out of ~14 M CpGs in the genome. Single-CpG differential methylation is not possible. Only aggregated, gene-level or feature-level methylation can be attempted.
-   - The SRA record lists NovaSeq 6000 with 2x300 bp reads, which that instrument does not produce. This looks like a MiSeq run, which would explain the depth. Worth confirming with the Putnam lab.
+   - The Putnam lab's meeting notes (April 2023) confirm 2x300 bp sequencing at URI on a single flow cell, so the SRA label "NovaSeq 6000" is wrong and the deposit is probably the whole run. More depth means resequencing.
+   - Their first Bismark iteration mapped 21–26% of pairs and the second 11–18%, so mapping is sensitive to trimming and there is room to recover reads.
+   - MBD capture was done in two batches: nine samples on the first day and three the next (repo README). If tubes were processed in library order, bucket 12 is its own capture batch.
 4. **There is no metabolomics.** "Bacterial metabolites" can only be inferred from expressed or predicted metabolic pathways. Every metabolite claim is a claim about pathway activity.
 5. **The design is cross-sectional.** One time point and one tissue give association, not causation. The plan tests whether the data are *consistent with* microbial influence and whether the alternative (host or environment drives both) can be reduced.
 6. **RNA batch differs 3–4x in depth** but is balanced (3 control and 3 enriched in each batch), so it can be modelled.
 7. **"Gut" tissue is a mixture** of digestive gland, epithelium, connective tissue, hemocytes and gonad. Tissue composition is a major source of both expression and methylation variance.
 8. **Treatment is confounded with position.** The ambient and enriched bucket groups were about 10 m apart, so a treatment effect cannot be separated from a location effect within the cove.
-9. The existing host count matrix has separate R1 and R2 columns per sample, so reads appear to have been counted as single-end. Requantify rather than reuse.
+9. The existing host count matrix has separate R1 and R2 columns per sample. The meeting notes record this as a known script error that did not combine R1 and R2. Requantify rather than reuse.
+10. **Host fraction differs sharply between pools.** In Stevick's bucket-level gut metatranscriptomes, 2–6% of reads map to oyster in buckets 7, 8, 9 and 10, but 35% and 56% in buckets 11 and 12, the two enriched buckets that have individual-level data. The Southern pools split the same way (4–8% or 46–54%) without following treatment. Whatever causes this (bacterial or algal load, gut fullness, or the piece of tissue taken), microbial read yield will differ several-fold between samples and must be modelled, not assumed constant.
+11. **Others are working on these data.** The meeting notes show Putnam lab members analysing the RNA-seq and MBD-BS in 2023. Coordinate before duplicating work.
 
 ### Consequence
 
@@ -98,6 +103,8 @@ Each is compared against matched negative controls (section 6).
 
 Run on 2 samples first (one NS, one DB), then all 12.
 
+**What is already known for the gates.** The Putnam lab reports host mapping of "80% and above generally" for the 12 RNA-seq libraries, which would leave up to about 20% non-host reads (roughly 2–9 M pairs per sample before rRNA removal). Stevick's Ribo-Zero pools from the same buckets carry 22–76 M non-oyster pairs each. Gate A therefore looks likely to pass, and a bucket-level function layer exists even if it does not. For gate B, earlier global CpG methylation of captured reads was 65–73% in the six control oysters and 46–65% in the six enriched ones; this is the first thing to re-measure, because capture batch may explain part of it.
+
 **Gate A, microbial read yield.** Map RNA reads to the host, take unmapped pairs, remove rRNA, classify. Proceed with sample-level metatranscriptomics if at least ~200 k non-rRNA bacterial pairs per sample in most samples. If not: aggregate functions to coarse modules only, and lean on 16S-predicted function plus the Stevick bucket-level metatranscriptomes.
 
 **Gate B, methylation recoverability.** Re-map with settings suited to Pico Methyl-Seq (section 4.3). Count genes with ≥ 20 CpG calls in ≥ 10 of 12 samples. Proceed with gene-level methylation if ≥ ~2,000 genes pass. If not: methylation is reduced to global and feature-class summaries, H3 and H4 are reported as underpowered, and resequencing is the recommendation.
@@ -111,6 +118,7 @@ Reference: *C. virginica* C_virginica-3.0 (GCF_002022765.2) with the haplotig-ma
 ### 4.1 Host expression
 - fastp trimming; HISAT2 or STAR paired-end alignment; featureCounts or StringTie gene counts. Keep the unmapped pairs.
 - DESeq2 with `~ batch + treatment`; bucket handled with limma `duplicateCorrelation` or a bucket-level pseudobulk sensitivity analysis.
+- Measured covariates: oyster mass, width and length (`metadata/samples.tsv`).
 - Covariates derived from the data: tissue-composition scores from marker genes (gonad and sex, digestive gland, hemocyte), and SNP-based relatedness from the RNA-seq (bcftools or ANGSD) to give the genetic distance matrix the manuscript notes call for.
 - WGCNA or similar to reduce ~25 k expressed genes to module eigengenes.
 - Exon usage (DEXSeq) and per-gene expression variability, because gene-body methylation in bivalves relates to these more than to mean expression.
@@ -121,7 +129,9 @@ Reference: *C. virginica* C_virginica-3.0 (GCF_002022765.2) with the haplotig-ma
 - Normalise as centred log-ratio within the bacterial fraction. Record bacterial load (bacterial reads / host reads) as its own variable.
 - Collapse KOs into the candidate metabolite modules of section 2 and score each per sample.
 - Score a pathogen panel for H5: read share of known bivalve pathogens and opportunists, plus virulence, secretion-system, LPS and flagellin genes.
-- Supporting evidence: 16S V6 ASV table (present community), PICRUSt2 predictions flagged as low confidence because V6 is ~60 bp, and Stevick's bucket-level gut metatranscriptomes for the same buckets.
+- **Bucket-level layer from Stevick's pooled gut metatranscriptomes.** Process the 12 gut pools (6 Northern, 6 Southern) through the same pipeline. They are deeper and mostly non-host, so they give the best-resolved picture of bacterial function per bucket, validate the module scores from the individual libraries (bucket mean of individuals against the pool), and add the Southern site as a second, independent look at H1. Stevick annotated them with Kraken2 and SAMSA2 against SEED subsystems, where "nitrosative stress" and "nitric oxide synthase" are categories that bear on the NO route.
+- Expectation to carry in: Stevick found that the microbes responding to enrichment were mainly on the shell, with a weaker response in the gut.
+- Supporting evidence: 16S V6 ASV table (present community) and PICRUSt2 predictions flagged as low confidence because V6 is ~60 bp.
 
 ### 4.3 Host methylation
 - Trim hard (10 bp from each end, clip to ≤ 150 bp to remove adapter read-through from short inserts).
@@ -129,6 +139,7 @@ Reference: *C. virginica* C_virginica-3.0 (GCF_002022765.2) with the haplotig-ma
 - Do not use per-CpG tests. Aggregate methylated and unmethylated counts per gene body, per exon/intron set, and per promoter-proximal window; model with a beta-binomial (e.g. `aod`, `glmmTMB`, or methylKit region mode with low coverage thresholds).
 - Second, independent readout: MBD capture itself. Read density per gene in an enriched library is a proxy for methylation level (MEDIPS/QSEA-style), and uses every aligned read rather than only CpG calls.
 - Mask C/T and G/A SNP positions using variants called from the RNA-seq.
+- Put MBD capture batch in every methylation model, and report results with and without bucket 12.
 - Summaries that survive low coverage: global CpG methylation of captured reads, methylation by feature class, and gene-level methylation for the gate-B gene set.
 
 ### 4.4 Epigenetic state without methylation data
@@ -168,7 +179,8 @@ Expression of the methylation and chromatin machinery and of one-carbon enzymes 
 
 ## 9. Open questions for collaborators
 
-- Is the MBD-BS deposit the complete run, and which instrument produced it?
+- Which MBD-BS libraries were in each of the two capture batches?
+- Who in the Putnam lab is still analysing these data, and how should this work be divided?
 - Which 16S V4V5 samples exist, and do they cover these 12 oysters?
 - Accession for Stevick's Point Judith bucket-level metatranscriptomes.
 - Were histology, sex, or pathogen qPCR recorded for these individuals?

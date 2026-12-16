@@ -9,12 +9,12 @@ facts:
   - {label: Tissue, text: "One gut piece per oyster (over 30 mg, into RNAlater); DNA and RNA co-extracted from it"}
 # Every bucket at the site. assays: which data exist for its three sampled oysters.
 buckets:
-  - {bucket: "7", treatment: control, assays: [16S, RNA-seq, MBD-BS]}
-  - {bucket: "8", treatment: control, assays: [16S]}
-  - {bucket: "9", treatment: control, assays: [16S, RNA-seq, MBD-BS]}
-  - {bucket: "10", treatment: enriched, assays: [16S]}
-  - {bucket: "11", treatment: enriched, assays: [16S, RNA-seq, MBD-BS]}
-  - {bucket: "12", treatment: enriched, assays: [16S, RNA-seq, MBD-BS]}
+  - {bucket: "7", treatment: control, assays: [16S, RNA-seq, MBD-BS, Pooled metaT]}
+  - {bucket: "8", treatment: control, assays: [16S, Pooled metaT]}
+  - {bucket: "9", treatment: control, assays: [16S, RNA-seq, MBD-BS, Pooled metaT]}
+  - {bucket: "10", treatment: enriched, assays: [16S, Pooled metaT]}
+  - {bucket: "11", treatment: enriched, assays: [16S, RNA-seq, MBD-BS, Pooled metaT]}
+  - {bucket: "12", treatment: enriched, assays: [16S, RNA-seq, MBD-BS, Pooled metaT]}
 oysters_per_bucket: 30
 sampled_per_bucket: 3
 # The two routes from bacteria to host in the deck's conceptual model.
