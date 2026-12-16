@@ -72,5 +72,6 @@ Steps 2 and 3 are independent and can run together. Then run both gates with `al
 | `13-bacterial-function.sh` | DIAMOND of all non-oyster, non-rRNA reads against eggNOG 5, then annotation | gate A |
 | `15-bacterial-strand.py` | Strand test: are the bacterial protein hits RNA or contaminating DNA? | 13 |
 | `16-rrna-community.py` | Phylum shares and load from the bacterial rRNA reads | rRNA Kraken2 reports |
+| `20-nbay-screen.sh` | Downloads Narragansett Bay gut runs (PRJNA598635) from ENA and screens them: oyster share, contamination, bacterial mRNA | reference, databases of gate A and 13 |
 
 `featureCounts`, `bcftools`, `plink` and `diamond` come from `/home/shared`, and R from `/usr/bin`.

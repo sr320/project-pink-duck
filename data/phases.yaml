@@ -55,6 +55,6 @@ open_decisions:
   - Do the 12 MBD-BS libraries or the DNA still exist, and can they be resequenced to 20-30 M pairs each?
   - Which 16S V4V5 gut samples exist, and do they cover these 12 oysters?
   - Can Stevick or Gómez-Chiarri share the Point Judith pooled metatranscriptomes? They are not in PRJNA599137, whose 12 RNA runs are our 12 individual libraries again.
-  - Add the 25 individual gut metatranscriptomes of Stevick et al. 2021 (PRJNA598635, Narragansett Bay) as a second test of bacterial function against host expression?
+  - Drop the Narragansett Bay gut metatranscriptomes (PRJNA598635)? Two of 25 were screened and both hold far too little bacterial mRNA; the other 23 (about 32 GB) are not downloaded.
   - Were histology, sex or pathogen qPCR recorded for these individuals?
   - Can klone write to gannet for this project, or do results go through raven?

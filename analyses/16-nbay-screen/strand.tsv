@@ -1,0 +1,3 @@
+sample	treatment	reads_with_hit	animal_reads	animal_pct_forward	delftia_reads	delftia_pct_forward	burkholderiales_reads	burkholderiales_pct_forward	rrna_like_reads	antisense_orf_reads	other_bacteria_reads	other_bacteria_pct_forward	other_bacteria_rna_est	other_bacteria_rna_max	other_bacteria_proteins
+1.PVD.3	NA	43610	34120	30.3	25	36.0	270	44.1	1009	67	6281	30.1	2497	4389	4177
+5.NIN.9	NA	338972	303679	13.4	59	45.8	457	38.7	1703	271	17088	26.1	8162	12625	10877

@@ -29,7 +29,8 @@ def group(t):
     return "other"
 cache = {}
 rows, taxa = [], collections.defaultdict(list)
-for s in SAMPLES:
+have = sorted(os.path.basename(f)[:-len(".proteins.tsv")] for f in glob.glob(f"{P}/*.proteins.tsv"))
+for s in [x for x in SAMPLES if x in have] + [x for x in have if x not in SAMPLES]:
     f = f"{P}/{s}.proteins.tsv"
     if not os.path.exists(f): continue
     recs = []
@@ -49,7 +50,7 @@ for s in SAMPLES:
     ob = g["other_bacteria"]
     pct = lambda a, b: f"{100*a/b:.1f}" if b else "NA"
     an = g["animal"]
-    rows.append([s, "control" if s[3] in "79" else "enriched", sum(r[2] for r in recs), an[0], pct(an[1], an[0]),
+    rows.append([s, ("control" if s[3] in "79" else "enriched") if s in SAMPLES else "NA", sum(r[2] for r in recs), an[0], pct(an[1], an[0]),
                  delf[0], pct(delf[1], delf[0]), g["Burkholderiales"][0], pct(g["Burkholderiales"][1], g["Burkholderiales"][0]),
                  g["rrna_like"][0], g["antisense"][0], ob[0], pct(ob[1], ob[0]), max(0, ob[0] - 2 * ob[1]), ob[0] - ob[1], ob[2]])
     for t, v in tx.items(): taxa[t].append((s, *v))

@@ -189,7 +189,7 @@ Expression of the methylation and chromatin machinery and of one-carbon enzymes 
 - Who in the Putnam lab is still analysing these data, and how should this work be divided?
 - Which 16S V4V5 samples exist, and do they cover these 12 oysters?
 - Where Stevick's 36 Point Judith pooled metatranscriptomes are. Her BioProject PRJNA599137 does not hold them: its 12 RNA runs have exactly the read counts of our 12 individual libraries (`metadata/stevick_rna_runs.tsv`). Ask Stevick or Gómez-Chiarri for the files.
-- Whether to add PRJNA598635 (Stevick et al. 2021), 25 individual gut metatranscriptomes from five Narragansett Bay sites (8-23 M pairs each, 34 GB), as a second test of bacterial function against host expression. It has no methylation data and no enrichment treatment; check it for Delftia first.
+- Whether to add PRJNA598635 (Stevick et al. 2021), 25 individual gut metatranscriptomes from five Narragansett Bay sites (8-23 M pairs each, 34 GB), as a second test of bacterial function against host expression. It has no methylation data and no enrichment treatment. Two were screened on 2026-12-16 (`analyses/16-nbay-screen/`): almost no Delftia, but at most 4,400 and 12,600 bacterial mRNA pairs against the 200,000 of gate A. Recommendation: do not download the other 23.
 - Were histology, sex, or pathogen qPCR recorded for these individuals?
 
 ## 10. Compute and storage: gannet, Raven, Klone
