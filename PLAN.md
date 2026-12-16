@@ -13,7 +13,7 @@ Companion material: `hputnam/Cvir_Nut_Int` (private; used with the Putnam lab's 
 | Host DNA methylation | PRJNA899931, 12 Bisulfite-Seq runs | same 12 | MBD enrichment + Pico Methyl-Seq, 2x300 bp, **0.86–1.5 M pairs per sample**. |
 | 16S V6 amplicons | Stevick's deposit; processed tables in the repo (`output/16S_allv6`) | same 12 individuals (BC.7.1g … BC.12.3g) plus 6 more Northern gut samples | ASV table, taxonomy and tree already built. |
 | 16S V4V5 (gut) | repo `output/16S_gutv4v5` | to be confirmed | Only denoising outputs are in the repo. |
-| Bucket-level gut metatranscriptomes | Stevick (2019) Ch. 3; read statistics in `metadata/metatranscriptome_pools.tsv` | one pool per bucket: all 6 Northern and 6 Southern buckets | Equimolar RNA pools, Ribo-Zero Gold (Epidemiology), TruSeq, NovaSeq S4 2x150 bp at Yale; 36 pools in all (gut, inner shell, outer shell); 24–77 M QC pairs per gut pool. Each pool is the RNA of the same three oysters per bucket. Only 2–56% of reads map to oyster. Accession to be located. |
+| Bucket-level gut metatranscriptomes | Stevick (2019) Ch. 3; read statistics in `metadata/metatranscriptome_pools.tsv` | one pool per bucket: all 6 Northern and 6 Southern buckets | Equimolar RNA pools, Ribo-Zero Gold (Epidemiology), TruSeq, NovaSeq S4 2x150 bp at Yale; 36 pools in all (gut, inner shell, outer shell); 24–77 M QC pairs per gut pool. Each pool is the RNA of the same three oysters per bucket. Only 2–56% of reads map to oyster. Not public: PRJNA599137 holds only the 12 individual libraries again. |
 | Per-oyster size | `metadata/samples.tsv` | same 12 | Mass, width and length at sampling. |
 | Environment / phenotype | repo `metadata/PJ_V6Samples_Metadata.tsv` | per bucket | Growth, biomass, mortality, N2 and N2O flux at 18 and 24 °C, August NH4/NO3/NO2. |
 
@@ -188,7 +188,8 @@ Expression of the methylation and chromatin machinery and of one-carbon enzymes 
 - Which MBD-BS libraries were in each of the two capture batches?
 - Who in the Putnam lab is still analysing these data, and how should this work be divided?
 - Which 16S V4V5 samples exist, and do they cover these 12 oysters?
-- Accession for Stevick's Point Judith bucket-level metatranscriptomes. The dissertation gives none for Chapter 3 (only PRJNA518081, for the hatchery chapter), so ask Stevick or Gómez-Chiarri.
+- Where Stevick's 36 Point Judith pooled metatranscriptomes are. Her BioProject PRJNA599137 does not hold them: its 12 RNA runs have exactly the read counts of our 12 individual libraries (`metadata/stevick_rna_runs.tsv`). Ask Stevick or Gómez-Chiarri for the files.
+- Whether to add PRJNA598635 (Stevick et al. 2021), 25 individual gut metatranscriptomes from five Narragansett Bay sites (8-23 M pairs each, 34 GB), as a second test of bacterial function against host expression. It has no methylation data and no enrichment treatment; check it for Delftia first.
 - Were histology, sex, or pathogen qPCR recorded for these individuals?
 
 ## 10. Compute and storage: gannet, Raven, Klone

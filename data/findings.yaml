@@ -96,6 +96,11 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: Stevick's Point Judith deposit is our 12 libraries again, not the pools
+    text: "BioProject PRJNA599137 lists 12 gut metatranscriptome runs. All 12 have the same oyster names and exactly the same read-pair counts as the 12 RNA-seq runs analysed here, so they are almost certainly the same libraries and add no data. None matches a pooled metatranscriptome. The pools, now the main route to bacterial function in this experiment, have to come from the authors. A separate deposit, PRJNA598635, has 25 individual gut metatranscriptomes from Narragansett Bay that could test bacterial function against host expression in other oysters."
+    phase: "1"
+    date: "2026-12-16"
+    source: metadata/stevick_rna_runs.tsv
   - title: 16S confirms the rRNA community but not an enrichment effect on Fusobacteriota
     text: "16S V6 reads from the Putnam lab cover the same 12 oysters plus buckets 8 and 10. The two methods rank oysters by Fusobacteriota share almost alike (rho = 0.90), so the signal is real, but it is mostly bucket 11 (5.7 % of 16S reads). Enriched bucket 10 (0.4 %) is as low as controls, and control bucket 8 (1.3 %) is above bucket 12 (1.2 %); over 18 oysters p = 0.30. Actinomycetota are lower in all three enriched buckets (1.8 to 2.2 %) than in all three controls (4.9 to 6.6 %), p = 0.0008, and p = 0.006 with unassigned reads left out. At bucket level that is p = 0.10, the smallest three per arm can give. The Pseudomonadota difference disappears once unassigned reads are left out (p = 0.80). No 16S read is assigned to Delftia, which fits contamination of the RNA libraries."
     phase: "1"
