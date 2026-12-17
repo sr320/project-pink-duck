@@ -1,0 +1,5 @@
+genes	comparison	n_genes	mean_r	p_negative	p_positive	share_abs_r_over_0.7	share_shuffled	p_share
+all callable	all oysters	5700	0.0145	0.696	0.305	0.0277	0.0166	0.003
+all callable	within buckets	5700	0.0355	0.904	0.0979	0.0637	0.0549	0.0859
+60+ calls per oyster	all oysters	4590	0.00881	0.562	0.439	0.0283	0.0167	0.003
+60+ calls per oyster	within buckets	4590	0.0342	0.834	0.168	0.0653	0.0548	0.0809

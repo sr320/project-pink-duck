@@ -11,8 +11,8 @@ phases:
     note: Started 2026-12-16 on raven. Host expression, genotypes, gene-level methylation (SNPs masked) and the rRNA community are done; the protein search of the non-oyster reads is done. Host models with relatedness, tissue composition, co-expression modules and exon usage are done. Bacterial function is the open piece and needs the pooled metatranscriptomes from the authors.
   - id: "2"
     title: Integration
-    status: not_started
-    note: Global concordance between layers, then the pre-specified module-to-pathway tests, then exploratory factor models and mediation.
+    status: in_progress
+    note: Started 2026-12-16. Layer concordance, candidate gene sets and methylation against expression are done with bacterial composition. Tests with bacterial function wait for the pooled metatranscriptomes. Mediation and factor models were not run, since there is no bacteria-expression link to explain.
   - id: "3"
     title: Controls and sensitivity
     status: not_started

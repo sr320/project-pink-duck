@@ -1,0 +1,9 @@
+predictor	model	genes_fdr05	shuffled_95pct	mean_effect	p_mean_effect
+bacterial_load	batch	1	1	-0.016	0.044
+bacterial_load	batch + bucket	0	2	0.0015	0.95
+Fusobacteriota	batch	1	1	-0.012	0.17
+Fusobacteriota	batch + bucket	0	2.04999999999995	0.018	0.36
+Actinomycetota	batch	0	1	0.018	0.04
+Actinomycetota	batch + bucket	0	3	-0.0017	0.93
+community_PC1	batch	5	1	-0.014	0.11
+community_PC1	batch + bucket	0	2	0.018	0.43

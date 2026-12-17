@@ -5,12 +5,13 @@
 # hypothesis verdict changes; the page marks it as due for revision when any hypothesis's
 # `updated` is later than as_of.
 answer:
-  as_of: "2026-12-15"
+  as_of: "2026-12-16"
   text: >-
-    Not known yet. No reads have been analysed in this project. The data can test whether
-    bacterial pathway activity in the gut covaries with oyster gene expression and gene-level
-    methylation across 12 oysters; they cannot show which causes which, and the methylation
-    data are shallow.
+    Not supported so far, and the central part is still untested. Across 12 oysters, which gut
+    bacteria are present shows no link to host gene expression, and a hint of a link to methylation
+    does not survive controls. What the bacteria do could not be measured, because these libraries hold
+    too little bacterial mRNA. That needs the pooled metatranscriptomes. With 12 oysters in four
+    buckets, only strong effects could have been seen.
 
 # One card per hypothesis of PLAN.md section 2. Optional per card:
 #   tables: [{title, file, columns: [{key, label, num, digits}]}]   (file is a TSV in the repo)
@@ -47,15 +48,15 @@ hypotheses:
   - id: H2
     claim: Bacterial metabolite pathways covary with host one-carbon and epigenetic-machinery gene expression
     verdict: open
-    updated: "2026-12-15"
-    text: Not tested. This was expected to be the best-powered link, but gate A fails, so the bacterial side can come from the individual RNA-seq only as community composition, not as pathways.
+    updated: "2026-12-16"
+    text: Not tested as written, because bacterial pathways could not be measured (gate A fails). The nearest test used composition - bacterial load, Fusobacteriota, Actinomycetota and the main community axis against the eight candidate host gene sets. None passes a 5 % false discovery rate, and no single gene does.
     test: Each candidate module score as a continuous covariate in a gene-set test (camera or roast) on its matched host set, with batch and tissue composition as covariates; matched random KO sets as the null.
     evidence: PLAN.md sections 2 and 5
   - id: H3
     claim: Host gene-body methylation covaries with the same bacterial modules, and with expression
     verdict: open
-    updated: "2026-12-15"
-    text: Not tested. Needs gate B. Prior mapping in the Putnam lab repository gave 250,000 to 400,000 CpG calls per sample, so only gene-level aggregates are possible. In that mapping, CpG methylation of captured reads is lower in the enriched oysters (table); capture batch may explain part of it.
+    updated: "2026-12-16"
+    text: The bacterial half is tested with composition only. A weak within-bucket link between 16S composition and gene methylation (p = 0.04) is lost after adjusting for tissue mixture and is absent with rRNA composition. Methylation is higher in more expressed and steadier genes, but within a gene it rarely follows expression from oyster to oyster. Captured-read methylation is lower in enriched oysters, which capture order could also explain.
     tables:
       - title: Earlier Putnam lab Bismark results per oyster (iteration 2). Not re-measured here.
         file: metadata/samples.tsv
@@ -81,8 +82,8 @@ hypotheses:
   - id: H4
     claim: Methylation accounts for part of the link between bacterial function and host expression
     verdict: open
-    updated: "2026-12-15"
-    text: Not tested. Exploratory at n = 12; reported with a permutation null for the top module pair only.
+    updated: "2026-12-16"
+    text: Not tested. Mediation needs a link between bacteria and host expression to explain, and none was found with bacterial composition. It stays open until bacterial function can be measured.
     test: Mediation of the microbe-expression association by gene-level methylation.
     evidence: PLAN.md section 5
 
@@ -96,6 +97,26 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: Gut bacterial composition shows no link to host expression
+    text: "Oysters in the same bucket with similar gut bacteria do not have similar gene expression (p = 0.60 for rRNA genera, 0.80 for 16S genera), while the same test finds the positive control, rRNA against 16S (p = 0.01). No gene tracks bacterial load, Fusobacteriota, Actinomycetota or the main community axis at FDR 5 %, and none of the eight candidate gene sets does (lowest FDR 0.14; nitric oxide synthase genes are nearest, and that fades with treatment in the model). Only strong links could be seen with 12 oysters. This tests which bacteria are present, not what they do."
+    phase: "2"
+    date: "2026-12-16"
+    source: analyses/30-integration/layer_concordance.tsv
+  - title: A hint of a bacteria-methylation link does not survive controls
+    text: "Within buckets, 16S composition and gene methylation agree slightly more than expected (p = 0.04), but not after adjusting for tissue mixture (p = 0.18), and not with rRNA composition (p = 0.17). Across all oysters the link is stronger (16S p = 0.006), but there it cannot be told from treatment or methylation library order. No gene's methylation tracks a bacterial measure within buckets."
+    phase: "2"
+    date: "2026-12-16"
+    source: analyses/30-integration/layer_concordance.tsv
+  - title: Relatedness is the clearest correlate of both host layers
+    text: "Genetic distance between oysters matches distance in expression (r = 0.62, p = 0.0001) and in gene methylation (r = 0.28, p = 0.0009), but not in gut bacteria (p = 0.11 and 0.71). Genotypes come from the same RNA reads as expression. Any later test of bacteria against the host should keep relatedness in the model."
+    phase: "2"
+    date: "2026-12-16"
+    source: analyses/30-integration/layer_covariates.tsv
+  - title: Methylation and expression rarely move together across oysters
+    text: "Over 5,700 genes the average within-gene correlation between methylation and expression is close to zero (0.01). Slightly more genes than expected have a strong correlation of either sign (2.8 % against 1.7 % when shuffled, p = 0.003), but this weakens within buckets (p = 0.09), so relatedness or bucket may be behind it."
+    phase: "2"
+    date: "2026-12-16"
+    source: analyses/30-integration/methylation_v_expression.tsv
   - title: No host gene responds to enrichment once relatedness and bucket are modelled
     text: "With kinship and bucket as random effects, 0 of 17,643 genes differ by treatment (FDR 5 %), with or without a tissue covariate. Plain DESeq2 gives 49, but pairing the four buckets the other two ways gives 8 and 163, so 49 is no more than bucket differences can produce. Kinship takes the larger share of the residual variance (about 0.6, against 0.1 for bucket; p = 0.005 when oysters are shuffled within batch). Kinship comes from SNPs in the same RNA libraries, and with 12 oysters the shares are rough."
     phase: "1"

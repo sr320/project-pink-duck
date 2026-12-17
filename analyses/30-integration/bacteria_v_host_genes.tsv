@@ -1,0 +1,17 @@
+predictor	model	genes_fdr05	shuffled_median	shuffled_95pct	p_shuffled
+bacterial_load	batch	0	0	0	1
+bacterial_load	batch + treatment	0	0	0	1
+bacterial_load	batch + tissue	0	0	0	1
+bacterial_load	batch + bucket	0	0	0	1
+Fusobacteriota	batch	0	0	1	1
+Fusobacteriota	batch + treatment	0	0	0	1
+Fusobacteriota	batch + tissue	0	0	1	1
+Fusobacteriota	batch + bucket	0	0	1	1
+Actinomycetota	batch	0	0	1	1
+Actinomycetota	batch + treatment	0	0	0	1
+Actinomycetota	batch + tissue	0	0	0	1
+Actinomycetota	batch + bucket	0	0	1	1
+community_PC1	batch	0	0	0	1
+community_PC1	batch + treatment	0	0	0	1
+community_PC1	batch + tissue	0	0	0	1
+community_PC1	batch + bucket	0	0	0	1
