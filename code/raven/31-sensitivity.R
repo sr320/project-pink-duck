@@ -23,7 +23,10 @@ print(round(cor(cbind(pred, treatment = tr), method = "spearman"), 2))
 cand <- read.delim(file.path(R, "analyses/10-host-expression/candidate_genes.tsv")); ci <- split(match(cand$gene, rownames(lc)), cand$set)
 ci[["immune, broad"]] <- which(grepl("toll-like|NF-kappa-B|myeloid differentiation|defensin|lysozyme|interleukin|complement C1q|tumor necrosis factor|TNF receptor-associated|GTPase IMAP|bactericidal permeability|macrophage-expressed|interferon|stimulator of interferon|caspase|inhibitor of apoptosis|galectin|peptidoglycan", prod, ignore.case = TRUE))
 p <- read.delim(file.path(R, "analyses/11-relatedness/pairs.tsv")); K <- diag(12); dimnames(K) <- list(s, s); for (i in seq_len(nrow(p))) K[p[i, 1], p[i, 2]] <- K[p[i, 2], p[i, 1]] <- p$pi_hat[i]
-WK <- solve(t(chol(.6 * K + .1 * outer(m$bucket, m$bucket, "==") + .3 * diag(12)))) # shares from 21-host-models.R
+e <- eigen(K); K <- cov2cor(e$vectors %*% (pmax(e$values, 1e-4) * t(e$vectors))) # match 21-host-models.R
+hs <- read.delim(file.path(R, "analyses/17-host-models/summary.tsv"))
+hk <- as.numeric(hs$value[hs$measure == "variance share, kinship (REML, all genes)"]); hb <- as.numeric(hs$value[hs$measure == "variance share, bucket"])
+WK <- solve(t(chol(hk * K + hb * outer(m$bucket, m$bucket, "==") + (1 - hk - hb) * diag(12))))
 lev <- cut(rank(rowMeans(lc)), 20, labels = FALSE); pool <- split(seq_along(lev), lev)
 RS <- lapply(ci, function(i) replicate(1000, vapply(lev[i], function(l) sample(pool[[l]], 1), 1L)))
 tm <- function(Y, V, Z, T = diag(12)) { Y <- Y %*% t(T); V <- T %*% V; Z <- T %*% Z; q <- qr(Z); Y <- t(qr.resid(q, t(Y))); V <- qr.resid(q, V); V <- sweep(V, 2, sqrt(colSums(V^2)), "/"); r <- Y %*% V; r / sqrt((rowSums(Y^2) - r^2) / (12 - ncol(Z) - 1)) }
