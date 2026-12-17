@@ -1,7 +1,7 @@
 # Phase 0 on raven
 
-Five scripts, run in order from a checkout of this repo on raven. They have been
-syntax-checked but **not yet run**: expect to fix paths and tool options on the first pass.
+Five scripts, run in order from a checkout of this repo on raven. Phase 0 is complete
+for all 12 oysters (see `data/phases.yaml` and `analyses/00-gates/`).
 
 | Step | Script | Time (guess) | What it leaves |
 |---|---|---|---|
@@ -69,9 +69,10 @@ Steps 2 and 3 are independent and can run together. Then run both gates with `al
 | `11-relatedness.sh` | SNPs from the RNA-seq, genetic distance, C/T SNP mask | gate A BAMs |
 | `14-relatedness-expression.R` | Expression distance against genetic distance | 10 and 11 |
 | `12-methylation.sh` (`.R`) | Methylation per gene and feature class; run again after 11 to apply the mask | gate B |
+| `12b-mbd-density.sh` (`.R`) | Independent MBD fragment read-density readout per gene and mitochondrial unconverted-read QC | gate B, 10, 11, 12 |
 | `13-bacterial-function.sh` | DIAMOND of all non-oyster, non-rRNA reads against eggNOG 5, then annotation | gate A |
 | `15-bacterial-strand.py` | Strand test: are the bacterial protein hits RNA or contaminating DNA? | 13 |
-| `16-rrna-community.py` | Phylum shares and load from the bacterial rRNA reads | rRNA Kraken2 reports |
+| `16-rrna-community.sh` (`.py`) | Kraken2 classification of SortMeRNA rRNA pairs, then phylum shares and bacterial rRNA load | gate A |
 | `20-nbay-screen.sh` | Downloads Narragansett Bay gut runs (PRJNA598635) from ENA and screens them: oyster share, contamination, bacterial mRNA | reference, databases of gate A and 13 |
 | `21-host-models.R` | Tissue composition, expression with kinship and bucket as random effects, co-expression modules; every treatment test repeated for the other two bucket pairings | 10, 11, 12 and 16 |
 | `22-exon-usage.sh` (`.R`) | Reads per exon bin, differential exon usage, usage variability against methylation | 10, 12 and 21 |

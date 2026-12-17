@@ -1,0 +1,7 @@
+test	r	p
+expression v genetic distance, all genes	0.576	1e-04
+expression v genetic distance, 2,000 most variable genes	0.625	1e-04
+same, controlling for treatment	0.621	1e-04
+genetic distance v different treatment	0.167	0.105
+genetic distance v different bucket	-0.004	0.46
+genetic distance v different RNA batch	0.064	0.229

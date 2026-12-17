@@ -16,6 +16,6 @@ nutrient-enriched, Point Judith Pond, RI), with the 16S tables and notes in
 - `data/data_host.yaml`: where the large files live on gannet. Nothing large is committed.
 - `metadata/samples.tsv`, `metadata/sra_runs.tsv`: the 12 oysters and 24 SRA runs.
 
-## Running Phase 0
+## Pipeline scripts
 
-The raven scripts for the mirror, reference and both feasibility gates are in [code/raven](code/raven/README.md). They have not been run yet.
+The raven scripts for Phases 0–3 (SRA mirror, reference, feasibility gates, host expression, relatedness, methylation and MBD read density, bacterial strand/rRNA/16S checks, exon usage, integration, and sensitivity analyses) are documented in [code/raven/README.md](code/raven/README.md). Phase 0 is complete and Phases 1–3 are complete for the individual-oyster layers; bacterial functional pathway tests await the pooled gut metatranscriptomes (see `data/phases.yaml` and the dashboard).
