@@ -1,0 +1,8 @@
+left_out	methylation_diff_points	rho_meth_expression	rho_meth_variability	Fuso_rRNA_log2	Fuso_16S_log2	Actino_rRNA_log2	Actino_16S_log2	load_rRNA_log2
+none	-3.02	0.31	-0.181	2.02	2.31	-1.25	-1.03	1.74
+7	-3.43	0.307	-0.178	2.14	2.04	-1.37	-1.13	1.74
+8	NA	NA	NA	NA	3.1	NA	-0.94	NA
+9	-2.61	0.295	-0.18	1.91	2.02	-1.12	-1.02	1.75
+10	NA	NA	NA	NA	2.83	NA	-1.12	NA
+11	-3.25	0.307	-0.174	1.35	1.13	-1.52	-0.92	1.5
+12	-2.79	0.311	-0.158	2.48	2.48	-1.03	-1.06	1.95

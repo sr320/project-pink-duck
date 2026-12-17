@@ -11,7 +11,7 @@ answer:
     bacteria are present shows no link to host gene expression, and a hint of a link to methylation
     does not survive controls. What the bacteria do could not be measured, because these libraries hold
     too little bacterial mRNA. That needs the pooled metatranscriptomes. With 12 oysters in four
-    buckets, only strong effects could have been seen.
+    buckets, only a very strong link would have been seen, so a moderate one is not ruled out.
 
 # One card per hypothesis of PLAN.md section 2. Optional per card:
 #   tables: [{title, file, columns: [{key, label, num, digits}]}]   (file is a TSV in the repo)
@@ -90,13 +90,28 @@ hypotheses:
   - id: H5
     claim: Host expression follows pathogen load through immune genes rather than bacterial metabolites (the rival route)
     verdict: open
-    updated: "2026-12-15"
-    text: Not tested. From the experiment schematic - nutrients may shift the community toward pathogens that draw a host defence response. If this holds and H2 does not, apparent methylation shifts may be hemocyte infiltration, a change in tissue mixture.
+    updated: "2026-12-16"
+    text: Partly tested, no support. Host immune genes do not follow Vibrio share or bacterial load, and Vibrio is a smaller share of the community in enriched oysters. Virulence genes cannot be measured in these libraries, and hemocyte markers do not hold together as a set, so infiltration is untested.
     test: Pathogen read share and virulence-gene expression against host immune and hemocyte gene sets; then H2 and H3 re-tested with hemocyte share as a covariate.
     evidence: ExperimentSchematic_ConceptualModel.pptx, slide 2; PLAN.md section 2
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: This design can only find very strong bacteria-host links
+    text: "Links of known strength were planted in the real data. If the main bacterial axis explained half the within-bucket variation of 30 % of genes, the layer test would find it about half the time, and at least one gene would pass FDR 5 % a third of the time. With 10 % of genes, those chances drop to about 1 in 5 and 1 in 10. Detection becomes likely (67 to 90 %) only when bacteria explain about 70 % of the variation in 30 % of genes. The missing link between bacteria and expression therefore rules out a dominant effect, not a moderate one."
+    phase: "3"
+    date: "2026-12-16"
+    source: analyses/31-sensitivity/power.tsv
+  - title: No sign that host immune genes follow pathogens or bacterial load
+    text: "Neither 22 pre-specified innate immunity genes nor 183 broader immune genes track Vibrio share (rRNA or 16S) or bacterial load (lowest p = 0.10 before correction), with treatment, tissue mixture, relatedness or bucket in the model. Vibrio makes up a smaller share of the rRNA community in all six enriched oysters than in any control (0.9 to 2.0 against 2.4 to 9.8 %), the opposite of a pathogen bloom, though total bacterial rRNA is higher. Vibrio share does not show virulence, and hemocytes could not be scored, so the pathogen route is only partly tested."
+    phase: "3"
+    date: "2026-12-16"
+    source: analyses/31-sensitivity/gene_sets.tsv
+  - title: The main results do not rest on one bucket
+    text: "With any one bucket left out, bacteria and expression stay unlinked (p 0.31 or higher), captured-read methylation stays 2.6 to 3.4 points lower in enriched oysters, Fusobacteriota stays at least twice as high and Actinomycetota about half as high, and methylation keeps its relation to expression level (rho 0.30 to 0.31) and steadiness (-0.16 to -0.18). The lack of a bacteria-expression link also holds for 18 combinations of gene and genus cut-offs. The bacteria-methylation hint comes and goes with the bucket left out (p 0.005 to 0.63)."
+    phase: "3"
+    date: "2026-12-16"
+    source: analyses/31-sensitivity/leave_bucket_out_effects.tsv
   - title: Gut bacterial composition shows no link to host expression
     text: "Oysters in the same bucket with similar gut bacteria do not have similar gene expression (p = 0.60 for rRNA genera, 0.80 for 16S genera), while the same test finds the positive control, rRNA against 16S (p = 0.01). No gene tracks bacterial load, Fusobacteriota, Actinomycetota or the main community axis at FDR 5 %, and none of the eight candidate gene sets does (lowest FDR 0.14; nitric oxide synthase genes are nearest, and that fades with treatment in the model). Only strong links could be seen with 12 oysters. This tests which bacteria are present, not what they do."
     phase: "2"
@@ -107,8 +122,8 @@ findings:
     phase: "2"
     date: "2026-12-16"
     source: analyses/30-integration/layer_concordance.tsv
-  - title: Relatedness is the clearest correlate of both host layers
-    text: "Genetic distance between oysters matches distance in expression (r = 0.62, p = 0.0001) and in gene methylation (r = 0.28, p = 0.0009), but not in gut bacteria (p = 0.11 and 0.71). Genotypes come from the same RNA reads as expression. Any later test of bacteria against the host should keep relatedness in the model."
+  - title: Relatedness is the clearest correlate of host expression
+    text: "Genetic distance between oysters matches distance in expression (r = 0.62, p = 0.0001) but not in gut bacteria (p = 0.11 and 0.71). The expression link holds with any bucket, or the most related oysters, left out. Gene methylation also follows relatedness (r = 0.28, p = 0.0009), but not reliably, since it fades without bucket 11 (p = 0.08) or 12 (p = 0.25). Genotypes come from the same RNA reads as expression. Any later test of bacteria against the host should keep relatedness in the model."
     phase: "2"
     date: "2026-12-16"
     source: analyses/30-integration/layer_covariates.tsv

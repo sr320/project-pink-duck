@@ -82,5 +82,6 @@ Steps 2 and 3 are independent and can run together. Then run both gates with `al
 |---|---|---|
 | `../30-16s-genera.py` | 16S reads per genus for the 12 oysters (run where the private 16S files are) | files of `17-16s-check.py` |
 | `30-integration.R` | Links between bacterial composition, host expression and methylation, shuffled within buckets, with a false-positive check | 10, 11, 12, 16, 21 and the genus table |
+| `31-sensitivity.R` (Phase 3) | Pathogen route, leave-one-bucket-out, analysis choices, power; reuses the objects built by 30 | 30 and 15-16s-check |
 
 `featureCounts`, `bcftools`, `plink` and `diamond` come from `/home/shared`, and R from `/usr/bin`.

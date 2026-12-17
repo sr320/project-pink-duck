@@ -15,8 +15,8 @@ phases:
     note: Started 2026-12-16. Layer concordance, candidate gene sets and methylation against expression are done with bacterial composition. Tests with bacterial function wait for the pooled metatranscriptomes. Mediation and factor models were not run, since there is no bacteria-expression link to explain.
   - id: "3"
     title: Controls and sensitivity
-    status: not_started
-    note: Tissue composition, relatedness, bacterial load, matched random gene sets, leave-one-bucket-out.
+    status: in_progress
+    note: Started 2026-12-16. Leave-one-bucket-out, relatedness, tissue mixture, matched random gene sets, the pathogen route and a power check are done for the tests run so far. They will be repeated for bacterial function if the pooled metatranscriptomes arrive.
   - id: "4"
     title: Synthesis
     status: not_started
