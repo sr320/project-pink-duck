@@ -77,6 +77,15 @@ hypotheses:
           - {key: cpg_calls, label: CpG calls, num: true}
           - {key: pct_cpg_meth, label: "% CpG methylated", num: true, digits: 1}
           - {key: genes_ge_min, label: Genes with 20+ calls, num: true}
+      - title: MBD read-density and capture-stringency readout per oyster (code/raven/12b-mbd-density.sh).
+        file: analyses/12-methylation/mbd_density_samples.tsv
+        columns:
+          - {key: sample, label: Oyster}
+          - {key: treatment, label: Treatment}
+          - {key: mbd_library, label: Library}
+          - {key: nuclear_fragments, label: Nuclear fragments, num: true}
+          - {key: pct_genic, label: "% genic", num: true, digits: 1}
+          - {key: mt_per_million, label: mtDNA / M, num: true, digits: 1}
     test: Beta-binomial gene-level methylation and MBD read density against module scores; methylation against expression level, variability and exon usage.
     evidence: metadata/samples.tsv (mbd_prior_* columns)
   - id: H4
@@ -97,6 +106,16 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
+  - title: MBD read density confirms capture-stringency variation and no gene-level treatment effect
+    text: "Using all deduplicated MBD fragments per gene (9,347 genes with 10+ fragments in 6+ oysters) as an independent methylation readout, genic fragment share is higher in controls than enriched oysters (median 83.5 against 80.8 %) and tracks mean CpG methylation across oysters (Spearman rho = 0.76, p = 0.004), while unmethylated mtDNA leakage runs the opposite way (rho = -0.61, p = 0.036). Across genes, MBD read density tracks CpG % methylation (rho = 0.57), expression level (rho = 0.27) and expression steadiness (rho = -0.23). After TMM normalization removes library-wide capture-depth shifts, 0 of 9,347 genes differ by treatment at FDR 5 % (2 with bucket as a random effect, within-bucket correlation -0.10; 0 for both treatment-ignoring bucket splits). Across oysters, MBD density correlates with host expression (Mantel r = 0.73, p = 0.001; within-gene mean r = 0.10, within buckets 0.14) and genetic distance (r = 0.65, p = 0.001), far more strongly than CpG % methylation does; because fragment density (unlike CpG %) is sensitive to copy-number and haplotype mapping efficiency on the unmasked assembly, shared haplotype mapping bias among related oysters likely contributes."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/12-methylation/mbd_density_summary.tsv
+  - title: BC.9.1's 31.5 % mitochondrial methylation is 25 unconverted read pairs on l-rRNA, not a conversion failure
+    text: "In feature-class QC, BC.9.1 stood out at 31.5 % mitochondrial CpG methylation against 0.5 to 2.1 % in the other 11 oysters. Inspecting the deduplicated PE alignments shows 50 of its 172 mitochondrial reads (29.1 %, 25 pairs) are unconverted across all cytosine contexts (85 % CpG, 80 % CHG, 81 % CHH) and map to the two halves of the split mitochondrial l-rRNA gene (pos 1718-2307 and 8386-8737). Genome-wide bisulfite conversion in BC.9.1 is normal (0.04 % unconverted PE reads, matching the 0.03 to 0.05 % of the other oysters). Those 25 pairs inflated the mitochondrial percentage only because BC.9.1 had the strictest MBD washout of unmethylated mtDNA (172 mitochondrial PE reads, 193 mtDNA fragments/M, against 432 to 2,058 reads in the other 11 oysters)."
+    phase: "1"
+    date: "2026-12-16"
+    source: analyses/12-methylation/mt_qc.tsv
   - title: This design can only find very strong bacteria-host links
     text: "Links of known strength were planted in the real data. If the main bacterial axis explained half the within-bucket variation of 30 % of genes, the layer test would find it about half the time, and at least one gene would pass FDR 5 % a third of the time. With 10 % of genes, those chances drop to about 1 in 5 and 1 in 10. Detection becomes likely (67 to 90 %) only when bacteria explain about 70 % of the variation in 30 % of genes. The missing link between bacteria and expression therefore rules out a dominant effect, not a moderate one."
     phase: "3"
@@ -203,7 +222,7 @@ findings:
     date: "2026-12-16"
     source: analyses/14-rrna-community/community.tsv
   - title: Half of the methylation gap between arms is a change in which genes were captured
-    text: "With C/T SNPs masked, captured reads within genes are 70.6 % methylated in controls and 63.2 % in enriched oysters, a gap of 7.3 points. 3.8 points come from enriched libraries capturing a different mix of genes and 3.5 from the same genes reading lower. Enriched libraries also hold more intergenic and upstream reads, which are less methylated, as a less specific capture would give. Over the 6,115 genes callable in all 12 oysters the averages are 73.7 % and 70.6 %, and none of 8,237 genes differs at adjusted p < 0.05. All control libraries precede all enriched ones in library order, so even the remaining 3 points cannot be assigned to treatment. Masking SNPs changed little."
+    text: "With C/T SNPs masked, captured reads within genes are 70.6 % methylated in controls and 63.2 % in enriched oysters, a gap of 7.3 points. 3.8 points come from enriched libraries capturing a different mix of genes and 3.5 from the same genes reading lower. Enriched libraries also hold more intergenic and upstream reads, which are less methylated, as a less specific capture would give. Because MBD-BS is an enrichment assay, lower capture stringency retains more unmethylated background DNA inside the same genes as well as across a broader gene mix, so even the 3.5-point within-gene component cannot be separated from capture-stringency variation. Over the 6,115 genes callable in all 12 oysters the averages are 73.7 % and 70.6 %, and none of 8,237 genes differs at adjusted p < 0.05. All control libraries precede all enriched ones in library order, so even the remaining 3 points cannot be assigned to treatment. Masking SNPs changed little."
     phase: "1"
     date: "2026-12-16"
     source: analyses/12-methylation/methylation_summary.tsv

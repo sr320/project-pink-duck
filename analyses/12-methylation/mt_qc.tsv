@@ -1,0 +1,13 @@
+sample	treatment	bucket	mbd_library	all_pe_reads	all_unconv_reads	all_unconv_pct	mt_pe_reads	mt_unconv_reads	mt_unconv_pct	mt_cpg_meth_pct_all	mt_cpg_meth_pct_excl_unconv
+BC.7.1	control	7	HPB1	879096	1625	0.18	656	6	0.91	2.02	1.00
+BC.7.2	control	7	HPB2	894300	321	0.04	800	4	0.50	1.75	1.26
+BC.7.3	control	7	HPB3	824318	245	0.03	680	0	0.00	0.48	0.48
+BC.9.1	control	9	HPB4	797170	310	0.04	172	50	29.07	34.41	6.50
+BC.9.2	control	9	HPB5	808230	429	0.05	976	0	0.00	1.21	1.21
+BC.9.3	control	9	HPB6	788120	218	0.03	474	0	0.00	1.10	1.10
+BC.11.1	enriched	11	HPB7	889604	392	0.04	2058	0	0.00	1.01	1.01
+BC.11.2	enriched	11	HPB8	827056	330	0.04	432	0	0.00	1.41	1.41
+BC.11.3	enriched	11	HPB9	899062	322	0.04	918	2	0.22	0.97	0.86
+BC.12.1	enriched	12	HPB10	884546	343	0.04	1298	0	0.00	1.13	1.13
+BC.12.2	enriched	12	HPB11	837512	395	0.05	854	0	0.00	1.05	1.05
+BC.12.3	enriched	12	HPB12	1213748	546	0.04	2048	4	0.20	0.79	0.68
