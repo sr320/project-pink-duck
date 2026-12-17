@@ -1,271 +1,316 @@
 predictor	model	set	genes	mean_t	p_shuffled_oysters	p_random_sets	family	fdr
-Vibrio_rRNA	batch	digestive gland marker	23	0.07	0.887	0.508	other	0.93
-Vibrio_rRNA	batch	DNA methylation	4	-0.53	0.541	0.5	other	0.722
-Vibrio_rRNA	batch	histone deacetylation	16	0.35	0.194	0.346	other	0.616
-Vibrio_rRNA	batch	histone methylation	21	-0.46	0.421	0.272	other	0.722
-Vibrio_rRNA	batch	innate immunity	22	0.3	0.341	0.449	H5	0.511
-Vibrio_rRNA	batch	nitric oxide	4	-1.17	0.035	0.019	other	0.288
-Vibrio_rRNA	batch	one-carbon	16	0.81	0.083	0.011	other	0.442
-Vibrio_rRNA	batch	sex / gonad marker	15	-0.4	0.669	0.0569	other	0.802
-Vibrio_rRNA	batch	immune, broad	183	0.26	0.307	0.195	H5	0.511
-Vibrio_rRNA	batch + treatment	digestive gland marker	23	0.39	0.474	0.0919	other	0.965
-Vibrio_rRNA	batch + treatment	DNA methylation	4	-0.76	0.415	0.0619	other	0.965
-Vibrio_rRNA	batch + treatment	histone deacetylation	16	0.19	0.539	0.483	other	0.965
-Vibrio_rRNA	batch + treatment	histone methylation	21	0.15	0.806	0.798	other	0.992
-Vibrio_rRNA	batch + treatment	innate immunity	22	0.06	0.866	0.801	H5	0.939
-Vibrio_rRNA	batch + treatment	nitric oxide	4	0.18	0.692	0.761	other	0.965
-Vibrio_rRNA	batch + treatment	one-carbon	16	0.41	0.297	0.133	other	0.965
-Vibrio_rRNA	batch + treatment	sex / gonad marker	15	0.01	0.993	0.955	other	0.993
-Vibrio_rRNA	batch + treatment	immune, broad	183	0.02	0.939	0.716	H5	0.939
-Vibrio_rRNA	batch + tissue	digestive gland marker	23	-0.26	0.596	0.192	other	0.97
-Vibrio_rRNA	batch + tissue	DNA methylation	4	-0.25	0.784	0.562	other	0.989
-Vibrio_rRNA	batch + tissue	histone deacetylation	16	0.29	0.3	0.341	other	0.97
-Vibrio_rRNA	batch + tissue	histone methylation	21	-0.06	0.924	0.756	other	0.989
-Vibrio_rRNA	batch + tissue	innate immunity	22	0.04	0.862	0.984	H5	0.961
-Vibrio_rRNA	batch + tissue	nitric oxide	4	-0.78	0.139	0.107	other	0.938
-Vibrio_rRNA	batch + tissue	one-carbon	16	0.59	0.158	0.038	other	0.938
-Vibrio_rRNA	batch + tissue	sex / gonad marker	15	0.07	0.943	0.93	other	0.989
-Vibrio_rRNA	batch + tissue	immune, broad	183	-0.01	0.961	0.471	H5	0.961
-Vibrio_rRNA	batch + relatedness	digestive gland marker	23	0.21	0.691	0.258	other	0.927
-Vibrio_rRNA	batch + relatedness	DNA methylation	4	-0.42	0.676	0.397	other	0.927
-Vibrio_rRNA	batch + relatedness	histone deacetylation	16	0.4	0.228	0.154	other	0.86
-Vibrio_rRNA	batch + relatedness	histone methylation	21	-0.18	0.769	0.555	other	0.933
-Vibrio_rRNA	batch + relatedness	innate immunity	22	0.12	0.753	0.825	H5	0.944
-Vibrio_rRNA	batch + relatedness	nitric oxide	4	-0.74	0.086	0.0719	other	0.621
-Vibrio_rRNA	batch + relatedness	one-carbon	16	0.68	0.097	0.012	other	0.621
-Vibrio_rRNA	batch + relatedness	sex / gonad marker	15	-0.47	0.63	0.019	other	0.927
-Vibrio_rRNA	batch + relatedness	immune, broad	183	0.19	0.421	0.206	H5	0.843
-Vibrio_rRNA	batch + bucket	digestive gland marker	23	0.58	0.413	0.021	other	0.902
-Vibrio_rRNA	batch + bucket	DNA methylation	4	-0.96	0.283	0.04	other	0.902
-Vibrio_rRNA	batch + bucket	histone deacetylation	16	0.21	0.55	0.489	other	0.902
-Vibrio_rRNA	batch + bucket	histone methylation	21	0.17	0.742	0.8	other	0.902
-Vibrio_rRNA	batch + bucket	innate immunity	22	0.07	0.699	0.791	H5	0.839
-Vibrio_rRNA	batch + bucket	nitric oxide	4	0.35	0.606	0.576	other	0.902
-Vibrio_rRNA	batch + bucket	one-carbon	16	0.49	0.234	0.116	other	0.902
-Vibrio_rRNA	batch + bucket	sex / gonad marker	15	-0.1	0.877	0.725	other	0.94
-Vibrio_rRNA	batch + bucket	immune, broad	183	0	0.985	0.995	H5	0.985
-Vibrio_16S	batch	digestive gland marker	23	0.04	0.93	0.418	other	0.93
-Vibrio_16S	batch	DNA methylation	4	-0.33	0.653	0.867	other	0.802
-Vibrio_16S	batch	histone deacetylation	16	0.2	0.494	0.659	other	0.722
-Vibrio_16S	batch	histone methylation	21	-0.49	0.364	0.314	other	0.722
-Vibrio_16S	batch	innate immunity	22	0.16	0.608	0.851	H5	0.67
-Vibrio_16S	batch	nitric oxide	4	-0.32	0.635	0.38	other	0.802
-Vibrio_16S	batch	one-carbon	16	0.75	0.0595	0.012	other	0.36
-Vibrio_16S	batch	sex / gonad marker	15	0.15	0.865	0.905	other	0.93
-Vibrio_16S	batch	immune, broad	183	0.11	0.67	0.555	H5	0.67
-Vibrio_16S	batch + treatment	digestive gland marker	23	0.16	0.748	0.21	other	0.965
-Vibrio_16S	batch + treatment	DNA methylation	4	-0.33	0.684	0.678	other	0.965
-Vibrio_16S	batch + treatment	histone deacetylation	16	0.01	0.973	0.938	other	0.993
-Vibrio_16S	batch + treatment	histone methylation	21	-0.18	0.738	0.909	other	0.965
-Vibrio_16S	batch + treatment	innate immunity	22	-0.03	0.93	0.75	H5	0.939
-Vibrio_16S	batch + treatment	nitric oxide	4	0.29	0.567	0.608	other	0.965
-Vibrio_16S	batch + treatment	one-carbon	16	0.51	0.175	0.0549	other	0.842
-Vibrio_16S	batch + treatment	sex / gonad marker	15	0.32	0.672	0.347	other	0.965
-Vibrio_16S	batch + treatment	immune, broad	183	-0.05	0.833	0.114	H5	0.939
-Vibrio_16S	batch + tissue	digestive gland marker	23	-0.09	0.853	0.919	other	0.989
-Vibrio_16S	batch + tissue	DNA methylation	4	-0.21	0.789	0.962	other	0.989
-Vibrio_16S	batch + tissue	histone deacetylation	16	0.11	0.728	0.845	other	0.97
-Vibrio_16S	batch + tissue	histone methylation	21	-0.36	0.5	0.448	other	0.97
-Vibrio_16S	batch + tissue	innate immunity	22	-0.02	0.905	0.667	H5	0.961
-Vibrio_16S	batch + tissue	nitric oxide	4	-0.09	0.89	0.786	other	0.989
-Vibrio_16S	batch + tissue	one-carbon	16	0.7	0.0755	0.014	other	0.768
-Vibrio_16S	batch + tissue	sex / gonad marker	15	0.46	0.552	0.181	other	0.97
-Vibrio_16S	batch + tissue	immune, broad	183	-0.04	0.805	0.0649	H5	0.961
-Vibrio_16S	batch + relatedness	digestive gland marker	23	-0.02	0.954	0.717	other	0.974
-Vibrio_16S	batch + relatedness	DNA methylation	4	-0.24	0.777	0.935	other	0.933
-Vibrio_16S	batch + relatedness	histone deacetylation	16	0.2	0.572	0.614	other	0.927
-Vibrio_16S	batch + relatedness	histone methylation	21	-0.31	0.564	0.637	other	0.927
-Vibrio_16S	batch + relatedness	innate immunity	22	0.08	0.787	0.966	H5	0.944
-Vibrio_16S	batch + relatedness	nitric oxide	4	-0.17	0.734	0.583	other	0.927
-Vibrio_16S	batch + relatedness	one-carbon	16	0.7	0.0365	0.014	other	0.451
-Vibrio_16S	batch + relatedness	sex / gonad marker	15	0.17	0.839	0.918	other	0.953
-Vibrio_16S	batch + relatedness	immune, broad	183	0	0.984	0.116	H5	0.984
-Vibrio_16S	batch + bucket	digestive gland marker	23	-0.33	0.559	0.153	other	0.902
-Vibrio_16S	batch + bucket	DNA methylation	4	0.04	0.975	0.809	other	0.981
-Vibrio_16S	batch + bucket	histone deacetylation	16	0.05	0.889	0.896	other	0.94
-Vibrio_16S	batch + bucket	histone methylation	21	0.01	0.981	0.694	other	0.981
-Vibrio_16S	batch + bucket	innate immunity	22	-0.09	0.671	0.612	H5	0.839
-Vibrio_16S	batch + bucket	nitric oxide	4	-0.09	0.9	0.8	other	0.94
-Vibrio_16S	batch + bucket	one-carbon	16	0.21	0.585	0.445	other	0.902
-Vibrio_16S	batch + bucket	sex / gonad marker	15	0.58	0.434	0.045	other	0.902
-Vibrio_16S	batch + bucket	immune, broad	183	-0.09	0.577	0.144	H5	0.839
-bacterial_load	batch	digestive gland marker	23	0.16	0.743	0.683	other	0.869
-bacterial_load	batch	DNA methylation	4	0.1	0.896	0.636	other	0.93
-bacterial_load	batch	histone deacetylation	16	0.06	0.831	0.613	other	0.928
-bacterial_load	batch	histone methylation	21	1.03	0.06	0.0989	other	0.36
-bacterial_load	batch	innate immunity	22	-0.47	0.097	0.306	H5	0.39
-bacterial_load	batch	nitric oxide	4	1.28	0.021	0.0559	other	0.27
-bacterial_load	batch	one-carbon	16	-0.85	0.036	0.044	other	0.288
-bacterial_load	batch	sex / gonad marker	15	0.58	0.51	0.03	other	0.722
-bacterial_load	batch	immune, broad	183	-0.37	0.13	0.147	H5	0.39
-bacterial_load	batch + treatment	digestive gland marker	23	-0.08	0.887	0.256	other	0.993
-bacterial_load	batch + treatment	DNA methylation	4	0.03	0.976	0.679	other	0.993
-bacterial_load	batch + treatment	histone deacetylation	16	0.46	0.115	0.0719	other	0.842
-bacterial_load	batch + treatment	histone methylation	21	0.48	0.388	0.365	other	0.965
-bacterial_load	batch + treatment	innate immunity	22	-0.27	0.318	0.399	H5	0.939
-bacterial_load	batch + treatment	nitric oxide	4	0.06	0.875	0.896	other	0.993
-bacterial_load	batch + treatment	one-carbon	16	-0.15	0.722	0.659	other	0.965
-bacterial_load	batch + treatment	sex / gonad marker	15	0.23	0.757	0.235	other	0.965
-bacterial_load	batch + treatment	immune, broad	183	-0.15	0.566	0.504	H5	0.939
-bacterial_load	batch + tissue	digestive gland marker	23	0.62	0.211	0.0569	other	0.97
-bacterial_load	batch + tissue	DNA methylation	4	-0.43	0.575	0.25	other	0.97
-bacterial_load	batch + tissue	histone deacetylation	16	0.23	0.419	0.383	other	0.97
-bacterial_load	batch + tissue	histone methylation	21	0.51	0.348	0.317	other	0.97
-bacterial_load	batch + tissue	innate immunity	22	-0.12	0.544	0.884	H5	0.961
-bacterial_load	batch + tissue	nitric oxide	4	0.94	0.096	0.134	other	0.768
-bacterial_load	batch + tissue	one-carbon	16	-0.46	0.257	0.184	other	0.97
-bacterial_load	batch + tissue	sex / gonad marker	15	-0.03	0.968	0.789	other	0.989
-bacterial_load	batch + tissue	immune, broad	183	-0.02	0.907	0.39	H5	0.961
-bacterial_load	batch + relatedness	digestive gland marker	23	0.12	0.83	0.641	other	0.953
-bacterial_load	batch + relatedness	DNA methylation	4	0.15	0.874	0.708	other	0.953
-bacterial_load	batch + relatedness	histone deacetylation	16	0.19	0.598	0.368	other	0.927
-bacterial_load	batch + relatedness	histone methylation	21	0.91	0.116	0.0819	other	0.621
-bacterial_load	batch + relatedness	innate immunity	22	-0.43	0.158	0.294	H5	0.564
-bacterial_load	batch + relatedness	nitric oxide	4	0.93	0.047	0.11	other	0.451
-bacterial_load	batch + relatedness	one-carbon	16	-0.63	0.115	0.0989	other	0.621
-bacterial_load	batch + relatedness	sex / gonad marker	15	0.36	0.699	0.0939	other	0.927
-bacterial_load	batch + relatedness	immune, broad	183	-0.3	0.188	0.194	H5	0.564
-bacterial_load	batch + bucket	digestive gland marker	23	0.19	0.61	0.95	other	0.902
-bacterial_load	batch + bucket	DNA methylation	4	-0.28	0.624	0.3	other	0.902
-bacterial_load	batch + bucket	histone deacetylation	16	0.48	0.12	0.0839	other	0.902
-bacterial_load	batch + bucket	histone methylation	21	0.52	0.238	0.278	other	0.902
-bacterial_load	batch + bucket	innate immunity	22	-0.29	0.393	0.325	H5	0.839
-bacterial_load	batch + bucket	nitric oxide	4	0.27	0.516	0.629	other	0.902
-bacterial_load	batch + bucket	one-carbon	16	0.14	0.611	0.546	other	0.902
-bacterial_load	batch + bucket	sex / gonad marker	15	0.14	0.857	0.419	other	0.94
-bacterial_load	batch + bucket	immune, broad	183	-0.15	0.35	0.305	H5	0.839
-Fusobacteriota	batch	digestive gland marker	23	-0.32	0.528	0.0919	other	0.722
-Fusobacteriota	batch	DNA methylation	4	0.52	0.533	0.785	other	0.722
+Vibrio_rRNA_load	batch	digestive gland marker	23	0.19	0.699	0.852	other	0.84
+Vibrio_rRNA_load	batch	DNA methylation	4	-0.37	0.637	0.203	other	0.813
+Vibrio_rRNA_load	batch	histone deacetylation	16	0.29	0.308	0.219	other	0.682
+Vibrio_rRNA_load	batch	histone methylation	21	0.44	0.433	0.372	other	0.736
+Vibrio_rRNA_load	batch	innate immunity	22	-0.19	0.517	0.628	H5	0.591
+Vibrio_rRNA_load	batch	nitric oxide	4	0.5	0.375	0.323	other	0.736
+Vibrio_rRNA_load	batch	one-carbon	16	0.03	0.953	0.841	other	0.953
+Vibrio_rRNA_load	batch	sex / gonad marker	15	0.24	0.784	0.217	other	0.864
+Vibrio_rRNA_load	batch	immune, broad	183	-0.13	0.596	0.642	H5	0.596
+Vibrio_rRNA_load	batch + treatment	digestive gland marker	23	0.15	0.758	0.931	other	0.954
+Vibrio_rRNA_load	batch + treatment	DNA methylation	4	-0.39	0.663	0.192	other	0.954
+Vibrio_rRNA_load	batch + treatment	histone deacetylation	16	0.36	0.25	0.159	other	0.916
+Vibrio_rRNA_load	batch + treatment	histone methylation	21	0.32	0.556	0.554	other	0.954
+Vibrio_rRNA_load	batch + treatment	innate immunity	22	-0.12	0.643	0.752	H5	0.893
+Vibrio_rRNA_load	batch + treatment	nitric oxide	4	0.11	0.818	0.844	other	0.96
+Vibrio_rRNA_load	batch + treatment	one-carbon	16	0.12	0.766	0.62	other	0.954
+Vibrio_rRNA_load	batch + treatment	sex / gonad marker	15	0.13	0.869	0.474	other	0.96
+Vibrio_rRNA_load	batch + treatment	immune, broad	183	-0.08	0.772	0.771	H5	0.893
+Vibrio_rRNA_load	batch + tissue	digestive gland marker	23	0.33	0.505	0.323	other	0.901
+Vibrio_rRNA_load	batch + tissue	DNA methylation	4	-0.46	0.562	0.173	other	0.901
+Vibrio_rRNA_load	batch + tissue	histone deacetylation	16	0.35	0.234	0.179	other	0.901
+Vibrio_rRNA_load	batch + tissue	histone methylation	21	0.32	0.56	0.572	other	0.901
+Vibrio_rRNA_load	batch + tissue	innate immunity	22	-0.02	0.941	0.939	H5	0.999
+Vibrio_rRNA_load	batch + tissue	nitric oxide	4	0.28	0.617	0.635	other	0.901
+Vibrio_rRNA_load	batch + tissue	one-carbon	16	0.15	0.723	0.596	other	0.901
+Vibrio_rRNA_load	batch + tissue	sex / gonad marker	15	0.02	0.981	0.771	other	0.994
+Vibrio_rRNA_load	batch + tissue	immune, broad	183	0	0.999	0.577	H5	0.999
+Vibrio_rRNA_load	batch + relatedness	digestive gland marker	23	0.21	0.691	0.847	other	0.935
+Vibrio_rRNA_load	batch + relatedness	DNA methylation	4	-0.21	0.811	0.322	other	0.942
+Vibrio_rRNA_load	batch + relatedness	histone deacetylation	16	0.39	0.264	0.12	other	0.824
+Vibrio_rRNA_load	batch + relatedness	histone methylation	21	0.52	0.362	0.264	other	0.824
+Vibrio_rRNA_load	batch + relatedness	innate immunity	22	-0.25	0.398	0.46	H5	0.636
+Vibrio_rRNA_load	batch + relatedness	nitric oxide	4	0.37	0.419	0.49	other	0.824
+Vibrio_rRNA_load	batch + relatedness	one-carbon	16	0.1	0.829	0.657	other	0.942
+Vibrio_rRNA_load	batch + relatedness	sex / gonad marker	15	-0.01	0.989	0.749	other	0.989
+Vibrio_rRNA_load	batch + relatedness	immune, broad	183	-0.11	0.636	0.839	H5	0.636
+Vibrio_rRNA_load	batch + bucket	digestive gland marker	23	0.4	0.461	0.214	other	0.875
+Vibrio_rRNA_load	batch + bucket	DNA methylation	4	-0.7	0.336	0.0719	other	0.875
+Vibrio_rRNA_load	batch + bucket	histone deacetylation	16	0.39	0.189	0.159	other	0.875
+Vibrio_rRNA_load	batch + bucket	histone methylation	21	0.34	0.44	0.488	other	0.875
+Vibrio_rRNA_load	batch + bucket	innate immunity	22	-0.12	0.702	0.702	H5	0.985
+Vibrio_rRNA_load	batch + bucket	nitric oxide	4	0.33	0.497	0.567	other	0.875
+Vibrio_rRNA_load	batch + bucket	one-carbon	16	0.3	0.384	0.266	other	0.875
+Vibrio_rRNA_load	batch + bucket	sex / gonad marker	15	0.02	0.973	0.807	other	0.973
+Vibrio_rRNA_load	batch + bucket	immune, broad	183	-0.09	0.535	0.491	H5	0.985
+Vibrio_rRNA_CLR	batch	digestive gland marker	23	0.54	0.3	0.003	other	0.682
+Vibrio_rRNA_CLR	batch	DNA methylation	4	-0.99	0.164	0.126	other	0.605
+Vibrio_rRNA_CLR	batch	histone deacetylation	16	0.4	0.153	0.255	other	0.605
+Vibrio_rRNA_CLR	batch	histone methylation	21	-0.65	0.217	0.0829	other	0.638
+Vibrio_rRNA_CLR	batch	innate immunity	22	0.29	0.345	0.422	H5	0.57
+Vibrio_rRNA_CLR	batch	nitric oxide	4	-0.49	0.422	0.229	other	0.736
+Vibrio_rRNA_CLR	batch	one-carbon	16	0.69	0.0935	0.041	other	0.605
+Vibrio_rRNA_CLR	batch	sex / gonad marker	15	0.24	0.786	0.662	other	0.864
+Vibrio_rRNA_CLR	batch	immune, broad	183	0.31	0.2	0.036	H5	0.534
+Vibrio_rRNA_CLR	batch + treatment	digestive gland marker	23	0.71	0.19	0.000999	other	0.873
+Vibrio_rRNA_CLR	batch + treatment	DNA methylation	4	-1.34	0.0725	0.011	other	0.81
+Vibrio_rRNA_CLR	batch + treatment	histone deacetylation	16	0.33	0.277	0.266	other	0.917
+Vibrio_rRNA_CLR	batch + treatment	histone methylation	21	-0.36	0.531	0.256	other	0.954
+Vibrio_rRNA_CLR	batch + treatment	innate immunity	22	0.13	0.673	0.708	H5	0.893
+Vibrio_rRNA_CLR	batch + treatment	nitric oxide	4	0.15	0.728	0.897	other	0.954
+Vibrio_rRNA_CLR	batch + treatment	one-carbon	16	0.44	0.25	0.157	other	0.916
+Vibrio_rRNA_CLR	batch + treatment	sex / gonad marker	15	0.49	0.554	0.106	other	0.954
+Vibrio_rRNA_CLR	batch + treatment	immune, broad	183	0.19	0.475	0.0849	H5	0.893
+Vibrio_rRNA_CLR	batch + tissue	digestive gland marker	23	0.29	0.534	0.157	other	0.901
+Vibrio_rRNA_CLR	batch + tissue	DNA methylation	4	-0.82	0.276	0.122	other	0.901
+Vibrio_rRNA_CLR	batch + tissue	histone deacetylation	16	0.35	0.219	0.273	other	0.901
+Vibrio_rRNA_CLR	batch + tissue	histone methylation	21	-0.39	0.508	0.166	other	0.901
+Vibrio_rRNA_CLR	batch + tissue	innate immunity	22	0.1	0.631	0.852	H5	0.999
+Vibrio_rRNA_CLR	batch + tissue	nitric oxide	4	-0.21	0.721	0.564	other	0.901
+Vibrio_rRNA_CLR	batch + tissue	one-carbon	16	0.51	0.236	0.0939	other	0.901
+Vibrio_rRNA_CLR	batch + tissue	sex / gonad marker	15	0.7	0.481	0.02	other	0.901
+Vibrio_rRNA_CLR	batch + tissue	immune, broad	183	0.12	0.567	0.417	H5	0.999
+Vibrio_rRNA_CLR	batch + relatedness	digestive gland marker	23	0.66	0.206	0.000999	other	0.824
+Vibrio_rRNA_CLR	batch + relatedness	DNA methylation	4	-0.95	0.257	0.0969	other	0.824
+Vibrio_rRNA_CLR	batch + relatedness	histone deacetylation	16	0.47	0.175	0.137	other	0.824
+Vibrio_rRNA_CLR	batch + relatedness	histone methylation	21	-0.45	0.411	0.18	other	0.824
+Vibrio_rRNA_CLR	batch + relatedness	innate immunity	22	0.16	0.631	0.705	H5	0.636
+Vibrio_rRNA_CLR	batch + relatedness	nitric oxide	4	-0.22	0.641	0.482	other	0.935
+Vibrio_rRNA_CLR	batch + relatedness	one-carbon	16	0.6	0.123	0.0629	other	0.824
+Vibrio_rRNA_CLR	batch + relatedness	sex / gonad marker	15	0.15	0.871	0.789	other	0.942
+Vibrio_rRNA_CLR	batch + relatedness	immune, broad	183	0.27	0.248	0.037	H5	0.636
+Vibrio_rRNA_CLR	batch + bucket	digestive gland marker	23	0.47	0.441	0.0609	other	0.875
+Vibrio_rRNA_CLR	batch + bucket	DNA methylation	4	-1.08	0.218	0.05	other	0.875
+Vibrio_rRNA_CLR	batch + bucket	histone deacetylation	16	0.45	0.15	0.122	other	0.875
+Vibrio_rRNA_CLR	batch + bucket	histone methylation	21	-0.06	0.895	0.739	other	0.929
+Vibrio_rRNA_CLR	batch + bucket	innate immunity	22	0.07	0.776	0.794	H5	0.985
+Vibrio_rRNA_CLR	batch + bucket	nitric oxide	4	0.27	0.685	0.689	other	0.875
+Vibrio_rRNA_CLR	batch + bucket	one-carbon	16	0.23	0.652	0.51	other	0.875
+Vibrio_rRNA_CLR	batch + bucket	sex / gonad marker	15	0.31	0.654	0.288	other	0.875
+Vibrio_rRNA_CLR	batch + bucket	immune, broad	183	0.03	0.84	0.706	H5	0.985
+Vibrio_16S_CLR	batch	digestive gland marker	23	0.18	0.702	0.114	other	0.84
+Vibrio_16S_CLR	batch	DNA methylation	4	-0.44	0.549	0.86	other	0.736
+Vibrio_16S_CLR	batch	histone deacetylation	16	0.14	0.65	0.929	other	0.813
+Vibrio_16S_CLR	batch	histone methylation	21	-0.78	0.162	0.12	other	0.605
+Vibrio_16S_CLR	batch	innate immunity	22	0.23	0.428	0.734	H5	0.57
+Vibrio_16S_CLR	batch	nitric oxide	4	-0.49	0.445	0.267	other	0.736
+Vibrio_16S_CLR	batch	one-carbon	16	0.84	0.0415	0.016	other	0.449
+Vibrio_16S_CLR	batch	sex / gonad marker	15	0.12	0.882	0.744	other	0.93
+Vibrio_16S_CLR	batch	immune, broad	183	0.22	0.396	0.721	H5	0.57
+Vibrio_16S_CLR	batch + treatment	digestive gland marker	23	0.33	0.522	0.032	other	0.954
+Vibrio_16S_CLR	batch + treatment	DNA methylation	4	-0.44	0.59	0.673	other	0.954
+Vibrio_16S_CLR	batch + treatment	histone deacetylation	16	-0.02	0.945	0.806	other	0.975
+Vibrio_16S_CLR	batch + treatment	histone methylation	21	-0.41	0.442	0.477	other	0.954
+Vibrio_16S_CLR	batch + treatment	innate immunity	22	0.03	0.893	0.858	H5	0.893
+Vibrio_16S_CLR	batch + treatment	nitric oxide	4	0.23	0.631	0.71	other	0.954
+Vibrio_16S_CLR	batch + treatment	one-carbon	16	0.57	0.15	0.0519	other	0.81
+Vibrio_16S_CLR	batch + treatment	sex / gonad marker	15	0.36	0.663	0.364	other	0.954
+Vibrio_16S_CLR	batch + treatment	immune, broad	183	0.05	0.857	0.531	H5	0.893
+Vibrio_16S_CLR	batch + tissue	digestive gland marker	23	-0.01	0.978	0.541	other	0.994
+Vibrio_16S_CLR	batch + tissue	DNA methylation	4	-0.24	0.737	0.993	other	0.901
+Vibrio_16S_CLR	batch + tissue	histone deacetylation	16	0.02	0.94	0.882	other	0.994
+Vibrio_16S_CLR	batch + tissue	histone methylation	21	-0.54	0.328	0.222	other	0.901
+Vibrio_16S_CLR	batch + tissue	innate immunity	22	-0.02	0.929	0.648	H5	0.999
+Vibrio_16S_CLR	batch + tissue	nitric oxide	4	-0.18	0.783	0.654	other	0.936
+Vibrio_16S_CLR	batch + tissue	one-carbon	16	0.71	0.067	0.028	other	0.87
+Vibrio_16S_CLR	batch + tissue	sex / gonad marker	15	0.59	0.473	0.0919	other	0.901
+Vibrio_16S_CLR	batch + tissue	immune, broad	183	0.01	0.94	0.193	H5	0.999
+Vibrio_16S_CLR	batch + relatedness	digestive gland marker	23	0.12	0.808	0.192	other	0.942
+Vibrio_16S_CLR	batch + relatedness	DNA methylation	4	-0.39	0.604	0.859	other	0.935
+Vibrio_16S_CLR	batch + relatedness	histone deacetylation	16	0.12	0.728	0.896	other	0.935
+Vibrio_16S_CLR	batch + relatedness	histone methylation	21	-0.62	0.245	0.197	other	0.824
+Vibrio_16S_CLR	batch + relatedness	innate immunity	22	0.18	0.537	0.794	H5	0.636
+Vibrio_16S_CLR	batch + relatedness	nitric oxide	4	-0.3	0.549	0.427	other	0.935
+Vibrio_16S_CLR	batch + relatedness	one-carbon	16	0.78	0.024	0.014	other	0.44
+Vibrio_16S_CLR	batch + relatedness	sex / gonad marker	15	0.23	0.763	0.834	other	0.942
+Vibrio_16S_CLR	batch + relatedness	immune, broad	183	0.11	0.621	0.561	H5	0.636
+Vibrio_16S_CLR	batch + bucket	digestive gland marker	23	-0.43	0.432	0.127	other	0.875
+Vibrio_16S_CLR	batch + bucket	DNA methylation	4	0.17	0.815	0.572	other	0.881
+Vibrio_16S_CLR	batch + bucket	histone deacetylation	16	0.04	0.915	0.941	other	0.932
+Vibrio_16S_CLR	batch + bucket	histone methylation	21	-0.15	0.731	0.928	other	0.875
+Vibrio_16S_CLR	batch + bucket	innate immunity	22	0.04	0.871	0.934	H5	0.985
+Vibrio_16S_CLR	batch + bucket	nitric oxide	4	-0.25	0.644	0.561	other	0.875
+Vibrio_16S_CLR	batch + bucket	one-carbon	16	0.11	0.781	0.768	other	0.881
+Vibrio_16S_CLR	batch + bucket	sex / gonad marker	15	0.81	0.291	0.012	other	0.875
+Vibrio_16S_CLR	batch + bucket	immune, broad	183	0	0.985	0.607	H5	0.985
+bacterial_load	batch	digestive gland marker	23	0.16	0.74	0.683	other	0.864
+bacterial_load	batch	DNA methylation	4	0.1	0.905	0.636	other	0.93
+bacterial_load	batch	histone deacetylation	16	0.06	0.839	0.613	other	0.904
+bacterial_load	batch	histone methylation	21	1.03	0.0735	0.0989	other	0.577
+bacterial_load	batch	innate immunity	22	-0.47	0.0975	0.306	H5	0.534
+bacterial_load	batch	nitric oxide	4	1.28	0.026	0.0559	other	0.357
+bacterial_load	batch	one-carbon	16	-0.85	0.049	0.044	other	0.449
+bacterial_load	batch	sex / gonad marker	15	0.58	0.487	0.03	other	0.736
+bacterial_load	batch	immune, broad	183	-0.37	0.136	0.147	H5	0.534
+bacterial_load	batch + treatment	digestive gland marker	23	-0.08	0.875	0.256	other	0.96
+bacterial_load	batch + treatment	DNA methylation	4	0.03	0.975	0.679	other	0.975
+bacterial_load	batch + treatment	histone deacetylation	16	0.46	0.136	0.0719	other	0.81
+bacterial_load	batch + treatment	histone methylation	21	0.48	0.379	0.365	other	0.954
+bacterial_load	batch + treatment	innate immunity	22	-0.27	0.316	0.399	H5	0.893
+bacterial_load	batch + treatment	nitric oxide	4	0.06	0.885	0.896	other	0.96
+bacterial_load	batch + treatment	one-carbon	16	-0.15	0.701	0.659	other	0.954
+bacterial_load	batch + treatment	sex / gonad marker	15	0.23	0.781	0.235	other	0.954
+bacterial_load	batch + treatment	immune, broad	183	-0.15	0.577	0.504	H5	0.893
+bacterial_load	batch + tissue	digestive gland marker	23	0.62	0.2	0.0569	other	0.901
+bacterial_load	batch + tissue	DNA methylation	4	-0.43	0.564	0.25	other	0.901
+bacterial_load	batch + tissue	histone deacetylation	16	0.23	0.436	0.383	other	0.901
+bacterial_load	batch + tissue	histone methylation	21	0.51	0.359	0.317	other	0.901
+bacterial_load	batch + tissue	innate immunity	22	-0.12	0.553	0.884	H5	0.999
+bacterial_load	batch + tissue	nitric oxide	4	0.94	0.095	0.134	other	0.87
+bacterial_load	batch + tissue	one-carbon	16	-0.46	0.251	0.184	other	0.901
+bacterial_load	batch + tissue	sex / gonad marker	15	-0.03	0.97	0.789	other	0.994
+bacterial_load	batch + tissue	immune, broad	183	-0.02	0.9	0.39	H5	0.999
+bacterial_load	batch + relatedness	digestive gland marker	23	0.12	0.829	0.641	other	0.942
+bacterial_load	batch + relatedness	DNA methylation	4	0.15	0.865	0.708	other	0.942
+bacterial_load	batch + relatedness	histone deacetylation	16	0.19	0.594	0.368	other	0.935
+bacterial_load	batch + relatedness	histone methylation	21	0.91	0.115	0.0819	other	0.824
+bacterial_load	batch + relatedness	innate immunity	22	-0.43	0.158	0.294	H5	0.636
+bacterial_load	batch + relatedness	nitric oxide	4	0.93	0.0455	0.11	other	0.5
+bacterial_load	batch + relatedness	one-carbon	16	-0.63	0.095	0.0989	other	0.824
+bacterial_load	batch + relatedness	sex / gonad marker	15	0.36	0.701	0.0939	other	0.935
+bacterial_load	batch + relatedness	immune, broad	183	-0.3	0.179	0.194	H5	0.636
+bacterial_load	batch + bucket	digestive gland marker	23	0.19	0.61	0.95	other	0.875
+bacterial_load	batch + bucket	DNA methylation	4	-0.28	0.624	0.3	other	0.875
+bacterial_load	batch + bucket	histone deacetylation	16	0.48	0.12	0.0839	other	0.875
+bacterial_load	batch + bucket	histone methylation	21	0.52	0.238	0.278	other	0.875
+bacterial_load	batch + bucket	innate immunity	22	-0.29	0.393	0.325	H5	0.985
+bacterial_load	batch + bucket	nitric oxide	4	0.27	0.516	0.629	other	0.875
+bacterial_load	batch + bucket	one-carbon	16	0.14	0.611	0.546	other	0.875
+bacterial_load	batch + bucket	sex / gonad marker	15	0.14	0.857	0.419	other	0.907
+bacterial_load	batch + bucket	immune, broad	183	-0.15	0.35	0.305	H5	0.985
+Fusobacteriota	batch	digestive gland marker	23	-0.32	0.54	0.0919	other	0.736
+Fusobacteriota	batch	DNA methylation	4	0.52	0.528	0.785	other	0.736
 Fusobacteriota	batch	histone deacetylation	16	-0.04	0.913	0.836	other	0.93
-Fusobacteriota	batch	histone methylation	21	0.69	0.257	0.263	other	0.616
-Fusobacteriota	batch	innate immunity	22	-0.38	0.212	0.399	other	0.616
-Fusobacteriota	batch	nitric oxide	4	0.78	0.15	0.19	other	0.596
-Fusobacteriota	batch	one-carbon	16	-1.12	0.0225	0.003	other	0.27
-Fusobacteriota	batch	sex / gonad marker	15	1.34	0.14	0.000999	other	0.596
-Fusobacteriota	batch	immune, broad	183	-0.32	0.203	0.154	other	0.616
-Fusobacteriota	batch + treatment	digestive gland marker	23	-0.88	0.122	0.000999	other	0.842
-Fusobacteriota	batch + treatment	DNA methylation	4	0.68	0.476	0.283	other	0.965
-Fusobacteriota	batch + treatment	histone deacetylation	16	0.32	0.339	0.299	other	0.965
-Fusobacteriota	batch + treatment	histone methylation	21	-0.03	0.956	0.791	other	0.993
-Fusobacteriota	batch + treatment	innate immunity	22	-0.17	0.493	0.564	other	0.965
-Fusobacteriota	batch + treatment	nitric oxide	4	-0.7	0.103	0.223	other	0.842
-Fusobacteriota	batch + treatment	one-carbon	16	-0.56	0.168	0.0749	other	0.842
-Fusobacteriota	batch + treatment	sex / gonad marker	15	1.35	0.126	0.000999	other	0.842
-Fusobacteriota	batch + treatment	immune, broad	183	-0.09	0.743	0.52	other	0.965
-Fusobacteriota	batch + tissue	digestive gland marker	23	0.1	0.843	0.717	other	0.989
-Fusobacteriota	batch + tissue	DNA methylation	4	0.04	0.959	0.964	other	0.989
-Fusobacteriota	batch + tissue	histone deacetylation	16	0.13	0.664	0.605	other	0.97
+Fusobacteriota	batch	histone methylation	21	0.69	0.256	0.263	other	0.678
+Fusobacteriota	batch	innate immunity	22	-0.38	0.22	0.399	other	0.638
+Fusobacteriota	batch	nitric oxide	4	0.78	0.146	0.19	other	0.605
+Fusobacteriota	batch	one-carbon	16	-1.12	0.0215	0.003	other	0.357
+Fusobacteriota	batch	sex / gonad marker	15	1.34	0.122	0.000999	other	0.605
+Fusobacteriota	batch	immune, broad	183	-0.32	0.217	0.154	other	0.638
+Fusobacteriota	batch + treatment	digestive gland marker	23	-0.88	0.109	0.000999	other	0.81
+Fusobacteriota	batch + treatment	DNA methylation	4	0.68	0.462	0.283	other	0.954
+Fusobacteriota	batch + treatment	histone deacetylation	16	0.32	0.341	0.299	other	0.954
+Fusobacteriota	batch + treatment	histone methylation	21	-0.03	0.957	0.791	other	0.975
+Fusobacteriota	batch + treatment	innate immunity	22	-0.17	0.489	0.564	other	0.954
+Fusobacteriota	batch + treatment	nitric oxide	4	-0.7	0.0985	0.223	other	0.81
+Fusobacteriota	batch + treatment	one-carbon	16	-0.56	0.157	0.0749	other	0.81
+Fusobacteriota	batch + treatment	sex / gonad marker	15	1.35	0.126	0.000999	other	0.81
+Fusobacteriota	batch + treatment	immune, broad	183	-0.09	0.739	0.52	other	0.954
+Fusobacteriota	batch + tissue	digestive gland marker	23	0.1	0.855	0.717	other	0.98
+Fusobacteriota	batch + tissue	DNA methylation	4	0.04	0.959	0.964	other	0.994
+Fusobacteriota	batch + tissue	histone deacetylation	16	0.13	0.653	0.605	other	0.901
 Fusobacteriota	batch + tissue	histone methylation	21	0	0.994	0.977	other	0.994
-Fusobacteriota	batch + tissue	innate immunity	22	0.11	0.588	0.589	other	0.97
-Fusobacteriota	batch + tissue	nitric oxide	4	0.25	0.617	0.725	other	0.97
-Fusobacteriota	batch + tissue	one-carbon	16	-0.72	0.0845	0.02	other	0.768
-Fusobacteriota	batch + tissue	sex / gonad marker	15	0.71	0.437	0.016	other	0.97
-Fusobacteriota	batch + tissue	immune, broad	183	0.1	0.603	0.159	other	0.97
-Fusobacteriota	batch + relatedness	digestive gland marker	23	-0.44	0.422	0.021	other	0.898
-Fusobacteriota	batch + relatedness	DNA methylation	4	0.6	0.506	0.548	other	0.927
-Fusobacteriota	batch + relatedness	histone deacetylation	16	0.03	0.948	0.701	other	0.974
-Fusobacteriota	batch + relatedness	histone methylation	21	0.5	0.405	0.304	other	0.898
-Fusobacteriota	batch + relatedness	innate immunity	22	-0.27	0.401	0.531	other	0.898
-Fusobacteriota	batch + relatedness	nitric oxide	4	0.45	0.267	0.351	other	0.898
-Fusobacteriota	batch + relatedness	one-carbon	16	-0.95	0.024	0.004	other	0.451
-Fusobacteriota	batch + relatedness	sex / gonad marker	15	1.21	0.232	0.000999	other	0.86
-Fusobacteriota	batch + relatedness	immune, broad	183	-0.28	0.233	0.0919	other	0.86
-Fusobacteriota	batch + bucket	digestive gland marker	23	-0.48	0.33	0.0689	other	0.902
-Fusobacteriota	batch + bucket	DNA methylation	4	0.37	0.612	0.419	other	0.902
-Fusobacteriota	batch + bucket	histone deacetylation	16	0.34	0.14	0.28	other	0.902
-Fusobacteriota	batch + bucket	histone methylation	21	-0.14	0.723	0.818	other	0.902
-Fusobacteriota	batch + bucket	innate immunity	22	-0.2	0.598	0.445	other	0.902
-Fusobacteriota	batch + bucket	nitric oxide	4	-0.39	0.357	0.45	other	0.902
-Fusobacteriota	batch + bucket	one-carbon	16	-0.27	0.39	0.383	other	0.902
-Fusobacteriota	batch + bucket	sex / gonad marker	15	1.47	0.0417	0.000999	other	0.902
-Fusobacteriota	batch + bucket	immune, broad	183	-0.1	0.562	0.28	other	0.902
-Actinomycetota	batch	digestive gland marker	23	-0.77	0.119	0.00599	other	0.571
-Actinomycetota	batch	DNA methylation	4	0.46	0.53	0.207	other	0.722
-Actinomycetota	batch	histone deacetylation	16	0.28	0.35	0.493	other	0.722
-Actinomycetota	batch	histone methylation	21	-0.45	0.407	0.442	other	0.722
-Actinomycetota	batch	innate immunity	22	0.39	0.161	0.284	other	0.596
-Actinomycetota	batch	nitric oxide	4	-1.58	0.008	0.005	other	0.27
-Actinomycetota	batch	one-carbon	16	0.47	0.24	0.194	other	0.616
-Actinomycetota	batch	sex / gonad marker	15	-0.52	0.511	0.037	other	0.722
-Actinomycetota	batch	immune, broad	183	0.11	0.651	0.633	other	0.802
-Actinomycetota	batch + treatment	digestive gland marker	23	-1.24	0.023	0.000999	other	0.842
-Actinomycetota	batch + treatment	DNA methylation	4	1.06	0.167	0.0799	other	0.842
-Actinomycetota	batch + treatment	histone deacetylation	16	0.1	0.764	0.59	other	0.965
-Actinomycetota	batch + treatment	histone methylation	21	0.55	0.289	0.0869	other	0.965
-Actinomycetota	batch + treatment	innate immunity	22	0.04	0.891	0.675	other	0.993
-Actinomycetota	batch + treatment	nitric oxide	4	-0.26	0.592	0.712	other	0.965
-Actinomycetota	batch + treatment	one-carbon	16	-0.58	0.122	0.0899	other	0.842
-Actinomycetota	batch + treatment	sex / gonad marker	15	-0.09	0.91	0.955	other	0.993
-Actinomycetota	batch + treatment	immune, broad	183	-0.46	0.055	0.000999	other	0.842
-Actinomycetota	batch + tissue	digestive gland marker	23	-1.05	0.032	0.000999	other	0.768
-Actinomycetota	batch + tissue	DNA methylation	4	0.63	0.371	0.148	other	0.97
-Actinomycetota	batch + tissue	histone deacetylation	16	0.21	0.508	0.537	other	0.97
-Actinomycetota	batch + tissue	histone methylation	21	-0.2	0.712	0.925	other	0.97
-Actinomycetota	batch + tissue	innate immunity	22	0.22	0.317	0.54	other	0.97
-Actinomycetota	batch + tissue	nitric oxide	4	-1.34	0.0195	0.018	other	0.768
-Actinomycetota	batch + tissue	one-carbon	16	0.32	0.423	0.317	other	0.97
-Actinomycetota	batch + tissue	sex / gonad marker	15	-0.28	0.715	0.234	other	0.97
-Actinomycetota	batch + tissue	immune, broad	183	-0.08	0.621	0.0799	other	0.97
-Actinomycetota	batch + relatedness	digestive gland marker	23	-0.76	0.154	0.002	other	0.741
-Actinomycetota	batch + relatedness	DNA methylation	4	0.61	0.43	0.107	other	0.898
-Actinomycetota	batch + relatedness	histone deacetylation	16	0.3	0.398	0.327	other	0.898
-Actinomycetota	batch + relatedness	histone methylation	21	-0.23	0.676	0.762	other	0.927
-Actinomycetota	batch + relatedness	innate immunity	22	0.26	0.356	0.386	other	0.898
-Actinomycetota	batch + relatedness	nitric oxide	4	-1.24	0.012	0.00799	other	0.451
-Actinomycetota	batch + relatedness	one-carbon	16	0.3	0.43	0.328	other	0.898
-Actinomycetota	batch + relatedness	sex / gonad marker	15	-0.48	0.581	0.031	other	0.927
-Actinomycetota	batch + relatedness	immune, broad	183	0.04	0.854	0.312	other	0.953
-Actinomycetota	batch + bucket	digestive gland marker	23	-0.8	0.123	0.101	other	0.902
-Actinomycetota	batch + bucket	DNA methylation	4	0.3	0.696	0.227	other	0.902
-Actinomycetota	batch + bucket	histone deacetylation	16	0.09	0.817	0.854	other	0.934
-Actinomycetota	batch + bucket	histone methylation	21	-0.61	0.287	0.867	other	0.902
-Actinomycetota	batch + bucket	innate immunity	22	0.31	0.319	0.393	other	0.902
-Actinomycetota	batch + bucket	nitric oxide	4	-0.58	0.124	0.303	other	0.902
-Actinomycetota	batch + bucket	one-carbon	16	0.34	0.288	0.38	other	0.902
-Actinomycetota	batch + bucket	sex / gonad marker	15	0.33	0.684	0.571	other	0.902
-Actinomycetota	batch + bucket	immune, broad	183	-0.06	0.7	0.0689	other	0.902
-community_PC1	batch	digestive gland marker	23	0.31	0.537	0.274	other	0.722
-community_PC1	batch	DNA methylation	4	-0.22	0.792	0.487	other	0.905
-community_PC1	batch	histone deacetylation	16	-0.19	0.485	0.68	other	0.722
-community_PC1	batch	histone methylation	21	0.37	0.502	0.359	other	0.722
-community_PC1	batch	innate immunity	22	-0.22	0.455	0.597	other	0.722
-community_PC1	batch	nitric oxide	4	1.36	0.0175	0.00999	other	0.27
-community_PC1	batch	one-carbon	16	-0.54	0.219	0.0899	other	0.616
-community_PC1	batch	sex / gonad marker	15	0.91	0.255	0.000999	other	0.616
-community_PC1	batch	immune, broad	183	-0.25	0.312	0.127	other	0.714
-community_PC1	batch + treatment	digestive gland marker	23	0.24	0.642	0.0529	other	0.965
-community_PC1	batch + treatment	DNA methylation	4	-0.54	0.511	0.536	other	0.965
-community_PC1	batch + treatment	histone deacetylation	16	0.1	0.762	0.776	other	0.965
-community_PC1	batch + treatment	histone methylation	21	-0.63	0.248	0.0829	other	0.965
-community_PC1	batch + treatment	innate immunity	22	0.19	0.483	0.584	other	0.965
-community_PC1	batch + treatment	nitric oxide	4	0.09	0.862	0.93	other	0.993
-community_PC1	batch + treatment	one-carbon	16	0.24	0.557	0.413	other	0.965
-community_PC1	batch + treatment	sex / gonad marker	15	0.85	0.31	0.003	other	0.965
-community_PC1	batch + treatment	immune, broad	183	0.08	0.747	0.913	other	0.965
-community_PC1	batch + tissue	digestive gland marker	23	0.66	0.176	0.003	other	0.938
-community_PC1	batch + tissue	DNA methylation	4	-0.58	0.438	0.27	other	0.97
-community_PC1	batch + tissue	histone deacetylation	16	-0.13	0.654	0.678	other	0.97
-community_PC1	batch + tissue	histone methylation	21	-0.11	0.854	0.835	other	0.989
-community_PC1	batch + tissue	innate immunity	22	0.08	0.678	0.665	other	0.97
-community_PC1	batch + tissue	nitric oxide	4	1.01	0.0845	0.05	other	0.768
-community_PC1	batch + tissue	one-carbon	16	-0.27	0.52	0.312	other	0.97
-community_PC1	batch + tissue	sex / gonad marker	15	0.55	0.519	0.033	other	0.97
-community_PC1	batch + tissue	immune, broad	183	0.01	0.954	0.685	other	0.989
-community_PC1	batch + relatedness	digestive gland marker	23	0.21	0.702	0.238	other	0.927
-community_PC1	batch + relatedness	DNA methylation	4	-0.29	0.732	0.533	other	0.927
-community_PC1	batch + relatedness	histone deacetylation	16	-0.17	0.638	0.617	other	0.927
-community_PC1	batch + relatedness	histone methylation	21	0.05	0.941	0.777	other	0.974
-community_PC1	batch + relatedness	innate immunity	22	-0.01	0.978	0.875	other	0.978
-community_PC1	batch + relatedness	nitric oxide	4	0.97	0.039	0.024	other	0.451
-community_PC1	batch + relatedness	one-carbon	16	-0.38	0.322	0.138	other	0.898
-community_PC1	batch + relatedness	sex / gonad marker	15	0.91	0.298	0.000999	other	0.898
-community_PC1	batch + relatedness	immune, broad	183	-0.16	0.483	0.176	other	0.927
-community_PC1	batch + bucket	digestive gland marker	23	-0.28	0.512	0.63	other	0.902
-community_PC1	batch + bucket	DNA methylation	4	-0.27	0.648	0.949	other	0.902
-community_PC1	batch + bucket	histone deacetylation	16	0.11	0.752	0.731	other	0.902
-community_PC1	batch + bucket	histone methylation	21	-0.81	0.054	0.0539	other	0.902
-community_PC1	batch + bucket	innate immunity	22	0.28	0.375	0.38	other	0.902
-community_PC1	batch + bucket	nitric oxide	4	-0.38	0.377	0.42	other	0.902
-community_PC1	batch + bucket	one-carbon	16	-0.09	0.806	0.719	other	0.934
-community_PC1	batch + bucket	sex / gonad marker	15	1.37	0.0895	0.000999	other	0.902
-community_PC1	batch + bucket	immune, broad	183	0.16	0.328	0.251	other	0.902
+Fusobacteriota	batch + tissue	innate immunity	22	0.11	0.59	0.589	other	0.901
+Fusobacteriota	batch + tissue	nitric oxide	4	0.25	0.635	0.725	other	0.901
+Fusobacteriota	batch + tissue	one-carbon	16	-0.72	0.091	0.02	other	0.87
+Fusobacteriota	batch + tissue	sex / gonad marker	15	0.71	0.454	0.016	other	0.901
+Fusobacteriota	batch + tissue	immune, broad	183	0.1	0.623	0.159	other	0.901
+Fusobacteriota	batch + relatedness	digestive gland marker	23	-0.44	0.395	0.021	other	0.824
+Fusobacteriota	batch + relatedness	DNA methylation	4	0.6	0.509	0.548	other	0.903
+Fusobacteriota	batch + relatedness	histone deacetylation	16	0.03	0.949	0.701	other	0.984
+Fusobacteriota	batch + relatedness	histone methylation	21	0.5	0.403	0.304	other	0.824
+Fusobacteriota	batch + relatedness	innate immunity	22	-0.27	0.371	0.531	other	0.824
+Fusobacteriota	batch + relatedness	nitric oxide	4	0.45	0.264	0.351	other	0.824
+Fusobacteriota	batch + relatedness	one-carbon	16	-0.95	0.0235	0.004	other	0.44
+Fusobacteriota	batch + relatedness	sex / gonad marker	15	1.21	0.23	0.000999	other	0.824
+Fusobacteriota	batch + relatedness	immune, broad	183	-0.28	0.222	0.0919	other	0.824
+Fusobacteriota	batch + bucket	digestive gland marker	23	-0.48	0.33	0.0689	other	0.875
+Fusobacteriota	batch + bucket	DNA methylation	4	0.37	0.612	0.419	other	0.875
+Fusobacteriota	batch + bucket	histone deacetylation	16	0.34	0.14	0.28	other	0.875
+Fusobacteriota	batch + bucket	histone methylation	21	-0.14	0.723	0.818	other	0.875
+Fusobacteriota	batch + bucket	innate immunity	22	-0.2	0.598	0.445	other	0.875
+Fusobacteriota	batch + bucket	nitric oxide	4	-0.39	0.357	0.45	other	0.875
+Fusobacteriota	batch + bucket	one-carbon	16	-0.27	0.39	0.383	other	0.875
+Fusobacteriota	batch + bucket	sex / gonad marker	15	1.47	0.0417	0.000999	other	0.875
+Fusobacteriota	batch + bucket	immune, broad	183	-0.1	0.562	0.28	other	0.875
+Actinomycetota	batch	digestive gland marker	23	-0.77	0.112	0.00599	other	0.605
+Actinomycetota	batch	DNA methylation	4	0.46	0.524	0.207	other	0.736
+Actinomycetota	batch	histone deacetylation	16	0.28	0.352	0.493	other	0.736
+Actinomycetota	batch	histone methylation	21	-0.45	0.4	0.442	other	0.736
+Actinomycetota	batch	innate immunity	22	0.39	0.165	0.284	other	0.605
+Actinomycetota	batch	nitric oxide	4	-1.58	0.0115	0.005	other	0.357
+Actinomycetota	batch	one-carbon	16	0.47	0.263	0.194	other	0.678
+Actinomycetota	batch	sex / gonad marker	15	-0.52	0.501	0.037	other	0.736
+Actinomycetota	batch	immune, broad	183	0.11	0.651	0.633	other	0.813
+Actinomycetota	batch + treatment	digestive gland marker	23	-1.24	0.0225	0.000999	other	0.81
+Actinomycetota	batch + treatment	DNA methylation	4	1.06	0.162	0.0799	other	0.81
+Actinomycetota	batch + treatment	histone deacetylation	16	0.1	0.76	0.59	other	0.954
+Actinomycetota	batch + treatment	histone methylation	21	0.55	0.283	0.0869	other	0.917
+Actinomycetota	batch + treatment	innate immunity	22	0.04	0.894	0.675	other	0.96
+Actinomycetota	batch + treatment	nitric oxide	4	-0.26	0.606	0.712	other	0.954
+Actinomycetota	batch + treatment	one-carbon	16	-0.58	0.131	0.0899	other	0.81
+Actinomycetota	batch + treatment	sex / gonad marker	15	-0.09	0.908	0.955	other	0.96
+Actinomycetota	batch + treatment	immune, broad	183	-0.46	0.0565	0.000999	other	0.81
+Actinomycetota	batch + tissue	digestive gland marker	23	-1.05	0.035	0.000999	other	0.87
+Actinomycetota	batch + tissue	DNA methylation	4	0.63	0.383	0.148	other	0.901
+Actinomycetota	batch + tissue	histone deacetylation	16	0.21	0.488	0.537	other	0.901
+Actinomycetota	batch + tissue	histone methylation	21	-0.2	0.72	0.925	other	0.901
+Actinomycetota	batch + tissue	innate immunity	22	0.22	0.294	0.54	other	0.901
+Actinomycetota	batch + tissue	nitric oxide	4	-1.34	0.0215	0.018	other	0.87
+Actinomycetota	batch + tissue	one-carbon	16	0.32	0.441	0.317	other	0.901
+Actinomycetota	batch + tissue	sex / gonad marker	15	-0.28	0.727	0.234	other	0.901
+Actinomycetota	batch + tissue	immune, broad	183	-0.08	0.631	0.0799	other	0.901
+Actinomycetota	batch + relatedness	digestive gland marker	23	-0.76	0.147	0.002	other	0.824
+Actinomycetota	batch + relatedness	DNA methylation	4	0.61	0.436	0.107	other	0.826
+Actinomycetota	batch + relatedness	histone deacetylation	16	0.3	0.404	0.327	other	0.824
+Actinomycetota	batch + relatedness	histone methylation	21	-0.23	0.687	0.762	other	0.935
+Actinomycetota	batch + relatedness	innate immunity	22	0.26	0.363	0.386	other	0.824
+Actinomycetota	batch + relatedness	nitric oxide	4	-1.24	0.0115	0.00799	other	0.44
+Actinomycetota	batch + relatedness	one-carbon	16	0.3	0.419	0.328	other	0.824
+Actinomycetota	batch + relatedness	sex / gonad marker	15	-0.48	0.564	0.031	other	0.935
+Actinomycetota	batch + relatedness	immune, broad	183	0.04	0.873	0.312	other	0.942
+Actinomycetota	batch + bucket	digestive gland marker	23	-0.8	0.123	0.101	other	0.875
+Actinomycetota	batch + bucket	DNA methylation	4	0.3	0.696	0.227	other	0.875
+Actinomycetota	batch + bucket	histone deacetylation	16	0.09	0.817	0.854	other	0.881
+Actinomycetota	batch + bucket	histone methylation	21	-0.61	0.287	0.867	other	0.875
+Actinomycetota	batch + bucket	innate immunity	22	0.31	0.319	0.393	other	0.875
+Actinomycetota	batch + bucket	nitric oxide	4	-0.58	0.124	0.303	other	0.875
+Actinomycetota	batch + bucket	one-carbon	16	0.34	0.288	0.38	other	0.875
+Actinomycetota	batch + bucket	sex / gonad marker	15	0.33	0.684	0.571	other	0.875
+Actinomycetota	batch + bucket	immune, broad	183	-0.06	0.7	0.0689	other	0.875
+community_PC1	batch	digestive gland marker	23	0.31	0.521	0.274	other	0.736
+community_PC1	batch	DNA methylation	4	-0.22	0.78	0.487	other	0.864
+community_PC1	batch	histone deacetylation	16	-0.19	0.503	0.68	other	0.736
+community_PC1	batch	histone methylation	21	0.37	0.496	0.359	other	0.736
+community_PC1	batch	innate immunity	22	-0.22	0.433	0.597	other	0.736
+community_PC1	batch	nitric oxide	4	1.36	0.0225	0.00999	other	0.357
+community_PC1	batch	one-carbon	16	-0.54	0.194	0.0899	other	0.638
+community_PC1	batch	sex / gonad marker	15	0.91	0.271	0.000999	other	0.678
+community_PC1	batch	immune, broad	183	-0.25	0.31	0.127	other	0.682
+community_PC1	batch + treatment	digestive gland marker	23	0.24	0.649	0.0529	other	0.954
+community_PC1	batch + treatment	DNA methylation	4	-0.54	0.527	0.536	other	0.954
+community_PC1	batch + treatment	histone deacetylation	16	0.1	0.762	0.776	other	0.954
+community_PC1	batch + treatment	histone methylation	21	-0.63	0.25	0.0829	other	0.916
+community_PC1	batch + treatment	innate immunity	22	0.19	0.491	0.584	other	0.954
+community_PC1	batch + treatment	nitric oxide	4	0.09	0.841	0.93	other	0.96
+community_PC1	batch + treatment	one-carbon	16	0.24	0.547	0.413	other	0.954
+community_PC1	batch + treatment	sex / gonad marker	15	0.85	0.307	0.003	other	0.939
+community_PC1	batch + treatment	immune, broad	183	0.08	0.747	0.913	other	0.954
+community_PC1	batch + tissue	digestive gland marker	23	0.66	0.179	0.003	other	0.901
+community_PC1	batch + tissue	DNA methylation	4	-0.58	0.446	0.27	other	0.901
+community_PC1	batch + tissue	histone deacetylation	16	-0.13	0.689	0.678	other	0.901
+community_PC1	batch + tissue	histone methylation	21	-0.11	0.825	0.835	other	0.965
+community_PC1	batch + tissue	innate immunity	22	0.08	0.676	0.665	other	0.901
+community_PC1	batch + tissue	nitric oxide	4	1.01	0.081	0.05	other	0.87
+community_PC1	batch + tissue	one-carbon	16	-0.27	0.502	0.312	other	0.901
+community_PC1	batch + tissue	sex / gonad marker	15	0.55	0.51	0.033	other	0.901
+community_PC1	batch + tissue	immune, broad	183	0.01	0.957	0.685	other	0.994
+community_PC1	batch + relatedness	digestive gland marker	23	0.21	0.679	0.238	other	0.935
+community_PC1	batch + relatedness	DNA methylation	4	-0.29	0.731	0.533	other	0.935
+community_PC1	batch + relatedness	histone deacetylation	16	-0.17	0.643	0.617	other	0.935
+community_PC1	batch + relatedness	histone methylation	21	0.05	0.941	0.777	other	0.984
+community_PC1	batch + relatedness	innate immunity	22	-0.01	0.982	0.875	other	0.989
+community_PC1	batch + relatedness	nitric oxide	4	0.97	0.0425	0.024	other	0.5
+community_PC1	batch + relatedness	one-carbon	16	-0.38	0.337	0.138	other	0.824
+community_PC1	batch + relatedness	sex / gonad marker	15	0.91	0.295	0.000999	other	0.824
+community_PC1	batch + relatedness	immune, broad	183	-0.16	0.479	0.176	other	0.878
+community_PC1	batch + bucket	digestive gland marker	23	-0.28	0.512	0.63	other	0.875
+community_PC1	batch + bucket	DNA methylation	4	-0.27	0.648	0.949	other	0.875
+community_PC1	batch + bucket	histone deacetylation	16	0.11	0.752	0.731	other	0.879
+community_PC1	batch + bucket	histone methylation	21	-0.81	0.054	0.0539	other	0.875
+community_PC1	batch + bucket	innate immunity	22	0.28	0.375	0.38	other	0.875
+community_PC1	batch + bucket	nitric oxide	4	-0.38	0.377	0.42	other	0.875
+community_PC1	batch + bucket	one-carbon	16	-0.09	0.806	0.719	other	0.881
+community_PC1	batch + bucket	sex / gonad marker	15	1.37	0.0895	0.000999	other	0.875
+community_PC1	batch + bucket	immune, broad	183	0.16	0.328	0.251	other	0.875

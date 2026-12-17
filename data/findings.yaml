@@ -100,7 +100,7 @@ hypotheses:
     claim: Host expression follows pathogen load through immune genes rather than bacterial metabolites (the rival route)
     verdict: open
     updated: "2026-12-16"
-    text: Partly tested, no support. Host immune genes do not follow Vibrio share or bacterial load, and Vibrio is a smaller share of the community in enriched oysters. Virulence genes cannot be measured in these libraries, and hemocyte markers do not hold together as a set, so infiltration is untested.
+    text: Partly tested, no support. Host immune genes do not follow host-normalized Vibrio load, CLR Vibrio abundance (rRNA or 16S) or total bacterial load. Vibrio's relative share of bacterial rRNA is lower in enriched oysters only because total bacterial rRNA is higher; host-normalized Vibrio rRNA load does not differ between arms. Virulence genes cannot be measured in these libraries, and hemocyte markers do not hold together as a set, so infiltration is untested.
     test: Pathogen read share and virulence-gene expression against host immune and hemocyte gene sets; then H2 and H3 re-tested with hemocyte share as a covariate.
     evidence: ExperimentSchematic_ConceptualModel.pptx, slide 2; PLAN.md section 2
 
@@ -122,7 +122,7 @@ findings:
     date: "2026-12-16"
     source: analyses/31-sensitivity/power.tsv
   - title: No sign that host immune genes follow pathogens or bacterial load
-    text: "Neither 22 pre-specified innate immunity genes nor 183 broader immune genes track Vibrio share (rRNA or 16S) or bacterial load (lowest p = 0.10 before correction), with treatment, tissue mixture, relatedness or bucket in the model. Vibrio makes up a smaller share of the rRNA community in all six enriched oysters than in any control (0.9 to 2.0 against 2.4 to 9.8 %), the opposite of a pathogen bloom, though total bacterial rRNA is higher. Vibrio share does not show virulence, and hemocytes could not be scored, so the pathogen route is only partly tested."
+    text: "Neither 22 pre-specified innate immunity genes nor 183 broader immune genes track host-normalized Vibrio rRNA load (p >= 0.40), CLR Vibrio abundance (rRNA p >= 0.20, 16S p >= 0.40) or total bacterial rRNA load (lowest p = 0.098 before correction; all FDR >= 0.53), with treatment, tissue mixture, relatedness or bucket in the model. Vibrio makes up a smaller relative share of bacterial rRNA in enriched oysters than in controls (0.9 to 2.0 against 2.4 to 9.8 %), but that is a compositional effect of roughly threefold higher total bacterial rRNA: host-normalized Vibrio rRNA load does not drop in enriched oysters (293 to 2,028 pairs per million clean pairs, median 1,010, against 251 to 2,446, median 478 in controls; exact rank-sum p = 0.59). Vibrio abundance does not show virulence, and hemocytes could not be scored, so the pathogen route is only partly tested."
     phase: "3"
     date: "2026-12-16"
     source: analyses/31-sensitivity/gene_sets.tsv

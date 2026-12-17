@@ -13,8 +13,10 @@ OUT <- file.path(R, "analyses/31-sensitivity"); dir.create(OUT, FALSE); set.seed
 lc <- cpm(calcNormFactors(DGEList(cts)), log = TRUE, prior.count = 2)
 pr <- read.delim(file.path(W, "host-expression/products.tsv"), header = FALSE, quote = ""); prod <- pr$V2[match(rownames(lc), pr$V1)]; prod[is.na(prod)] <- ""
 com <- read.delim(file.path(R, "analyses/14-rrna-community/community.tsv")); com <- com[match(s, com$sample), ]
-vb <- colSums(v6[grepl("g__Vibrio$", rownames(v6)), , drop = FALSE]) / colSums(v6)
-pred <- scale(cbind(Vibrio_rRNA = log(com$Vibrio), Vibrio_16S = log(vb + 1e-4), bacterial_load = log(com$per_million_clean_pairs), Fusobacteriota = log(com$Fusobacteriota), Actinomycetota = log(com$Actinomycetota), community_PC1 = prcomp(t(res(L[[1]], X1)))$x[, 1]))
+vb_load <- com$per_million_clean_pairs * com$Vibrio / 100
+vb_rrna_clr <- L[[1]]["Vibrio", ]
+vb_16s_clr <- colMeans(L[[2]][grepl("g__Vibrio$", rownames(L[[2]])), , drop = FALSE])
+pred <- scale(cbind(Vibrio_rRNA_load = log(vb_load), Vibrio_rRNA_CLR = vb_rrna_clr, Vibrio_16S_CLR = vb_16s_clr, bacterial_load = log(com$per_million_clean_pairs), Fusobacteriota = log(com$Fusobacteriota), Actinomycetota = log(com$Actinomycetota), community_PC1 = prcomp(t(res(L[[1]], X1)))$x[, 1]))
 print(round(cor(cbind(pred, treatment = tr), method = "spearman"), 2))
 
 ## 1. gene sets
@@ -30,7 +32,7 @@ S <- NULL; for (k in colnames(pred)) for (d in names(mods)) { q <- mods[[d]]; T 
   t1 <- tm(lc, cbind(pred[, k], apply(P, 1, function(o) pred[o, k])), q[[1]], T); z <- sapply(ci, function(i) colMeans(t1[i, ])); o <- z[1, ]
   S <- rbind(S, data.frame(predictor = k, model = d, set = names(ci), genes = lengths(ci), mean_t = round(o, 2), p_shuffled_oysters = (1 + colSums(abs(z[-1, ]) >= rep(abs(o), each = nrow(P)))) / (nrow(P) + 1),
     p_random_sets = sapply(names(ci), function(g) { n <- colMeans(matrix(t1[RS[[g]], 1], nrow(RS[[g]]))); (1 + sum(abs(n - mean(n)) >= abs(o[[g]] - mean(n)))) / 1001 }))) }
-fam <- ifelse(S$predictor %in% c("Vibrio_rRNA", "Vibrio_16S", "bacterial_load") & S$set %in% c("innate immunity", "immune, broad"), "H5", "other")
+fam <- ifelse(S$predictor %in% c("Vibrio_rRNA_load", "Vibrio_rRNA_CLR", "Vibrio_16S_CLR", "bacterial_load") & S$set %in% c("innate immunity", "immune, broad"), "H5", "other")
 S$family <- fam; S$fdr <- ave(S$p_shuffled_oysters, S$model, fam, FUN = function(p) p.adjust(p, "BH")); S[, 6:7] <- signif(S[, 6:7], 3); S$fdr <- signif(S$fdr, 3); w(S, "gene_sets.tsv"); print(S[S$family == "H5", -8], row.names = FALSE); print(S[S$family != "H5" & S$p_shuffled_oysters < .02, ], row.names = FALSE)
 
 ## 2. leave one bucket out
