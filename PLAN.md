@@ -109,7 +109,7 @@ Run on 2 samples first (one NS, one DB), then all 12.
 
 **Gate B, methylation recoverability.** Re-map with settings suited to Pico Methyl-Seq (section 4.3). Count genes with ≥ 20 CpG calls in ≥ 10 of 12 samples. Proceed with gene-level methylation if ≥ ~2,000 genes pass. If not: methylation is reduced to global and feature-class summaries, H3 and H4 are reported as underpowered, and resequencing is the recommendation.
 
-**Gate C, metadata reconciliation.** Build one sample sheet linking SRR, library name (HPB1–12, NS/DB 1–6), sample name, bucket, treatment, RNA batch and 16S ID. Confirm with the Putnam lab whether the MBD-BS libraries or DNA still exist. Deeper sequencing of those 12 libraries would change what this project can claim more than any analysis choice.
+**Gate C, metadata reconciliation.** Build one sample sheet linking SRR, library name (HPB1–12, NS/DB 1–6), sample name, bucket, treatment, RNA batch and 16S ID. Confirm with the Putnam lab whether the MBD-BS libraries or DNA still exist. Deeper sequencing of those 12 libraries would change what this project can claim more than any analysis choice. (Revised 2026-12-16: new libraries without methyl-capture are the better choice; see section 8.)
 
 ## 4. Phase 1: per-layer processing
 
@@ -178,7 +178,7 @@ Expression of the methylation and chromatin machinery and of one-carbon enzymes 
 
 ## 8. Recommended additions, in priority order
 
-1. **Resequence the 12 MBD-BS libraries** (or new WGBS/EM-seq from remaining DNA) to ≥ 20–30 M pairs each. This is what turns H3 and H4 from suggestive into testable.
+1. **New EM-seq or WGBS libraries from remaining DNA**, without methyl-capture and in randomized order (revised 2026-12-16; this first read "resequence the 12 MBD-BS libraries"). Deeper sequencing of the existing libraries would keep their uneven capture, which follows treatment, and could not separate methylation from gene copy number. Details and depth: `analyses/40-synthesis/README.md`.
 2. Add the other Northern gut samples and the Southern site if RNA and DNA remain; n = 12 from 4 buckets is the binding limit on every test.
 3. Shotgun metagenomics on the same DNA to give gene content for normalising transcripts (expression per gene copy).
 4. Targeted metabolomics on archived tissue for SCFAs, SAM/SAH, folates, and nitrite/nitrate, if any tissue was kept.

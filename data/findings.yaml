@@ -56,7 +56,7 @@ hypotheses:
     claim: Host gene-body methylation covaries with the same bacterial modules, and with expression
     verdict: open
     updated: "2026-12-16"
-    text: The bacterial half is tested with composition only. A weak within-bucket link between 16S composition and gene methylation (p = 0.04) is lost after adjusting for tissue mixture and is absent with rRNA composition. Methylation is higher in more expressed and steadier genes, but within a gene it rarely follows expression from oyster to oyster. Captured-read methylation is lower in enriched oysters, which capture order could also explain.
+    text: The bacterial half is tested with composition only. A weak within-bucket link between 16S composition and gene methylation (p = 0.04) is lost after adjusting for tissue mixture and is absent with rRNA composition. Methylation is higher in more expressed and steadier genes, but within a gene the percentage of methylated CpGs rarely follows expression from oyster to oyster. MBD read density does follow expression, mostly in genes whose density varies a lot between oysters, which gene copy number or read mapping could also produce. Density shows no link to gut bacteria. Captured-read methylation is lower in enriched oysters, which capture order could also explain.
     tables:
       - title: Earlier Putnam lab Bismark results per oyster (iteration 2). Not re-measured here.
         file: metadata/samples.tsv
@@ -106,13 +106,23 @@ hypotheses:
 
 # Dated findings, newest first. Each: title, text (with the numbers), phase, date, source.
 findings:
-  - title: MBD read density confirms capture-stringency variation and no gene-level treatment effect
+  - title: No hypothesis can be confirmed, and three were not tested as written
+    text: "H1, H2 and H4 need bacterial function, which these libraries do not hold. H3 and H5 were tested in part, without support. What stands is descriptive. Bacterial composition shows no link to host expression; relatedness does; methylation follows expression level between genes. More oysters from the same four buckets would not fix the treatment test. With two buckets per arm, the smallest possible exact two-sided p is 0.33, and at least four per arm are needed to get below 0.05. The synthesis page has the verdicts, the power statement, the resequencing advice and eight draft figures."
+    phase: "4"
+    date: "2026-12-16"
+    source: analyses/40-synthesis/README.md
+  - title: MBD read density follows expression, but copy number or mapping could explain it
+    text: "Within buckets, genes with more MBD reads in an oyster tend to be more expressed in it (mean r 0.14 over 8,378 genes, p = 0.0008, the lowest the 1,296 shuffles can give), also with tissue mixture or relatedness in the model. The link is graded by how much a gene's density varies between oysters: mean r is 0.03 in the steadiest quarter and 0.33 in the most variable. The percentage of methylated CpGs shows it far less (0.04, p = 0.09). Differences in gene copy number, or in how well each oyster's haplotypes map to the unmasked genome, would raise DNA and RNA reads together in just this way, so it is not evidence that methylation drives expression. Density shows no link to gut bacteria (p = 0.38 for rRNA genera, 0.72 for 16S)."
+    phase: "4"
+    date: "2026-12-16"
+    source: analyses/32-density-checks/density_within_genes.tsv
+  - title: MBD read density confirms capture-stringency variation and almost no gene-level treatment effect
     text: "Using all deduplicated MBD fragments per gene (9,347 genes with 10+ fragments in 6+ oysters) as an independent methylation readout, genic fragment share is higher in controls than enriched oysters (median 83.5 against 80.8 %) and tracks mean CpG methylation across oysters (Spearman rho = 0.76, p = 0.004), while unmethylated mtDNA leakage runs the opposite way (rho = -0.61, p = 0.036). Across genes, MBD read density tracks CpG % methylation (rho = 0.57), expression level (rho = 0.27) and expression steadiness (rho = -0.23). After TMM normalization removes library-wide capture-depth shifts, 0 of 9,347 genes differ by treatment at FDR 5 % (2 with bucket as a random effect, within-bucket correlation -0.10; 0 for both treatment-ignoring bucket splits). Across oysters, MBD density correlates with host expression (Mantel r = 0.73, p = 0.001; within-gene mean r = 0.10, within buckets 0.14) and genetic distance (r = 0.65, p = 0.001), far more strongly than CpG % methylation does; because fragment density (unlike CpG %) is sensitive to copy-number and haplotype mapping efficiency on the unmasked assembly, shared haplotype mapping bias among related oysters likely contributes."
     phase: "1"
     date: "2026-12-16"
     source: analyses/12-methylation/mbd_density_summary.tsv
   - title: BC.9.1's 31.5 % mitochondrial methylation is 25 unconverted read pairs on l-rRNA, not a conversion failure
-    text: "In feature-class QC, BC.9.1 stood out at 31.5 % mitochondrial CpG methylation against 0.5 to 2.1 % in the other 11 oysters. Inspecting the deduplicated PE alignments shows 50 of its 172 mitochondrial reads (29.1 %, 25 pairs) are unconverted across all cytosine contexts (85 % CpG, 80 % CHG, 81 % CHH) and map to the two halves of the split mitochondrial l-rRNA gene (pos 1718-2307 and 8386-8737). Genome-wide bisulfite conversion in BC.9.1 is normal (0.04 % unconverted PE reads, matching the 0.03 to 0.05 % of the other oysters). Those 25 pairs inflated the mitochondrial percentage only because BC.9.1 had the strictest MBD washout of unmethylated mtDNA (172 mitochondrial PE reads, 193 mtDNA fragments/M, against 432 to 2,058 reads in the other 11 oysters)."
+    text: "In feature-class QC, BC.9.1 stood out at 31.5 % mitochondrial CpG methylation against 0.5 to 2.1 % in the other 11 oysters. Inspecting the deduplicated PE alignments shows 50 of its 172 mitochondrial reads (29.1 %, 25 pairs) are unconverted across all cytosine contexts (85 % CpG, 80 % CHG, 81 % CHH) and map to the two halves of the split mitochondrial l-rRNA gene (pos 1718-2307 and 8386-8737). Genome-wide bisulfite conversion in BC.9.1 is normal (0.04 % unconverted PE reads, against 0.03 to 0.05 % in ten of the others and 0.18 % in BC.7.1). Those 25 pairs explain most of the excess, not all of it. Without them BC.9.1 still reads 6.5 % on the mitochondrion against 0.5 to 1.3 % in the others (paired reads only), from few reads. They weigh so heavily because BC.9.1 had the strictest MBD washout of unmethylated mtDNA (172 mitochondrial PE reads, 193 mtDNA fragments/M, against 432 to 2,058 reads in the other 11 oysters)."
     phase: "1"
     date: "2026-12-16"
     source: analyses/12-methylation/mt_qc.tsv
@@ -146,7 +156,7 @@ findings:
     phase: "2"
     date: "2026-12-16"
     source: analyses/30-integration/layer_covariates.tsv
-  - title: Methylation and expression rarely move together across oysters
+  - title: CpG methylation and expression rarely move together across oysters
     text: "Over 5,700 genes the average within-gene correlation between methylation and expression is close to zero (0.01). Slightly more genes than expected have a strong correlation of either sign (2.8 % against 1.7 % when shuffled, p = 0.003), but this weakens within buckets (p = 0.09), so relatedness or bucket may be behind it."
     phase: "2"
     date: "2026-12-16"

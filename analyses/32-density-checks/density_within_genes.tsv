@@ -1,0 +1,11 @@
+comparison	genes	n_genes	mean_r	p_mean_r	share_r_over_0.7	share_shuffled	p_share	share_r_under_minus_0.7	share_under_shuffled
+density v expression	all	8378	0.135	0.000772	0.099	0.03	0.000772	0.021	0.028
+density v expression, tissue in model	all	8378	0.133	0.000772	0.122	0.044	0.000772	0.035	0.042
+density v expression, relatedness in model	all	8378	0.134	0.000772	0.095	0.03	0.000772	0.021	0.028
+density v expression	no oyster 8-fold below the median density	8261	0.129	0.000772	0.093	0.029	0.000772	0.021	0.028
+density v expression	density variability quartile 1	2095	0.028	0.204	0.026	0.027	0.481	0.029	0.027
+density v expression	density variability quartile 2	2094	0.064	0.00154	0.046	0.026	0.00617	0.026	0.027
+density v expression	density variability quartile 3	2094	0.119	0.000772	0.081	0.028	0.000772	0.015	0.026
+density v expression	density variability quartile 4	2095	0.331	0.000772	0.243	0.039	0.000772	0.015	0.031
+CpG % v expression	all	5699	0.038	0.0934	0.041	0.027	0.0324	0.024	0.027
+density v CpG %	all	6067	0.117	0.000772	0.07	0.029	0.000772	0.018	0.028

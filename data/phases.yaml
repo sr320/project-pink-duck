@@ -19,8 +19,8 @@ phases:
     note: Started 2026-12-16. Leave-one-bucket-out, relatedness, tissue mixture, matched random gene sets, the pathogen route and a power check are done for the tests run so far. They will be repeated for bacterial function if the pooled metatranscriptomes arrive.
   - id: "4"
     title: Synthesis
-    status: not_started
-    note: Verdict per hypothesis, power statement, recommendation on resequencing, manuscript figures.
+    status: in_progress
+    note: Started 2026-12-16. Verdicts, power statement, resequencing advice and eight draft figures are written for the data in hand (analyses/40-synthesis). To be revised if the pooled metatranscriptomes arrive. The manuscript text is not started.
 
 # The three gates of PLAN.md section 3. status: not_run | pass | marginal | fail.
 # `measured` stays empty until the gate has been run on this project's own mapping.

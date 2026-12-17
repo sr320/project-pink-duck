@@ -1,0 +1,5 @@
+layer	p_distance	p_distance_tissue	p_distance_genetic	p_shape	p_shape_tissue
+bacteria (rRNA)	0.747	0.829	0.734	0.383	0.437
+bacteria (16S)	0.869	0.932	0.577	0.724	0.804
+host expression	0.000772	0.00309	0.000772	0.00617	0.000772
+host methylation	0.117	0.157	0.0694	0.0671	0.0633
